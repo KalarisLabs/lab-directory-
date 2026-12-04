@@ -14,6 +14,6 @@
     "GAN-like objective without instability",
     "Small models match much larger ones"
   ],
-  "diagram": "/llm-architectures/electra/diagram.svg",
-  "page": "/llm-architectures/electra/"
+  "diagram": "/lab-directory-/llm-architectures/electra/diagram.svg",
+  "page": "/lab-directory-/llm-architectures/electra/"
 }

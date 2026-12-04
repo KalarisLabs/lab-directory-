@@ -14,6 +14,6 @@
     "Dense and MoE variants",
     "32K native, 128K extended context"
   ],
-  "diagram": "/llm-architectures/qwen3/diagram.svg",
-  "page": "/llm-architectures/qwen3/"
+  "diagram": "/lab-directory-/llm-architectures/qwen3/diagram.svg",
+  "page": "/lab-directory-/llm-architectures/qwen3/"
 }

@@ -14,6 +14,6 @@
     "8x faster training than Mamba",
     "State-space duality to attention"
   ],
-  "diagram": "/llm-architectures/mamba-2/diagram.svg",
-  "page": "/llm-architectures/mamba-2/"
+  "diagram": "/lab-directory-/llm-architectures/mamba-2/diagram.svg",
+  "page": "/lab-directory-/llm-architectures/mamba-2/"
 }

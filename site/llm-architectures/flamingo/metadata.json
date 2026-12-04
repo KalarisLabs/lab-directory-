@@ -14,6 +14,6 @@
     "Interleaved image/text few-shot",
     "80B with visual inputs"
   ],
-  "diagram": "/llm-architectures/flamingo/diagram.svg",
-  "page": "/llm-architectures/flamingo/"
+  "diagram": "/lab-directory-/llm-architectures/flamingo/diagram.svg",
+  "page": "/lab-directory-/llm-architectures/flamingo/"
 }

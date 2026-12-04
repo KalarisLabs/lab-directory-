@@ -14,6 +14,6 @@
     "Two-stream self-attention",
     "Beats BERT on several benchmarks"
   ],
-  "diagram": "/llm-architectures/xlnet/diagram.svg",
-  "page": "/llm-architectures/xlnet/"
+  "diagram": "/lab-directory-/llm-architectures/xlnet/diagram.svg",
+  "page": "/lab-directory-/llm-architectures/xlnet/"
 }

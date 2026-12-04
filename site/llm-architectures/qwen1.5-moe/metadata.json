@@ -14,6 +14,6 @@
     "2.7B active of 14.3B total",
     "Efficient small MoE"
   ],
-  "diagram": "/llm-architectures/qwen1.5-moe/diagram.svg",
-  "page": "/llm-architectures/qwen1.5-moe/"
+  "diagram": "/lab-directory-/llm-architectures/qwen1.5-moe/diagram.svg",
+  "page": "/lab-directory-/llm-architectures/qwen1.5-moe/"
 }

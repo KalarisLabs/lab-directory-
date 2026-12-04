@@ -14,6 +14,6 @@
     "Log-scale documented training",
     "Reproducible large-model research"
   ],
-  "diagram": "/llm-architectures/opt/diagram.svg",
-  "page": "/llm-architectures/opt/"
+  "diagram": "/lab-directory-/llm-architectures/opt/diagram.svg",
+  "page": "/lab-directory-/llm-architectures/opt/"
 }

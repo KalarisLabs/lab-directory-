@@ -4,6 +4,8 @@ import json, os, re, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from common import SITE
 
+PREFIX = "/lab-directory-/"  # GitHub Pages project path added by agent_web
+
 errors = []
 def check(cond, msg):
     if not cond:
@@ -59,6 +61,8 @@ def main():
         content = read(rel)
         for m in re.finditer(r'(?:href|src)="(/[^"#]+)"', content):
             target = m.group(1).split("#")[0]
+            if target.startswith(PREFIX):
+                target = "/" + target[len(PREFIX):]
             if target.endswith("/"):
                 target = target + "index.html"
             check(os.path.isfile(os.path.join(SITE, target.lstrip("/"))),
@@ -74,7 +78,7 @@ def main():
     sitemap = read("sitemap.xml")
     for full in html_files:
         rel = "/" + os.path.relpath(full, SITE).replace(os.sep, "/")
-        check(rel in sitemap, f"sitemap missing {rel}")
+        check((PREFIX + rel.lstrip("/")) in sitemap, f"sitemap missing {rel}")
 
     # 7. library counts match catalog
     catalog = json.loads(read("data/catalog.json"))

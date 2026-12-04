@@ -7,7 +7,8 @@ import json, os, re, sys, xml.sax.saxutils as sx
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from common import SITE, esc, page, write_text, write_json, write_assets
 
-BASE = "https://fanout-clone.example"  # canonical base; swap on deploy
+BASE = "https://kalarislabs.github.io/lab-directory-"  # GitHub Pages project URL
+PREFIX = "/lab-directory-/"  # Pages serves the repo under this path
 
 def html_pages():
     out = []
@@ -106,14 +107,14 @@ Bulk metadata: <a href="/data/architectures.json">/data/architectures.json</a>.<
     pages = html_pages()
 
     # sitemap.xml
-    urls = "".join(f"<url><loc>{BASE}{sx.escape(u)}</loc></url>" for u, _, _ in pages)
+    urls = "".join(f"<url><loc>{BASE}{PREFIX}{u.lstrip('/')}</loc></url>" for u, _, _ in pages)
     write_text("sitemap.xml",
         '<?xml version="1.0" encoding="UTF-8"?>\n'
         f'<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{urls}</urlset>\n')
 
     # robots.txt
     write_text("robots.txt",
-        "User-agent: *\nAllow: /\nSitemap: " + BASE + "/sitemap.xml\n")
+        "User-agent: *\nAllow: /\nSitemap: " + BASE + PREFIX + "sitemap.xml\n")
 
     # feed.xml from writing data
     try:
@@ -123,7 +124,7 @@ Bulk metadata: <a href="/data/architectures.json">/data/architectures.json</a>.<
         posts = []
     items = "".join(
         f"<item><title>{sx.escape(p['title'])}</title>"
-        f"<link>{BASE}{p['url']}</link>"
+        f"<link>{BASE}{PREFIX}{p['url'].lstrip('/')}</link>"
         f"<description>{sx.escape(p['summary'])}</description></item>" for p in posts)
     write_text("feed.xml",
         '<?xml version="1.0" encoding="UTF-8"?>\n'
@@ -158,7 +159,29 @@ Bulk metadata: <a href="/data/architectures.json">/data/architectures.json</a>.<
         full.append(f"## {t}\n{u}\n{d}\n")
     write_text("llms-full.txt", "\n".join(full))
 
-    print(f"[web-engineer] pages={len(pages)} sitemap/llms/feed/robots written")
+    rewrite_for_pages_prefix()
+    print(f"[web-engineer] pages={len(pages)} sitemap/llms/feed/robots written (prefix {PREFIX})")
+
+
+def rewrite_for_pages_prefix():
+    """Rewrite root-absolute internal links to include PREFIX so the site works
+    under a GitHub Pages project path (/lab-directory-/)."""
+    skip = {"sitemap.xml", "feed.xml"}  # already emitted with the prefix
+    for dirpath, _, files in os.walk(SITE):
+        for fn in files:
+            if fn in skip or not fn.endswith((".html", ".md", ".json", ".txt")):
+                continue
+            full = os.path.join(dirpath, fn)
+            with open(full, encoding="utf-8") as f:
+                content = f.read()
+            if PREFIX in content:
+                continue
+            content = content.replace('="/', f'="{PREFIX}')
+            content = content.replace("('/", f"({PREFIX}")
+            content = content.replace('](/', f']({PREFIX}')
+            content = content.replace('": "/', f'": "{PREFIX}')
+            with open(full, "w", encoding="utf-8") as f:
+                f.write(content)
 
 if __name__ == "__main__":
     build()

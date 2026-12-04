@@ -14,6 +14,6 @@
     "Parallel attention + FFN layers",
     "Popular open alternative to GPT-3"
   ],
-  "diagram": "/llm-architectures/gpt-j/diagram.svg",
-  "page": "/llm-architectures/gpt-j/"
+  "diagram": "/lab-directory-/llm-architectures/gpt-j/diagram.svg",
+  "page": "/lab-directory-/llm-architectures/gpt-j/"
 }

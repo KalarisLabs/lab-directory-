@@ -14,6 +14,6 @@
     "Linear complexity in sequence length",
     "Handles long documents"
   ],
-  "diagram": "/llm-architectures/longformer/diagram.svg",
-  "page": "/llm-architectures/longformer/"
+  "diagram": "/lab-directory-/llm-architectures/longformer/diagram.svg",
+  "page": "/lab-directory-/llm-architectures/longformer/"
 }

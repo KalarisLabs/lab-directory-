@@ -14,6 +14,6 @@
     "Retention mechanism replaces attention",
     "O(1) inference cost"
   ],
-  "diagram": "/llm-architectures/retnet/diagram.svg",
-  "page": "/llm-architectures/retnet/"
+  "diagram": "/lab-directory-/llm-architectures/retnet/diagram.svg",
+  "page": "/lab-directory-/llm-architectures/retnet/"
 }

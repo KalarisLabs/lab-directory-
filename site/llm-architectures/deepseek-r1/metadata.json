@@ -14,6 +14,6 @@
     "Cold-start data before RL",
     "Distills: 1.5B–70B Qwen/Llama"
   ],
-  "diagram": "/llm-architectures/deepseek-r1/diagram.svg",
-  "page": "/llm-architectures/deepseek-r1/"
+  "diagram": "/lab-directory-/llm-architectures/deepseek-r1/diagram.svg",
+  "page": "/lab-directory-/llm-architectures/deepseek-r1/"
 }

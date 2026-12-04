@@ -14,6 +14,6 @@
     "Hardware-aware parallel scan",
     "Linear scaling, 5x faster than Transformers"
   ],
-  "diagram": "/llm-architectures/mamba/diagram.svg",
-  "page": "/llm-architectures/mamba/"
+  "diagram": "/lab-directory-/llm-architectures/mamba/diagram.svg",
+  "page": "/lab-directory-/llm-architectures/mamba/"
 }

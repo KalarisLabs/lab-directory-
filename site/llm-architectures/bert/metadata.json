@@ -14,6 +14,6 @@
     "Segment embeddings for sentence pairs",
     "Pretrain once, fine-tune for many tasks"
   ],
-  "diagram": "/llm-architectures/bert/diagram.svg",
-  "page": "/llm-architectures/bert/"
+  "diagram": "/lab-directory-/llm-architectures/bert/diagram.svg",
+  "page": "/lab-directory-/llm-architectures/bert/"
 }

@@ -14,6 +14,6 @@
     "6x faster inference than 70B dense",
     "Apache 2.0"
   ],
-  "diagram": "/llm-architectures/mixtral-8x7b/diagram.svg",
-  "page": "/llm-architectures/mixtral-8x7b/"
+  "diagram": "/lab-directory-/llm-architectures/mixtral-8x7b/diagram.svg",
+  "page": "/lab-directory-/llm-architectures/mixtral-8x7b/"
 }

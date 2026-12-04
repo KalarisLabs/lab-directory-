@@ -14,6 +14,6 @@
     "Cross-attention between patches",
     "8B matches 70B token models"
   ],
-  "diagram": "/llm-architectures/blt/diagram.svg",
-  "page": "/llm-architectures/blt/"
+  "diagram": "/lab-directory-/llm-architectures/blt/diagram.svg",
+  "page": "/lab-directory-/llm-architectures/blt/"
 }

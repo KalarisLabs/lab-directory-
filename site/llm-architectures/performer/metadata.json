@@ -14,6 +14,6 @@
     "Linear memory and compute in sequence length",
     "Preserves softmax quality approximately"
   ],
-  "diagram": "/llm-architectures/performer/diagram.svg",
-  "page": "/llm-architectures/performer/"
+  "diagram": "/lab-directory-/llm-architectures/performer/diagram.svg",
+  "page": "/lab-directory-/llm-architectures/performer/"
 }

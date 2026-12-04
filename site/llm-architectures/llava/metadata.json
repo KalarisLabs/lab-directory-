@@ -14,6 +14,6 @@
     "Simple linear projector from vision to LLM",
     "Open multimodal chat model"
   ],
-  "diagram": "/llm-architectures/llava/diagram.svg",
-  "page": "/llm-architectures/llava/"
+  "diagram": "/lab-directory-/llm-architectures/llava/diagram.svg",
+  "page": "/lab-directory-/llm-architectures/llava/"
 }

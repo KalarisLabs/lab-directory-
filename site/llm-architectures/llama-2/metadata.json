@@ -14,6 +14,6 @@
     "GQA for efficient KV cache",
     "Chat variant with RLHF"
   ],
-  "diagram": "/llm-architectures/llama-2/diagram.svg",
-  "page": "/llm-architectures/llama-2/"
+  "diagram": "/lab-directory-/llm-architectures/llama-2/diagram.svg",
+  "page": "/lab-directory-/llm-architectures/llama-2/"
 }

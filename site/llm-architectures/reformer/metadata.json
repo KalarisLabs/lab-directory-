@@ -14,6 +14,6 @@
     "Reversible blocks reduce memory",
     "Trains on million-token sequences"
   ],
-  "diagram": "/llm-architectures/reformer/diagram.svg",
-  "page": "/llm-architectures/reformer/"
+  "diagram": "/lab-directory-/llm-architectures/reformer/diagram.svg",
+  "page": "/lab-directory-/llm-architectures/reformer/"
 }

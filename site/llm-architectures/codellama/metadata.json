@@ -14,6 +14,6 @@
     "Infilling objective for code completion",
     "Up to 100K context versions"
   ],
-  "diagram": "/llm-architectures/codellama/diagram.svg",
-  "page": "/llm-architectures/codellama/"
+  "diagram": "/lab-directory-/llm-architectures/codellama/diagram.svg",
+  "page": "/lab-directory-/llm-architectures/codellama/"
 }

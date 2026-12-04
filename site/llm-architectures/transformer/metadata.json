@@ -14,6 +14,6 @@
     "Introduced multi-head attention and positional encodings",
     "Basis for nearly every modern LLM"
   ],
-  "diagram": "/llm-architectures/transformer/diagram.svg",
-  "page": "/llm-architectures/transformer/"
+  "diagram": "/lab-directory-/llm-architectures/transformer/diagram.svg",
+  "page": "/lab-directory-/llm-architectures/transformer/"
 }

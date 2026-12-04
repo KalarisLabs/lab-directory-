@@ -5,34 +5,34 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Glossary</title>
 <meta name="description" content="41 core AI/LLM terms.">
-<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="/assets/style.css">
-<link rel="alternate" type="application/rss+xml" title="Writing feed" href="/feed.xml">
+<link rel="icon" href="/lab-directory-/assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/lab-directory-/assets/style.css">
+<link rel="alternate" type="application/rss+xml" title="Writing feed" href="/lab-directory-/feed.xml">
 
 </head>
 <body>
 <header class="site-header">
-<a class="brand" href="/">fanout<span>.clone</span></a>
-<nav><a href="/">Home</a>
-<a href="/courses/">Courses</a>
-<a href="/labs/">Labs</a>
-<a href="/papers/">Papers</a>
-<a href="/landscape/">Landscape</a>
-<a href="/roadmaps/">Roadmaps</a>
-<a href="/library/">Library</a>
-<a href="/llm-architectures/">LLM Architectures</a>
-<a href="/writing/">Writing</a>
-<a href="/glossary/">Glossary</a>
-<a href="/agents/">For Agents</a></nav>
+<a class="brand" href="/lab-directory-/">fanout<span>.clone</span></a>
+<nav><a href="/lab-directory-/">Home</a>
+<a href="/lab-directory-/courses/">Courses</a>
+<a href="/lab-directory-/labs/">Labs</a>
+<a href="/lab-directory-/papers/">Papers</a>
+<a href="/lab-directory-/landscape/">Landscape</a>
+<a href="/lab-directory-/roadmaps/">Roadmaps</a>
+<a href="/lab-directory-/library/">Library</a>
+<a href="/lab-directory-/llm-architectures/">LLM Architectures</a>
+<a href="/lab-directory-/writing/">Writing</a>
+<a href="/lab-directory-/glossary/">Glossary</a>
+<a href="/lab-directory-/agents/">For Agents</a></nav>
 </header>
 <main>
 <h1>Glossary</h1><p class="muted">41 terms.</p><table><tr><td><b>LLM</b></td><td>Large Language Model — a neural model trained to predict and generate text.</td></tr><tr><td><b>Transformer</b></td><td>Attention-based architecture that processes sequences in parallel.</td></tr><tr><td><b>Attention</b></td><td>Mechanism that lets each token weigh the relevance of other tokens.</td></tr><tr><td><b>KV cache</b></td><td>Cached key/value tensors reused across decoding steps to avoid recomputation.</td></tr><tr><td><b>RAG</b></td><td>Retrieval-Augmented Generation — grounding answers in retrieved documents.</td></tr><tr><td><b>Embedding</b></td><td>A dense vector representation of text, image, or other data.</td></tr><tr><td><b>Token</b></td><td>The atomic unit of text a model reads (subword, word, or byte).</td></tr><tr><td><b>Context window</b></td><td>Maximum number of tokens a model can process at once.</td></tr><tr><td><b>Fine-tuning</b></td><td>Further training a pretrained model on task-specific data.</td></tr><tr><td><b>LoRA</b></td><td>Low-rank adaptation; fine-tuning via small trainable low-rank matrices.</td></tr><tr><td><b>Quantization</b></td><td>Reducing numerical precision (e.g., 16→4 bit) to shrink and speed up models.</td></tr><tr><td><b>MoE</b></td><td>Mixture of Experts — only a subset of parameters activate per token.</td></tr><tr><td><b>SSM</b></td><td>State Space Model — linear-time sequence model with a recurrent state.</td></tr><tr><td><b>Mamba</b></td><td>Selective SSM with input-dependent state transitions.</td></tr><tr><td><b>Speculative decoding</b></td><td>Draft with a small model, verify with the large one, for speed.</td></tr><tr><td><b>Chain-of-Thought</b></td><td>Prompting that elicits step-by-step reasoning.</td></tr><tr><td><b>ReAct</b></td><td>Reasoning + acting loop for agents.</td></tr><tr><td><b>MCP</b></td><td>Model Context Protocol — standard interface for tools and data for agents.</td></tr><tr><td><b>RLHF</b></td><td>Reinforcement Learning from Human Feedback — aligning models to preferences.</td></tr><tr><td><b>DPO</b></td><td>Direct Preference Optimization — alignment without an explicit reward model.</td></tr><tr><td><b>Distillation</b></td><td>Training a small model to imitate a larger teacher model.</td></tr><tr><td><b>In-context learning</b></td><td>Performing a task from examples in the prompt, no gradient updates.</td></tr><tr><td><b>Hallucination</b></td><td>Confident generation of false or ungrounded information.</td></tr><tr><td><b>Eval</b></td><td>Systematic measurement of model or agent behavior on a test set.</td></tr><tr><td><b>Agent</b></td><td>A system that loops: plan, use tools, observe results, repeat.</td></tr><tr><td><b>Tool use</b></td><td>Letting a model call external functions or APIs.</td></tr><tr><td><b>System prompt</b></td><td>The instructions that steer a model&#x27;s behavior.</td></tr><tr><td><b>Temperature</b></td><td>Sampling parameter controlling randomness of generation.</td></tr><tr><td><b>Top-p / top-k</b></td><td>Sampling filters limiting the token candidate set.</td></tr><tr><td><b>Perplexity</b></td><td>Exponential of average negative log-likelihood; a LM quality metric.</td></tr><tr><td><b>FlashAttention</b></td><td>IO-aware exact attention with tiled recomputation.</td></tr><tr><td><b>PagedAttention</b></td><td>OS-style paging of KV cache blocks for efficient serving.</td></tr><tr><td><b>GQA</b></td><td>Grouped-Query Attention — shares KV heads across query heads.</td></tr><tr><td><b>RoPE</b></td><td>Rotary Position Embedding — encodes positions by rotating vectors.</td></tr><tr><td><b>SwiGLU</b></td><td>Gated activation function common in modern LLMs.</td></tr><tr><td><b>Chinchilla scaling</b></td><td>Compute-optimal training: scale data and parameters together.</td></tr><tr><td><b>Diffusion LLM</b></td><td>Language model that denoises discrete tokens instead of autoregressing.</td></tr><tr><td><b>Test-time compute</b></td><td>Extra inference-time reasoning budget (search, CoT) to improve answers.</td></tr><tr><td><b>A2A</b></td><td>Agent2Agent protocol — interoperability between agents.</td></tr><tr><td><b>ACP</b></td><td>Agent Client Protocol — editors/IDEs talking to agents.</td></tr><tr><td><b>llms.txt</b></td><td>Community standard for an LLM-friendly index of a website.</td></tr></table>
 </main>
 <footer class="site-footer">
-<p>Static, agent-consumable resource hub. Machine-readable: <a href="/llms.txt">llms.txt</a> ·
-<a href="/llms-full.txt">llms-full.txt</a> · <a href="/sitemap.xml">sitemap</a> ·
-<a href="/data/catalog.json">catalog.json</a> · <a href="/agents/manifest.json">agent manifest</a>.</p>
+<p>Static, agent-consumable resource hub. Machine-readable: <a href="/lab-directory-/llms.txt">llms.txt</a> ·
+<a href="/lab-directory-/llms-full.txt">llms-full.txt</a> · <a href="/lab-directory-/sitemap.xml">sitemap</a> ·
+<a href="/lab-directory-/data/catalog.json">catalog.json</a> · <a href="/lab-directory-/agents/manifest.json">agent manifest</a>.</p>
 </footer>
-<script src="/assets/main.js"></script>
+<script src="/lab-directory-/assets/main.js"></script>
 </body>
 </html>

@@ -14,6 +14,6 @@
     "Span-corruption pretraining objective",
     "Encoder-decoder with relative positions"
   ],
-  "diagram": "/llm-architectures/t5/diagram.svg",
-  "page": "/llm-architectures/t5/"
+  "diagram": "/lab-directory-/llm-architectures/t5/diagram.svg",
+  "page": "/lab-directory-/llm-architectures/t5/"
 }

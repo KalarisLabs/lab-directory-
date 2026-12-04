@@ -14,6 +14,6 @@
     "Rotary position embeddings",
     "Open pipeline for large training"
   ],
-  "diagram": "/llm-architectures/gpt-neox/diagram.svg",
-  "page": "/llm-architectures/gpt-neox/"
+  "diagram": "/lab-directory-/llm-architectures/gpt-neox/diagram.svg",
+  "page": "/lab-directory-/llm-architectures/gpt-neox/"
 }

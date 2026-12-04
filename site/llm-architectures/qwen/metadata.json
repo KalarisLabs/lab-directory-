@@ -14,6 +14,6 @@
     "32K context with extrapolation",
     "Open weights across sizes"
   ],
-  "diagram": "/llm-architectures/qwen/diagram.svg",
-  "page": "/llm-architectures/qwen/"
+  "diagram": "/lab-directory-/llm-architectures/qwen/diagram.svg",
+  "page": "/lab-directory-/llm-architectures/qwen/"
 }

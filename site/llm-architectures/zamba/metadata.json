@@ -14,6 +14,6 @@
     "Mamba layers between attention",
     "7B with 128K context potential"
   ],
-  "diagram": "/llm-architectures/zamba/diagram.svg",
-  "page": "/llm-architectures/zamba/"
+  "diagram": "/lab-directory-/llm-architectures/zamba/diagram.svg",
+  "page": "/lab-directory-/llm-architectures/zamba/"
 }

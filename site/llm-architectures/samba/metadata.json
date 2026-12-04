@@ -14,6 +14,6 @@
     "Linear complexity with attention quality",
     "3.8B long-context model"
   ],
-  "diagram": "/llm-architectures/samba/diagram.svg",
-  "page": "/llm-architectures/samba/"
+  "diagram": "/lab-directory-/llm-architectures/samba/diagram.svg",
+  "page": "/lab-directory-/llm-architectures/samba/"
 }

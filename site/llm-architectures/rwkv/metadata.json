@@ -14,6 +14,6 @@
     "Time-mixing and channel-mixing blocks",
     "Train parallel, infer recurrent"
   ],
-  "diagram": "/llm-architectures/rwkv/diagram.svg",
-  "page": "/llm-architectures/rwkv/"
+  "diagram": "/lab-directory-/llm-architectures/rwkv/diagram.svg",
+  "page": "/lab-directory-/llm-architectures/rwkv/"
 }

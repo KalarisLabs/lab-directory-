@@ -14,6 +14,6 @@
     "Inner-loop learning per token",
     "Memory updated online"
   ],
-  "diagram": "/llm-architectures/ttt/diagram.svg",
-  "page": "/llm-architectures/ttt/"
+  "diagram": "/lab-directory-/llm-architectures/ttt/diagram.svg",
+  "page": "/lab-directory-/llm-architectures/ttt/"
 }

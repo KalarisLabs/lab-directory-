@@ -14,6 +14,6 @@
     "Multi-token prediction training",
     "671B total, 37B active per token"
   ],
-  "diagram": "/llm-architectures/deepseek-v3/diagram.svg",
-  "page": "/llm-architectures/deepseek-v3/"
+  "diagram": "/lab-directory-/llm-architectures/deepseek-v3/diagram.svg",
+  "page": "/lab-directory-/llm-architectures/deepseek-v3/"
 }

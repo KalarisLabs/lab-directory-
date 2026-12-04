@@ -14,6 +14,6 @@
     "Sentence-order prediction instead of NSP",
     "Same accuracy with far fewer parameters"
   ],
-  "diagram": "/llm-architectures/albert/diagram.svg",
-  "page": "/llm-architectures/albert/"
+  "diagram": "/lab-directory-/llm-architectures/albert/diagram.svg",
+  "page": "/lab-directory-/llm-architectures/albert/"
 }

@@ -29,8 +29,8 @@
         "Introduced multi-head attention and positional encodings",
         "Basis for nearly every modern LLM"
       ],
-      "diagram": "/llm-architectures/transformer/diagram.svg",
-      "page": "/llm-architectures/transformer/"
+      "diagram": "/lab-directory-/llm-architectures/transformer/diagram.svg",
+      "page": "/lab-directory-/llm-architectures/transformer/"
     },
     {
       "slug": "bert",
@@ -48,8 +48,8 @@
         "Segment embeddings for sentence pairs",
         "Pretrain once, fine-tune for many tasks"
       ],
-      "diagram": "/llm-architectures/bert/diagram.svg",
-      "page": "/llm-architectures/bert/"
+      "diagram": "/lab-directory-/llm-architectures/bert/diagram.svg",
+      "page": "/lab-directory-/llm-architectures/bert/"
     },
     {
       "slug": "gpt",
@@ -67,8 +67,8 @@
         "Causal (masked) self-attention",
         "Transfer learning for NLP tasks"
       ],
-      "diagram": "/llm-architectures/gpt/diagram.svg",
-      "page": "/llm-architectures/gpt/"
+      "diagram": "/lab-directory-/llm-architectures/gpt/diagram.svg",
+      "page": "/lab-directory-/llm-architectures/gpt/"
     },
     {
       "slug": "gpt-2",
@@ -86,8 +86,8 @@
         "WebText training corpus",
         "Scaling improves task transfer"
       ],
-      "diagram": "/llm-architectures/gpt-2/diagram.svg",
-      "page": "/llm-architectures/gpt-2/"
+      "diagram": "/lab-directory-/llm-architectures/gpt-2/diagram.svg",
+      "page": "/lab-directory-/llm-architectures/gpt-2/"
     },
     {
       "slug": "roberta",
@@ -105,8 +105,8 @@
         "Dynamic masking and larger batches",
         "Simple changes, large gains"
       ],
-      "diagram": "/llm-architectures/roberta/diagram.svg",
-      "page": "/llm-architectures/roberta/"
+      "diagram": "/lab-directory-/llm-architectures/roberta/diagram.svg",
+      "page": "/lab-directory-/llm-architectures/roberta/"
     },
     {
       "slug": "t5",
@@ -124,8 +124,8 @@
         "Span-corruption pretraining objective",
         "Encoder-decoder with relative positions"
       ],
-      "diagram": "/llm-architectures/t5/diagram.svg",
-      "page": "/llm-architectures/t5/"
+      "diagram": "/lab-directory-/llm-architectures/t5/diagram.svg",
+      "page": "/lab-directory-/llm-architectures/t5/"
     },
     {
       "slug": "bart",
@@ -143,8 +143,8 @@
         "Strong on summarization and translation",
         "Bidirectional encoder + autoregressive decoder"
       ],
-      "diagram": "/llm-architectures/bart/diagram.svg",
-      "page": "/llm-architectures/bart/"
+      "diagram": "/lab-directory-/llm-architectures/bart/diagram.svg",
+      "page": "/lab-directory-/llm-architectures/bart/"
     },
     {
       "slug": "albert",
@@ -162,8 +162,8 @@
         "Sentence-order prediction instead of NSP",
         "Same accuracy with far fewer parameters"
       ],
-      "diagram": "/llm-architectures/albert/diagram.svg",
-      "page": "/llm-architectures/albert/"
+      "diagram": "/lab-directory-/llm-architectures/albert/diagram.svg",
+      "page": "/lab-directory-/llm-architectures/albert/"
     },
     {
       "slug": "xlnet",
@@ -181,8 +181,8 @@
         "Two-stream self-attention",
         "Beats BERT on several benchmarks"
       ],
-      "diagram": "/llm-architectures/xlnet/diagram.svg",
-      "page": "/llm-architectures/xlnet/"
+      "diagram": "/lab-directory-/llm-architectures/xlnet/diagram.svg",
+      "page": "/lab-directory-/llm-architectures/xlnet/"
     },
     {
       "slug": "distilbert",
@@ -200,8 +200,8 @@
         "Half the layers, same width",
         "Production-friendly encoder"
       ],
-      "diagram": "/llm-architectures/distilbert/diagram.svg",
-      "page": "/llm-architectures/distilbert/"
+      "diagram": "/lab-directory-/llm-architectures/distilbert/diagram.svg",
+      "page": "/lab-directory-/llm-architectures/distilbert/"
     },
     {
       "slug": "electra",
@@ -219,8 +219,8 @@
         "GAN-like objective without instability",
         "Small models match much larger ones"
       ],
-      "diagram": "/llm-architectures/electra/diagram.svg",
-      "page": "/llm-architectures/electra/"
+      "diagram": "/lab-directory-/llm-architectures/electra/diagram.svg",
+      "page": "/lab-directory-/llm-architectures/electra/"
     },
     {
       "slug": "deberta",
@@ -238,8 +238,8 @@
         "Enhanced mask decoder pretraining",
         "Strong NLU benchmark results"
       ],
-      "diagram": "/llm-architectures/deberta/diagram.svg",
-      "page": "/llm-architectures/deberta/"
+      "diagram": "/lab-directory-/llm-architectures/deberta/diagram.svg",
+      "page": "/lab-directory-/llm-architectures/deberta/"
     },
     {
       "slug": "longformer",
@@ -257,8 +257,8 @@
         "Linear complexity in sequence length",
         "Handles long documents"
       ],
-      "diagram": "/llm-architectures/longformer/diagram.svg",
-      "page": "/llm-architectures/longformer/"
+      "diagram": "/lab-directory-/llm-architectures/longformer/diagram.svg",
+      "page": "/lab-directory-/llm-architectures/longformer/"
     },
     {
       "slug": "bigbird",
@@ -276,8 +276,8 @@
         "Theoretically justified sparse attention",
         "Scales to long sequences"
       ],
-      "diagram": "/llm-architectures/bigbird/diagram.svg",
-      "page": "/llm-architectures/bigbird/"
+      "diagram": "/lab-directory-/llm-architectures/bigbird/diagram.svg",
+      "page": "/lab-directory-/llm-architectures/bigbird/"
     },
     {
       "slug": "reformer",
@@ -295,8 +295,8 @@
         "Reversible blocks reduce memory",
         "Trains on million-token sequences"
       ],
-      "diagram": "/llm-architectures/reformer/diagram.svg",
-      "page": "/llm-architectures/reformer/"
+      "diagram": "/lab-directory-/llm-architectures/reformer/diagram.svg",
+      "page": "/lab-directory-/llm-architectures/reformer/"
     },
     {
       "slug": "performer",
@@ -314,8 +314,8 @@
         "Linear memory and compute in sequence length",
         "Preserves softmax quality approximately"
       ],
-      "diagram": "/llm-architectures/performer/diagram.svg",
-      "page": "/llm-architectures/performer/"
+      "diagram": "/lab-directory-/llm-architectures/performer/diagram.svg",
+      "page": "/lab-directory-/llm-architectures/performer/"
     },
     {
       "slug": "linformer",
@@ -333,8 +333,8 @@
         "Linear attention with minimal loss",
         "Simple and effective speedup"
       ],
-      "diagram": "/llm-architectures/linformer/diagram.svg",
-      "page": "/llm-architectures/linformer/"
+      "diagram": "/lab-directory-/llm-architectures/linformer/diagram.svg",
+      "page": "/lab-directory-/llm-architectures/linformer/"
     },
     {
       "slug": "gpt-3",
@@ -352,8 +352,8 @@
         "96 layers, 12288 hidden dims",
         "Foundation of modern prompting"
       ],
-      "diagram": "/llm-architectures/gpt-3/diagram.svg",
-      "page": "/llm-architectures/gpt-3/"
+      "diagram": "/lab-directory-/llm-architectures/gpt-3/diagram.svg",
+      "page": "/lab-directory-/llm-architectures/gpt-3/"
     },
     {
       "slug": "gpt-neo",
@@ -371,8 +371,8 @@
         "Community-trained GPT-3 alternative",
         "Democratized large-model access"
       ],
-      "diagram": "/llm-architectures/gpt-neo/diagram.svg",
-      "page": "/llm-architectures/gpt-neo/"
+      "diagram": "/lab-directory-/llm-architectures/gpt-neo/diagram.svg",
+      "page": "/lab-directory-/llm-architectures/gpt-neo/"
     },
     {
       "slug": "gpt-j",
@@ -390,8 +390,8 @@
         "Parallel attention + FFN layers",
         "Popular open alternative to GPT-3"
       ],
-      "diagram": "/llm-architectures/gpt-j/diagram.svg",
-      "page": "/llm-architectures/gpt-j/"
+      "diagram": "/lab-directory-/llm-architectures/gpt-j/diagram.svg",
+      "page": "/lab-directory-/llm-architectures/gpt-j/"
     },
     {
       "slug": "gopher",
@@ -409,8 +409,8 @@
         "Data quality and filtering matter",
         "Decides compute-optimal allocation"
       ],
-      "diagram": "/llm-architectures/gopher/diagram.svg",
-      "page": "/llm-architectures/gopher/"
+      "diagram": "/lab-directory-/llm-architectures/gopher/diagram.svg",
+      "page": "/lab-directory-/llm-architectures/gopher/"
     },
     {
       "slug": "chinchilla",
@@ -428,8 +428,8 @@
         "70B Chinchilla beats 530B Megatron-LM",
         "Redefined scaling-law practice"
       ],
-      "diagram": "/llm-architectures/chinchilla/diagram.svg",
-      "page": "/llm-architectures/chinchilla/"
+      "diagram": "/lab-directory-/llm-architectures/chinchilla/diagram.svg",
+      "page": "/lab-directory-/llm-architectures/chinchilla/"
     },
     {
       "slug": "palm",
@@ -447,8 +447,8 @@
         "SentencePiece tokenizer, SwiGLU activations",
         "Strong reasoning and multilingual results"
       ],
-      "diagram": "/llm-architectures/palm/diagram.svg",
-      "page": "/llm-architectures/palm/"
+      "diagram": "/lab-directory-/llm-architectures/palm/diagram.svg",
+      "page": "/lab-directory-/llm-architectures/palm/"
     },
     {
       "slug": "opt",
@@ -466,8 +466,8 @@
         "Log-scale documented training",
         "Reproducible large-model research"
       ],
-      "diagram": "/llm-architectures/opt/diagram.svg",
-      "page": "/llm-architectures/opt/"
+      "diagram": "/lab-directory-/llm-architectures/opt/diagram.svg",
+      "page": "/lab-directory-/llm-architectures/opt/"
     },
     {
       "slug": "bloom",
@@ -485,8 +485,8 @@
         "ALiBi positional embeddings",
         "Open-access large model"
       ],
-      "diagram": "/llm-architectures/bloom/diagram.svg",
-      "page": "/llm-architectures/bloom/"
+      "diagram": "/lab-directory-/llm-architectures/bloom/diagram.svg",
+      "page": "/lab-directory-/llm-architectures/bloom/"
     },
     {
       "slug": "gpt-neox",
@@ -504,8 +504,8 @@
         "Rotary position embeddings",
         "Open pipeline for large training"
       ],
-      "diagram": "/llm-architectures/gpt-neox/diagram.svg",
-      "page": "/llm-architectures/gpt-neox/"
+      "diagram": "/lab-directory-/llm-architectures/gpt-neox/diagram.svg",
+      "page": "/lab-directory-/llm-architectures/gpt-neox/"
     },
     {
       "slug": "palm-2",
@@ -523,8 +523,8 @@
         "Better reasoning and coding",
         "Powers Google products"
       ],
-      "diagram": "/llm-architectures/palm-2/diagram.svg",
-      "page": "/llm-architectures/palm-2/"
+      "diagram": "/lab-directory-/llm-architectures/palm-2/diagram.svg",
+      "page": "/lab-directory-/llm-architectures/palm-2/"
     },
     {
       "slug": "llama",
@@ -542,8 +542,8 @@
         "RMSNorm, SwiGLU, rotary embeddings",
         "Catalyzed the open-model ecosystem"
       ],
-      "diagram": "/llm-architectures/llama/diagram.svg",
-      "page": "/llm-architectures/llama/"
+      "diagram": "/lab-directory-/llm-architectures/llama/diagram.svg",
+      "page": "/lab-directory-/llm-architectures/llama/"
     },
     {
       "slug": "llama-2",
@@ -561,8 +561,8 @@
         "GQA for efficient KV cache",
         "Chat variant with RLHF"
       ],
-      "diagram": "/llm-architectures/llama-2/diagram.svg",
-      "page": "/llm-architectures/llama-2/"
+      "diagram": "/lab-directory-/llm-architectures/llama-2/diagram.svg",
+      "page": "/lab-directory-/llm-architectures/llama-2/"
     },
     {
       "slug": "llama-3",
@@ -580,8 +580,8 @@
         "15T+ token multilingual corpus",
         "Frontier open-weight performance"
       ],
-      "diagram": "/llm-architectures/llama-3/diagram.svg",
-      "page": "/llm-architectures/llama-3/"
+      "diagram": "/lab-directory-/llm-architectures/llama-3/diagram.svg",
+      "page": "/lab-directory-/llm-architectures/llama-3/"
     },
     {
       "slug": "codellama",
@@ -599,8 +599,8 @@
         "Infilling objective for code completion",
         "Up to 100K context versions"
       ],
-      "diagram": "/llm-architectures/codellama/diagram.svg",
-      "page": "/llm-architectures/codellama/"
+      "diagram": "/lab-directory-/llm-architectures/codellama/diagram.svg",
+      "page": "/lab-directory-/llm-architectures/codellama/"
     },
     {
       "slug": "mistral-7b",
@@ -618,8 +618,8 @@
         "Apache 2.0 license",
         "Strong small-model efficiency"
       ],
-      "diagram": "/llm-architectures/mistral-7b/diagram.svg",
-      "page": "/llm-architectures/mistral-7b/"
+      "diagram": "/lab-directory-/llm-architectures/mistral-7b/diagram.svg",
+      "page": "/lab-directory-/llm-architectures/mistral-7b/"
     },
     {
       "slug": "qwen",
@@ -637,8 +637,8 @@
         "32K context with extrapolation",
         "Open weights across sizes"
       ],
-      "diagram": "/llm-architectures/qwen/diagram.svg",
-      "page": "/llm-architectures/qwen/"
+      "diagram": "/lab-directory-/llm-architectures/qwen/diagram.svg",
+      "page": "/lab-directory-/llm-architectures/qwen/"
     },
     {
       "slug": "qwen2",
@@ -656,8 +656,8 @@
         "Improved multilingual and code data",
         "Dense + MoE variants"
       ],
-      "diagram": "/llm-architectures/qwen2/diagram.svg",
-      "page": "/llm-architectures/qwen2/"
+      "diagram": "/lab-directory-/llm-architectures/qwen2/diagram.svg",
+      "page": "/lab-directory-/llm-architectures/qwen2/"
     },
     {
       "slug": "qwen3",
@@ -675,8 +675,8 @@
         "Dense and MoE variants",
         "32K native, 128K extended context"
       ],
-      "diagram": "/llm-architectures/qwen3/diagram.svg",
-      "page": "/llm-architectures/qwen3/"
+      "diagram": "/lab-directory-/llm-architectures/qwen3/diagram.svg",
+      "page": "/lab-directory-/llm-architectures/qwen3/"
     },
     {
       "slug": "yi",
@@ -694,8 +694,8 @@
         "Bilingual training data",
         "Open weights"
       ],
-      "diagram": "/llm-architectures/yi/diagram.svg",
-      "page": "/llm-architectures/yi/"
+      "diagram": "/lab-directory-/llm-architectures/yi/diagram.svg",
+      "page": "/lab-directory-/llm-architectures/yi/"
     },
     {
       "slug": "deepseek-llm",
@@ -713,8 +713,8 @@
         "Strong code and math skills",
         "Open 7B/67B weights"
       ],
-      "diagram": "/llm-architectures/deepseek-llm/diagram.svg",
-      "page": "/llm-architectures/deepseek-llm/"
+      "diagram": "/lab-directory-/llm-architectures/deepseek-llm/diagram.svg",
+      "page": "/lab-directory-/llm-architectures/deepseek-llm/"
     },
     {
       "slug": "phi-1",
@@ -732,8 +732,8 @@
         "1.3B beats much larger models on coding",
         "Synthetic data generation"
       ],
-      "diagram": "/llm-architectures/phi-1/diagram.svg",
-      "page": "/llm-architectures/phi-1/"
+      "diagram": "/lab-directory-/llm-architectures/phi-1/diagram.svg",
+      "page": "/lab-directory-/llm-architectures/phi-1/"
     },
     {
       "slug": "phi-2",
@@ -751,8 +751,8 @@
         "Expanded synthetic curriculum",
         "Small-model frontier"
       ],
-      "diagram": "/llm-architectures/phi-2/diagram.svg",
-      "page": "/llm-architectures/phi-2/"
+      "diagram": "/lab-directory-/llm-architectures/phi-2/diagram.svg",
+      "page": "/lab-directory-/llm-architectures/phi-2/"
     },
     {
       "slug": "phi-3",
@@ -770,8 +770,8 @@
         "Runs on phones",
         "State-of-the-art for size"
       ],
-      "diagram": "/llm-architectures/phi-3/diagram.svg",
-      "page": "/llm-architectures/phi-3/"
+      "diagram": "/lab-directory-/llm-architectures/phi-3/diagram.svg",
+      "page": "/lab-directory-/llm-architectures/phi-3/"
     },
     {
       "slug": "gemma",
@@ -789,8 +789,8 @@
         "2B and 7B sizes",
         "KV-cache efficient"
       ],
-      "diagram": "/llm-architectures/gemma/diagram.svg",
-      "page": "/llm-architectures/gemma/"
+      "diagram": "/lab-directory-/llm-architectures/gemma/diagram.svg",
+      "page": "/lab-directory-/llm-architectures/gemma/"
     },
     {
       "slug": "gemma-2",
@@ -808,8 +808,8 @@
         "Distilled from larger teacher",
         "27B competitive with larger models"
       ],
-      "diagram": "/llm-architectures/gemma-2/diagram.svg",
-      "page": "/llm-architectures/gemma-2/"
+      "diagram": "/lab-directory-/llm-architectures/gemma-2/diagram.svg",
+      "page": "/lab-directory-/llm-architectures/gemma-2/"
     },
     {
       "slug": "gemma-3",
@@ -827,8 +827,8 @@
         "128K context",
         "1B–27B sizes"
       ],
-      "diagram": "/llm-architectures/gemma-3/diagram.svg",
-      "page": "/llm-architectures/gemma-3/"
+      "diagram": "/lab-directory-/llm-architectures/gemma-3/diagram.svg",
+      "page": "/lab-directory-/llm-architectures/gemma-3/"
     },
     {
       "slug": "falcon",
@@ -846,8 +846,8 @@
         "Multi-query attention variant",
         "Top open-model leaderboard ranks"
       ],
-      "diagram": "/llm-architectures/falcon/diagram.svg",
-      "page": "/llm-architectures/falcon/"
+      "diagram": "/lab-directory-/llm-architectures/falcon/diagram.svg",
+      "page": "/lab-directory-/llm-architectures/falcon/"
     },
     {
       "slug": "stablelm",
@@ -865,8 +865,8 @@
         "3B and 7B base + alpha variants",
         "Apache 2.0 weights"
       ],
-      "diagram": "/llm-architectures/stablelm/diagram.svg",
-      "page": "/llm-architectures/stablelm/"
+      "diagram": "/lab-directory-/llm-architectures/stablelm/diagram.svg",
+      "page": "/lab-directory-/llm-architectures/stablelm/"
     },
     {
       "slug": "olmo",
@@ -884,8 +884,8 @@
         "Dolma: 3T-token open corpus",
         "Reproducibility-first release"
       ],
-      "diagram": "/llm-architectures/olmo/diagram.svg",
-      "page": "/llm-architectures/olmo/"
+      "diagram": "/lab-directory-/llm-architectures/olmo/diagram.svg",
+      "page": "/lab-directory-/llm-architectures/olmo/"
     },
     {
       "slug": "granite",
@@ -903,8 +903,8 @@
         "Code + multilingual emphasis",
         "Apache 2.0, 3.x series"
       ],
-      "diagram": "/llm-architectures/granite/diagram.svg",
-      "page": "/llm-architectures/granite/"
+      "diagram": "/lab-directory-/llm-architectures/granite/diagram.svg",
+      "page": "/lab-directory-/llm-architectures/granite/"
     },
     {
       "slug": "command-r",
@@ -922,8 +922,8 @@
         "10 languages",
         "128K context"
       ],
-      "diagram": "/llm-architectures/command-r/diagram.svg",
-      "page": "/llm-architectures/command-r/"
+      "diagram": "/lab-directory-/llm-architectures/command-r/diagram.svg",
+      "page": "/lab-directory-/llm-architectures/command-r/"
     },
     {
       "slug": "aya",
@@ -941,8 +941,8 @@
         "Instruction-following focus",
         "Open weights"
       ],
-      "diagram": "/llm-architectures/aya/diagram.svg",
-      "page": "/llm-architectures/aya/"
+      "diagram": "/lab-directory-/llm-architectures/aya/diagram.svg",
+      "page": "/lab-directory-/llm-architectures/aya/"
     },
     {
       "slug": "mixtral-8x7b",
@@ -960,8 +960,8 @@
         "6x faster inference than 70B dense",
         "Apache 2.0"
       ],
-      "diagram": "/llm-architectures/mixtral-8x7b/diagram.svg",
-      "page": "/llm-architectures/mixtral-8x7b/"
+      "diagram": "/lab-directory-/llm-architectures/mixtral-8x7b/diagram.svg",
+      "page": "/lab-directory-/llm-architectures/mixtral-8x7b/"
     },
     {
       "slug": "mixtral-8x22b",
@@ -979,8 +979,8 @@
         "64K context",
         "Frontier open MoE"
       ],
-      "diagram": "/llm-architectures/mixtral-8x22b/diagram.svg",
-      "page": "/llm-architectures/mixtral-8x22b/"
+      "diagram": "/lab-directory-/llm-architectures/mixtral-8x22b/diagram.svg",
+      "page": "/lab-directory-/llm-architectures/mixtral-8x22b/"
     },
     {
       "slug": "deepseek-v2",
@@ -998,8 +998,8 @@
         "Fine-grained experts with shared experts",
         "128K context"
       ],
-      "diagram": "/llm-architectures/deepseek-v2/diagram.svg",
-      "page": "/llm-architectures/deepseek-v2/"
+      "diagram": "/lab-directory-/llm-architectures/deepseek-v2/diagram.svg",
+      "page": "/lab-directory-/llm-architectures/deepseek-v2/"
     },
     {
       "slug": "deepseek-v3",
@@ -1017,8 +1017,8 @@
         "Multi-token prediction training",
         "671B total, 37B active per token"
       ],
-      "diagram": "/llm-architectures/deepseek-v3/diagram.svg",
-      "page": "/llm-architectures/deepseek-v3/"
+      "diagram": "/lab-directory-/llm-architectures/deepseek-v3/diagram.svg",
+      "page": "/lab-directory-/llm-architectures/deepseek-v3/"
     },
     {
       "slug": "deepseek-r1",
@@ -1036,8 +1036,8 @@
         "Cold-start data before RL",
         "Distills: 1.5B–70B Qwen/Llama"
       ],
-      "diagram": "/llm-architectures/deepseek-r1/diagram.svg",
-      "page": "/llm-architectures/deepseek-r1/"
+      "diagram": "/lab-directory-/llm-architectures/deepseek-r1/diagram.svg",
+      "page": "/lab-directory-/llm-architectures/deepseek-r1/"
     },
     {
       "slug": "grok-1",
@@ -1055,8 +1055,8 @@
         "8 experts, 2 active",
         "128K context"
       ],
-      "diagram": "/llm-architectures/grok-1/diagram.svg",
-      "page": "/llm-architectures/grok-1/"
+      "diagram": "/lab-directory-/llm-architectures/grok-1/diagram.svg",
+      "page": "/lab-directory-/llm-architectures/grok-1/"
     },
     {
       "slug": "dbrx",
@@ -1074,8 +1074,8 @@
         "12T token DBRX corpus",
         "Open weights"
       ],
-      "diagram": "/llm-architectures/dbrx/diagram.svg",
-      "page": "/llm-architectures/dbrx/"
+      "diagram": "/lab-directory-/llm-architectures/dbrx/diagram.svg",
+      "page": "/lab-directory-/llm-architectures/dbrx/"
     },
     {
       "slug": "qwen1.5-moe",
@@ -1093,8 +1093,8 @@
         "2.7B active of 14.3B total",
         "Efficient small MoE"
       ],
-      "diagram": "/llm-architectures/qwen1.5-moe/diagram.svg",
-      "page": "/llm-architectures/qwen1.5-moe/"
+      "diagram": "/lab-directory-/llm-architectures/qwen1.5-moe/diagram.svg",
+      "page": "/lab-directory-/llm-architectures/qwen1.5-moe/"
     },
     {
       "slug": "gshard",
@@ -1112,8 +1112,8 @@
         "Capacity factor controls sparsity",
         "Multilingual translation at scale"
       ],
-      "diagram": "/llm-architectures/gshard/diagram.svg",
-      "page": "/llm-architectures/gshard/"
+      "diagram": "/lab-directory-/llm-architectures/gshard/diagram.svg",
+      "page": "/lab-directory-/llm-architectures/gshard/"
     },
     {
       "slug": "switch-transformer",
@@ -1131,8 +1131,8 @@
         "Simplified routing, stable training",
         "1.6T parameters"
       ],
-      "diagram": "/llm-architectures/switch-transformer/diagram.svg",
-      "page": "/llm-architectures/switch-transformer/"
+      "diagram": "/lab-directory-/llm-architectures/switch-transformer/diagram.svg",
+      "page": "/lab-directory-/llm-architectures/switch-transformer/"
     },
     {
       "slug": "deepseek-moe",
@@ -1150,8 +1150,8 @@
         "2.8B active of 16B total",
         "Better than 2.8B dense at same compute"
       ],
-      "diagram": "/llm-architectures/deepseek-moe/diagram.svg",
-      "page": "/llm-architectures/deepseek-moe/"
+      "diagram": "/lab-directory-/llm-architectures/deepseek-moe/diagram.svg",
+      "page": "/lab-directory-/llm-architectures/deepseek-moe/"
     },
     {
       "slug": "mamba",
@@ -1169,8 +1169,8 @@
         "Hardware-aware parallel scan",
         "Linear scaling, 5x faster than Transformers"
       ],
-      "diagram": "/llm-architectures/mamba/diagram.svg",
-      "page": "/llm-architectures/mamba/"
+      "diagram": "/lab-directory-/llm-architectures/mamba/diagram.svg",
+      "page": "/lab-directory-/llm-architectures/mamba/"
     },
     {
       "slug": "mamba-2",
@@ -1188,8 +1188,8 @@
         "8x faster training than Mamba",
         "State-space duality to attention"
       ],
-      "diagram": "/llm-architectures/mamba-2/diagram.svg",
-      "page": "/llm-architectures/mamba-2/"
+      "diagram": "/lab-directory-/llm-architectures/mamba-2/diagram.svg",
+      "page": "/lab-directory-/llm-architectures/mamba-2/"
     },
     {
       "slug": "s4",
@@ -1207,8 +1207,8 @@
         "Long-range dependency modeling",
         "Foundation of modern SSMs"
       ],
-      "diagram": "/llm-architectures/s4/diagram.svg",
-      "page": "/llm-architectures/s4/"
+      "diagram": "/lab-directory-/llm-architectures/s4/diagram.svg",
+      "page": "/lab-directory-/llm-architectures/s4/"
     },
     {
       "slug": "s5",
@@ -1226,8 +1226,8 @@
         "Fully parallel scan",
         "Simpler, faster SSM"
       ],
-      "diagram": "/llm-architectures/s5/diagram.svg",
-      "page": "/llm-architectures/s5/"
+      "diagram": "/lab-directory-/llm-architectures/s5/diagram.svg",
+      "page": "/lab-directory-/llm-architectures/s5/"
     },
     {
       "slug": "hyena",
@@ -1245,8 +1245,8 @@
         "Data-controlled linear operators",
         "Subquadratic sequence modeling"
       ],
-      "diagram": "/llm-architectures/hyena/diagram.svg",
-      "page": "/llm-architectures/hyena/"
+      "diagram": "/lab-directory-/llm-architectures/hyena/diagram.svg",
+      "page": "/lab-directory-/llm-architectures/hyena/"
     },
     {
       "slug": "rwkv",
@@ -1264,8 +1264,8 @@
         "Time-mixing and channel-mixing blocks",
         "Train parallel, infer recurrent"
       ],
-      "diagram": "/llm-architectures/rwkv/diagram.svg",
-      "page": "/llm-architectures/rwkv/"
+      "diagram": "/lab-directory-/llm-architectures/rwkv/diagram.svg",
+      "page": "/lab-directory-/llm-architectures/rwkv/"
     },
     {
       "slug": "retnet",
@@ -1283,8 +1283,8 @@
         "Retention mechanism replaces attention",
         "O(1) inference cost"
       ],
-      "diagram": "/llm-architectures/retnet/diagram.svg",
-      "page": "/llm-architectures/retnet/"
+      "diagram": "/lab-directory-/llm-architectures/retnet/diagram.svg",
+      "page": "/lab-directory-/llm-architectures/retnet/"
     },
     {
       "slug": "jamba",
@@ -1302,8 +1302,8 @@
         "256K context",
         "High throughput at 52B"
       ],
-      "diagram": "/llm-architectures/jamba/diagram.svg",
-      "page": "/llm-architectures/jamba/"
+      "diagram": "/lab-directory-/llm-architectures/jamba/diagram.svg",
+      "page": "/lab-directory-/llm-architectures/jamba/"
     },
     {
       "slug": "griffin",
@@ -1321,8 +1321,8 @@
         "Better scaling than pure SSM",
         "DeepMind's hybrid design"
       ],
-      "diagram": "/llm-architectures/griffin/diagram.svg",
-      "page": "/llm-architectures/griffin/"
+      "diagram": "/lab-directory-/llm-architectures/griffin/diagram.svg",
+      "page": "/lab-directory-/llm-architectures/griffin/"
     },
     {
       "slug": "recurrentgemma",
@@ -1340,8 +1340,8 @@
         "2B/9B sizes",
         "Fast on-device inference"
       ],
-      "diagram": "/llm-architectures/recurrentgemma/diagram.svg",
-      "page": "/llm-architectures/recurrentgemma/"
+      "diagram": "/lab-directory-/llm-architectures/recurrentgemma/diagram.svg",
+      "page": "/lab-directory-/llm-architectures/recurrentgemma/"
     },
     {
       "slug": "zamba",
@@ -1359,8 +1359,8 @@
         "Mamba layers between attention",
         "7B with 128K context potential"
       ],
-      "diagram": "/llm-architectures/zamba/diagram.svg",
-      "page": "/llm-architectures/zamba/"
+      "diagram": "/lab-directory-/llm-architectures/zamba/diagram.svg",
+      "page": "/lab-directory-/llm-architectures/zamba/"
     },
     {
       "slug": "samba",
@@ -1378,8 +1378,8 @@
         "Linear complexity with attention quality",
         "3.8B long-context model"
       ],
-      "diagram": "/llm-architectures/samba/diagram.svg",
-      "page": "/llm-architectures/samba/"
+      "diagram": "/lab-directory-/llm-architectures/samba/diagram.svg",
+      "page": "/lab-directory-/llm-architectures/samba/"
     },
     {
       "slug": "gated-delta-net",
@@ -1397,8 +1397,8 @@
         "Chunkwise parallel training",
         "Gated linear attention"
       ],
-      "diagram": "/llm-architectures/gated-delta-net/diagram.svg",
-      "page": "/llm-architectures/gated-delta-net/"
+      "diagram": "/lab-directory-/llm-architectures/gated-delta-net/diagram.svg",
+      "page": "/lab-directory-/llm-architectures/gated-delta-net/"
     },
     {
       "slug": "titans",
@@ -1416,8 +1416,8 @@
         "Surprise-driven memory updates",
         "Memory as a learnable module"
       ],
-      "diagram": "/llm-architectures/titans/diagram.svg",
-      "page": "/llm-architectures/titans/"
+      "diagram": "/lab-directory-/llm-architectures/titans/diagram.svg",
+      "page": "/lab-directory-/llm-architectures/titans/"
     },
     {
       "slug": "ttt",
@@ -1435,8 +1435,8 @@
         "Inner-loop learning per token",
         "Memory updated online"
       ],
-      "diagram": "/llm-architectures/ttt/diagram.svg",
-      "page": "/llm-architectures/ttt/"
+      "diagram": "/lab-directory-/llm-architectures/ttt/diagram.svg",
+      "page": "/lab-directory-/llm-architectures/ttt/"
     },
     {
       "slug": "h-net",
@@ -1454,8 +1454,8 @@
         "Hierarchical sequence processing",
         "Byte-level modeling"
       ],
-      "diagram": "/llm-architectures/h-net/diagram.svg",
-      "page": "/llm-architectures/h-net/"
+      "diagram": "/lab-directory-/llm-architectures/h-net/diagram.svg",
+      "page": "/lab-directory-/llm-architectures/h-net/"
     },
     {
       "slug": "megabyte",
@@ -1473,8 +1473,8 @@
         "Global attention over patches",
         "Robust multilingual modeling"
       ],
-      "diagram": "/llm-architectures/megabyte/diagram.svg",
-      "page": "/llm-architectures/megabyte/"
+      "diagram": "/lab-directory-/llm-architectures/megabyte/diagram.svg",
+      "page": "/lab-directory-/llm-architectures/megabyte/"
     },
     {
       "slug": "blt",
@@ -1492,8 +1492,8 @@
         "Cross-attention between patches",
         "8B matches 70B token models"
       ],
-      "diagram": "/llm-architectures/blt/diagram.svg",
-      "page": "/llm-architectures/blt/"
+      "diagram": "/lab-directory-/llm-architectures/blt/diagram.svg",
+      "page": "/lab-directory-/llm-architectures/blt/"
     },
     {
       "slug": "clip",
@@ -1511,8 +1511,8 @@
         "Zero-shot image classification",
         "Foundation for vision-language models"
       ],
-      "diagram": "/llm-architectures/clip/diagram.svg",
-      "page": "/llm-architectures/clip/"
+      "diagram": "/lab-directory-/llm-architectures/clip/diagram.svg",
+      "page": "/lab-directory-/llm-architectures/clip/"
     },
     {
       "slug": "llava",
@@ -1530,8 +1530,8 @@
         "Simple linear projector from vision to LLM",
         "Open multimodal chat model"
       ],
-      "diagram": "/llm-architectures/llava/diagram.svg",
-      "page": "/llm-architectures/llava/"
+      "diagram": "/lab-directory-/llm-architectures/llava/diagram.svg",
+      "page": "/lab-directory-/llm-architectures/llava/"
     },
     {
       "slug": "blip-2",
@@ -1549,8 +1549,8 @@
         "Two-stage pretraining",
         "Parameter-efficient multimodal alignment"
       ],
-      "diagram": "/llm-architectures/blip-2/diagram.svg",
-      "page": "/llm-architectures/blip-2/"
+      "diagram": "/lab-directory-/llm-architectures/blip-2/diagram.svg",
+      "page": "/lab-directory-/llm-architectures/blip-2/"
     },
     {
       "slug": "flamingo",
@@ -1568,8 +1568,8 @@
         "Interleaved image/text few-shot",
         "80B with visual inputs"
       ],
-      "diagram": "/llm-architectures/flamingo/diagram.svg",
-      "page": "/llm-architectures/flamingo/"
+      "diagram": "/lab-directory-/llm-architectures/flamingo/diagram.svg",
+      "page": "/lab-directory-/llm-architectures/flamingo/"
     },
     {
       "slug": "fuyu-8b",
@@ -1587,8 +1587,8 @@
         "No separate image encoder",
         "Simple multimodal design"
       ],
-      "diagram": "/llm-architectures/fuyu-8b/diagram.svg",
-      "page": "/llm-architectures/fuyu-8b/"
+      "diagram": "/lab-directory-/llm-architectures/fuyu-8b/diagram.svg",
+      "page": "/lab-directory-/llm-architectures/fuyu-8b/"
     },
     {
       "slug": "pix2struct",
@@ -1606,8 +1606,8 @@
         "Variable-resolution image inputs",
         "UI and document parsing"
       ],
-      "diagram": "/llm-architectures/pix2struct/diagram.svg",
-      "page": "/llm-architectures/pix2struct/"
+      "diagram": "/lab-directory-/llm-architectures/pix2struct/diagram.svg",
+      "page": "/lab-directory-/llm-architectures/pix2struct/"
     },
     {
       "slug": "pali",
@@ -1625,8 +1625,8 @@
         "Multilingual captioning",
         "Scales to 17B"
       ],
-      "diagram": "/llm-architectures/pali/diagram.svg",
-      "page": "/llm-architectures/pali/"
+      "diagram": "/lab-directory-/llm-architectures/pali/diagram.svg",
+      "page": "/lab-directory-/llm-architectures/pali/"
     },
     {
       "slug": "qwen-vl",
@@ -1644,8 +1644,8 @@
         "Multi-image understanding",
         "Open VL chat"
       ],
-      "diagram": "/llm-architectures/qwen-vl/diagram.svg",
-      "page": "/llm-architectures/qwen-vl/"
+      "diagram": "/lab-directory-/llm-architectures/qwen-vl/diagram.svg",
+      "page": "/lab-directory-/llm-architectures/qwen-vl/"
     },
     {
       "slug": "kosmos-2",
@@ -1663,8 +1663,8 @@
         "Multimodal pretraining with grounding data",
         "Referring expressions"
       ],
-      "diagram": "/llm-architectures/kosmos-2/diagram.svg",
-      "page": "/llm-architectures/kosmos-2/"
+      "diagram": "/lab-directory-/llm-architectures/kosmos-2/diagram.svg",
+      "page": "/lab-directory-/llm-architectures/kosmos-2/"
     },
     {
       "slug": "internvl",
@@ -1682,8 +1682,8 @@
         "Contrastive + generative training",
         "Strong OCR and multimodal benchmarks"
       ],
-      "diagram": "/llm-architectures/internvl/diagram.svg",
-      "page": "/llm-architectures/internvl/"
+      "diagram": "/lab-directory-/llm-architectures/internvl/diagram.svg",
+      "page": "/lab-directory-/llm-architectures/internvl/"
     },
     {
       "slug": "llada",
@@ -1701,8 +1701,8 @@
         "Uniform-time masking schedule",
         "Parallel token decoding"
       ],
-      "diagram": "/llm-architectures/llada/diagram.svg",
-      "page": "/llm-architectures/llada/"
+      "diagram": "/lab-directory-/llm-architectures/llada/diagram.svg",
+      "page": "/lab-directory-/llm-architectures/llada/"
     },
     {
       "slug": "mercury",
@@ -1720,8 +1720,8 @@
         "Coarse-to-fine refinement",
         "Fast speculative-style decoding"
       ],
-      "diagram": "/llm-architectures/mercury/diagram.svg",
-      "page": "/llm-architectures/mercury/"
+      "diagram": "/lab-directory-/llm-architectures/mercury/diagram.svg",
+      "page": "/lab-directory-/llm-architectures/mercury/"
     },
     {
       "slug": "flashattention",
@@ -1739,8 +1739,8 @@
         "2-4x faster, linear memory",
         "Standard in modern training"
       ],
-      "diagram": "/llm-architectures/flashattention/diagram.svg",
-      "page": "/llm-architectures/flashattention/"
+      "diagram": "/lab-directory-/llm-architectures/flashattention/diagram.svg",
+      "page": "/lab-directory-/llm-architectures/flashattention/"
     },
     {
       "slug": "pagedattention",
@@ -1758,8 +1758,8 @@
         "Continuous batching",
         "De facto serving standard"
       ],
-      "diagram": "/llm-architectures/pagedattention/diagram.svg",
-      "page": "/llm-architectures/pagedattention/"
+      "diagram": "/lab-directory-/llm-architectures/pagedattention/diagram.svg",
+      "page": "/lab-directory-/llm-architectures/pagedattention/"
     },
     {
       "slug": "o1",
@@ -1777,8 +1777,8 @@
         "RL for reasoning strategies",
         "New test-time compute paradigm"
       ],
-      "diagram": "/llm-architectures/o1/diagram.svg",
-      "page": "/llm-architectures/o1/"
+      "diagram": "/lab-directory-/llm-architectures/o1/diagram.svg",
+      "page": "/lab-directory-/llm-architectures/o1/"
     }
   ]
 }
