@@ -1,0 +1,19 @@
+{
+  "slug": "gemma",
+  "name": "Gemma",
+  "year": 2024,
+  "organization": "Google",
+  "category": "Decoder-only",
+  "layers": 28,
+  "parameters": "7B",
+  "context": "8192 tokens",
+  "paper": "https://arxiv.org/abs/2403.08295",
+  "description": "Lightweight open models from Google built from Gemini research, with a responsible-use license.",
+  "key_points": [
+    "Derived from Gemini architecture",
+    "2B and 7B sizes",
+    "KV-cache efficient"
+  ],
+  "diagram": "/lab-directory-/llm-architectures/gemma/diagram.svg",
+  "page": "/lab-directory-/llm-architectures/gemma/"
+}

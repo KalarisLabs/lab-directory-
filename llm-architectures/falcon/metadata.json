@@ -1,0 +1,19 @@
+{
+  "slug": "falcon",
+  "name": "Falcon",
+  "year": 2023,
+  "organization": "TII",
+  "category": "Decoder-only",
+  "layers": 40,
+  "parameters": "40B",
+  "context": "2048 tokens",
+  "paper": "https://falconllm.tii.ae/",
+  "description": "Models trained on RefinedWeb, a heavily filtered web corpus, with multi-query attention.",
+  "key_points": [
+    "Data-centric web filtering",
+    "Multi-query attention variant",
+    "Top open-model leaderboard ranks"
+  ],
+  "diagram": "/lab-directory-/llm-architectures/falcon/diagram.svg",
+  "page": "/lab-directory-/llm-architectures/falcon/"
+}

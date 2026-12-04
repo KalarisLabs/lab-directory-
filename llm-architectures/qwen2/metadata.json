@@ -1,0 +1,19 @@
+{
+  "slug": "qwen2",
+  "name": "Qwen2",
+  "year": 2024,
+  "organization": "Alibaba",
+  "category": "Decoder-only",
+  "layers": 80,
+  "parameters": "72B",
+  "context": "131072 tokens",
+  "paper": "https://arxiv.org/abs/2407.10671",
+  "description": "Next-gen Qwen with 128K context, better multilingual and coding, and a 7T-token training corpus.",
+  "key_points": [
+    "128K context via YaRN-style extrapolation",
+    "Improved multilingual and code data",
+    "Dense + MoE variants"
+  ],
+  "diagram": "/lab-directory-/llm-architectures/qwen2/diagram.svg",
+  "page": "/lab-directory-/llm-architectures/qwen2/"
+}

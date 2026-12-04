@@ -1,0 +1,19 @@
+{
+  "slug": "t5",
+  "name": "T5",
+  "year": 2019,
+  "organization": "Google",
+  "category": "Encoder-decoder",
+  "layers": 12,
+  "parameters": "220M",
+  "context": "512 tokens",
+  "paper": "https://arxiv.org/abs/1910.10683",
+  "description": "Text-to-Text Transfer Transformer: frames every NLP problem as text-to-text with a unified encoder-decoder.",
+  "key_points": [
+    "Unified text-to-text framework",
+    "Span-corruption pretraining objective",
+    "Encoder-decoder with relative positions"
+  ],
+  "diagram": "/lab-directory-/llm-architectures/t5/diagram.svg",
+  "page": "/lab-directory-/llm-architectures/t5/"
+}

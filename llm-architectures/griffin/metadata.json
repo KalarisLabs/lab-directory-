@@ -1,0 +1,19 @@
+{
+  "slug": "griffin",
+  "name": "Griffin",
+  "year": 2024,
+  "organization": "Google",
+  "category": "Hybrid",
+  "layers": 32,
+  "parameters": "—",
+  "context": "—",
+  "paper": "https://arxiv.org/abs/2402.19427",
+  "description": "Hybrid architecture combining linear recurrences (RG-LRU) with local attention, outperforming Mamba at same scale.",
+  "key_points": [
+    "RG-LRU recurrent blocks + attention",
+    "Better scaling than pure SSM",
+    "DeepMind's hybrid design"
+  ],
+  "diagram": "/lab-directory-/llm-architectures/griffin/diagram.svg",
+  "page": "/lab-directory-/llm-architectures/griffin/"
+}

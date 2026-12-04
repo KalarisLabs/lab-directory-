@@ -1,0 +1,19 @@
+{
+  "slug": "blt",
+  "name": "Byte Latent Transformer",
+  "year": 2024,
+  "organization": "Meta",
+  "category": "Decoder-only",
+  "layers": 28,
+  "parameters": "8B",
+  "context": "—",
+  "paper": "https://arxiv.org/abs/2412.09871",
+  "description": "Tokenizer-free LLM that dynamically patches bytes based on entropy, robust to noise and multilingual text.",
+  "key_points": [
+    "Dynamic byte patching via entropy",
+    "Cross-attention between patches",
+    "8B matches 70B token models"
+  ],
+  "diagram": "/lab-directory-/llm-architectures/blt/diagram.svg",
+  "page": "/lab-directory-/llm-architectures/blt/"
+}

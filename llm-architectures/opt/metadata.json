@@ -1,0 +1,19 @@
+{
+  "slug": "opt",
+  "name": "OPT",
+  "year": 2022,
+  "organization": "Meta",
+  "category": "Decoder-only",
+  "layers": 96,
+  "parameters": "175B",
+  "context": "2048 tokens",
+  "paper": "https://arxiv.org/abs/2205.01068",
+  "description": "Open Pre-trained Transformer: a fully open suite from 125M to 175B parameters matching GPT-3 performance.",
+  "key_points": [
+    "Full open release of weights and code",
+    "Log-scale documented training",
+    "Reproducible large-model research"
+  ],
+  "diagram": "/lab-directory-/llm-architectures/opt/diagram.svg",
+  "page": "/lab-directory-/llm-architectures/opt/"
+}

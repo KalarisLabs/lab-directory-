@@ -1,0 +1,19 @@
+{
+  "slug": "olmo",
+  "name": "OLMo",
+  "year": 2024,
+  "organization": "AI2",
+  "category": "Decoder-only",
+  "layers": 32,
+  "parameters": "7B",
+  "context": "4096 tokens",
+  "paper": "https://arxiv.org/abs/2402.00838",
+  "description": "Fully open language model with open data (Dolma), code, and training details from AI2.",
+  "key_points": [
+    "Open weights, data, and code",
+    "Dolma: 3T-token open corpus",
+    "Reproducibility-first release"
+  ],
+  "diagram": "/lab-directory-/llm-architectures/olmo/diagram.svg",
+  "page": "/lab-directory-/llm-architectures/olmo/"
+}

@@ -1,0 +1,19 @@
+{
+  "slug": "deepseek-v2",
+  "name": "DeepSeek-V2",
+  "year": 2024,
+  "organization": "DeepSeek",
+  "category": "Mixture-of-Experts",
+  "layers": 60,
+  "parameters": "236B total / 21B active",
+  "context": "128000 tokens",
+  "paper": "https://arxiv.org/abs/2405.04434",
+  "description": "MoE model introducing Multi-head Latent Attention for KV-cache compression plus deep expert specialization.",
+  "key_points": [
+    "MLA: compressed latent KV cache",
+    "Fine-grained experts with shared experts",
+    "128K context"
+  ],
+  "diagram": "/lab-directory-/llm-architectures/deepseek-v2/diagram.svg",
+  "page": "/lab-directory-/llm-architectures/deepseek-v2/"
+}

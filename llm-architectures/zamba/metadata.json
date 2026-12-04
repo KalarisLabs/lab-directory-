@@ -1,0 +1,19 @@
+{
+  "slug": "zamba",
+  "name": "Zamba",
+  "year": 2024,
+  "organization": "Zyphra",
+  "category": "Hybrid",
+  "layers": 32,
+  "parameters": "7B",
+  "context": "—",
+  "paper": "https://arxiv.org/abs/2405.16712",
+  "description": "Hybrid where a single shared attention layer is placed every few Mamba layers, keeping quality with SSM speed.",
+  "key_points": [
+    "One shared attention layer per stack",
+    "Mamba layers between attention",
+    "7B with 128K context potential"
+  ],
+  "diagram": "/lab-directory-/llm-architectures/zamba/diagram.svg",
+  "page": "/lab-directory-/llm-architectures/zamba/"
+}

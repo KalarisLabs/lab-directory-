@@ -1,0 +1,19 @@
+{
+  "slug": "albert",
+  "name": "ALBERT",
+  "year": 2019,
+  "organization": "Google",
+  "category": "Encoder-only",
+  "layers": 12,
+  "parameters": "12M",
+  "context": "512 tokens",
+  "paper": "https://arxiv.org/abs/1909.11942",
+  "description": "A Lite BERT with parameter-sharing across layers and factorized embeddings, cutting parameters by an order of magnitude.",
+  "key_points": [
+    "Cross-layer parameter sharing",
+    "Sentence-order prediction instead of NSP",
+    "Same accuracy with far fewer parameters"
+  ],
+  "diagram": "/lab-directory-/llm-architectures/albert/diagram.svg",
+  "page": "/lab-directory-/llm-architectures/albert/"
+}

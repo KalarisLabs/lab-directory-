@@ -1,0 +1,19 @@
+{
+  "slug": "gpt-neo",
+  "name": "GPT-Neo",
+  "year": 2021,
+  "organization": "EleutherAI",
+  "category": "Decoder-only",
+  "layers": 24,
+  "parameters": "1.3B",
+  "context": "2048 tokens",
+  "paper": "https://arxiv.org/abs/2204.06745",
+  "description": "An open replication of GPT-3 trained on the Pile, released with weights by the EleutherAI collective.",
+  "key_points": [
+    "Fully open weights and data",
+    "Community-trained GPT-3 alternative",
+    "Democratized large-model access"
+  ],
+  "diagram": "/lab-directory-/llm-architectures/gpt-neo/diagram.svg",
+  "page": "/lab-directory-/llm-architectures/gpt-neo/"
+}

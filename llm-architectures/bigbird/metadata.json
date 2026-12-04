@@ -1,0 +1,19 @@
+{
+  "slug": "bigbird",
+  "name": "BigBird",
+  "year": 2020,
+  "organization": "Google",
+  "category": "Encoder-only",
+  "layers": 12,
+  "parameters": "110M",
+  "context": "4096 tokens",
+  "paper": "https://arxiv.org/abs/2007.14062",
+  "description": "Sparse attention combining random, windowed, and global attention, proven Turing-complete for sequence functions.",
+  "key_points": [
+    "Random + window + global attention blocks",
+    "Theoretically justified sparse attention",
+    "Scales to long sequences"
+  ],
+  "diagram": "/lab-directory-/llm-architectures/bigbird/diagram.svg",
+  "page": "/lab-directory-/llm-architectures/bigbird/"
+}

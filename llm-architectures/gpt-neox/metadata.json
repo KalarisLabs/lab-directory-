@@ -1,0 +1,19 @@
+{
+  "slug": "gpt-neox",
+  "name": "GPT-NeoX",
+  "year": 2022,
+  "organization": "EleutherAI",
+  "category": "Decoder-only",
+  "layers": 44,
+  "parameters": "20B",
+  "context": "2048 tokens",
+  "paper": "https://github.com/EleutherAI/gpt-neox",
+  "description": "A 20B open model trained with the Megatron-DeepSpeed stack, with fully open training pipeline.",
+  "key_points": [
+    "Megatron + DeepSpeed training stack",
+    "Rotary position embeddings",
+    "Open pipeline for large training"
+  ],
+  "diagram": "/lab-directory-/llm-architectures/gpt-neox/diagram.svg",
+  "page": "/lab-directory-/llm-architectures/gpt-neox/"
+}

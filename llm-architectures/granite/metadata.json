@@ -1,0 +1,19 @@
+{
+  "slug": "granite",
+  "name": "Granite",
+  "year": 2024,
+  "organization": "IBM",
+  "category": "Decoder-only",
+  "layers": 48,
+  "parameters": "34B",
+  "context": "4096 tokens",
+  "paper": "https://arxiv.org/abs/2405.04324",
+  "description": "IBM's open enterprise model family trained on curated, license-cleared data with long-context variants.",
+  "key_points": [
+    "Enterprise-focused data curation",
+    "Code + multilingual emphasis",
+    "Apache 2.0, 3.x series"
+  ],
+  "diagram": "/lab-directory-/llm-architectures/granite/diagram.svg",
+  "page": "/lab-directory-/llm-architectures/granite/"
+}

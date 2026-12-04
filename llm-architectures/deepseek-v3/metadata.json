@@ -1,0 +1,19 @@
+{
+  "slug": "deepseek-v3",
+  "name": "DeepSeek-V3",
+  "year": 2024,
+  "organization": "DeepSeek",
+  "category": "Mixture-of-Experts",
+  "layers": 61,
+  "parameters": "671B total / 37B active",
+  "context": "128000 tokens",
+  "paper": "https://arxiv.org/abs/2412.19437",
+  "description": "671B-total MoE trained with auxiliary-loss-free load balancing and multi-token prediction.",
+  "key_points": [
+    "Loss-free MoE load balancing",
+    "Multi-token prediction training",
+    "671B total, 37B active per token"
+  ],
+  "diagram": "/lab-directory-/llm-architectures/deepseek-v3/diagram.svg",
+  "page": "/lab-directory-/llm-architectures/deepseek-v3/"
+}

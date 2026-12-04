@@ -1,0 +1,19 @@
+{
+  "slug": "blip-2",
+  "name": "BLIP-2",
+  "year": 2023,
+  "organization": "Salesforce",
+  "category": "Multimodal",
+  "layers": 48,
+  "parameters": "—",
+  "context": "—",
+  "paper": "https://arxiv.org/abs/2301.12597",
+  "description": "Bootstrapping Language-Image Pretraining with a lightweight Q-Former bridging frozen vision and language models.",
+  "key_points": [
+    "Frozen encoders + trainable Q-Former",
+    "Two-stage pretraining",
+    "Parameter-efficient multimodal alignment"
+  ],
+  "diagram": "/lab-directory-/llm-architectures/blip-2/diagram.svg",
+  "page": "/lab-directory-/llm-architectures/blip-2/"
+}

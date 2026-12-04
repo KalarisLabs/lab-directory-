@@ -1,0 +1,19 @@
+{
+  "slug": "pagedattention",
+  "name": "PagedAttention (vLLM)",
+  "year": 2023,
+  "organization": "UC Berkeley",
+  "category": "Inference system",
+  "layers": "—",
+  "parameters": "—",
+  "context": "—",
+  "paper": "https://arxiv.org/abs/2309.06180",
+  "description": "OS-style paged virtual memory for KV cache, enabling near-zero waste and high-throughput LLM serving.",
+  "key_points": [
+    "Paged KV-cache blocks",
+    "Continuous batching",
+    "De facto serving standard"
+  ],
+  "diagram": "/lab-directory-/llm-architectures/pagedattention/diagram.svg",
+  "page": "/lab-directory-/llm-architectures/pagedattention/"
+}

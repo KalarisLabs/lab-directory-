@@ -1,0 +1,19 @@
+{
+  "slug": "fuyu-8b",
+  "name": "Fuyu-8B",
+  "year": 2023,
+  "organization": "Adept",
+  "category": "Multimodal",
+  "layers": 36,
+  "parameters": "8B",
+  "context": "—",
+  "paper": "https://www.adept.ai/blog/fuyu-8b",
+  "description": "Multimodal transformer that feeds image patches directly into a decoder-only LM without a separate vision encoder.",
+  "key_points": [
+    "Patch embeddings straight into the LLM",
+    "No separate image encoder",
+    "Simple multimodal design"
+  ],
+  "diagram": "/lab-directory-/llm-architectures/fuyu-8b/diagram.svg",
+  "page": "/lab-directory-/llm-architectures/fuyu-8b/"
+}

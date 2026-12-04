@@ -1,0 +1,19 @@
+{
+  "slug": "phi-1",
+  "name": "Phi-1",
+  "year": 2023,
+  "organization": "Microsoft",
+  "category": "Decoder-only",
+  "layers": 24,
+  "parameters": "1.3B",
+  "context": "2048 tokens",
+  "paper": "https://arxiv.org/abs/2306.11644",
+  "description": "'Textbooks Are All You Need': a small model trained on high-quality synthetic textbook data.",
+  "key_points": [
+    "Quality over quantity in data",
+    "1.3B beats much larger models on coding",
+    "Synthetic data generation"
+  ],
+  "diagram": "/lab-directory-/llm-architectures/phi-1/diagram.svg",
+  "page": "/lab-directory-/llm-architectures/phi-1/"
+}

@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://kalarislabs.github.io/lab-directory-/lab-directory-/sitemap.xml

@@ -1,0 +1,178 @@
+# Fanout Clone — agent-native AI engineering resource hub
+
+> Curated resources, courses, labs, and an 80+ entry LLM architecture library.
+> Full machine-readable catalogs under /data/*.json; see /agents/manifest.json.
+
+## Start
+- [Fanout Clone — AI Research, System Design & Agents](/lab-directory-/index.html): Mapped learning and curated resources for AI agents and the humans building them.
+
+## courses
+- [Course — AI Engineering](/lab-directory-/courses/ai-engineering/index.html): AI Engineering: 9 modules, 43 lessons.
+- [Course — AI Research](/lab-directory-/courses/ai-research/index.html): AI Research: 6 modules, 18 lessons.
+- [Courses](/lab-directory-/courses/index.html): Five course tracks: AI Engineering, AI Research, System Design, Inference Engineering, ML Math.
+- [Course — Inference Engineering](/lab-directory-/courses/inference-engineering/index.html): Inference Engineering: 6 modules, 18 lessons.
+- [Course — Machine Learning Mathematics](/lab-directory-/courses/ml-math/index.html): Machine Learning Mathematics: 6 modules, 18 lessons.
+- [Course — System Design In Depth](/lab-directory-/courses/system-design/index.html): System Design In Depth: 6 modules, 18 lessons.
+
+## labs
+- [Lab — Agent Control Room](/lab-directory-/labs/agent-control-room/index.html): Watch an agent loop: plan, act, observe.
+- [Lab — Attention Visualizer](/lab-directory-/labs/attention-visualizer/index.html): Watch attention heads focus across tokens.
+- [Lab — Context Explorer](/lab-directory-/labs/context-explorer/index.html): How much fits in a context window, and what it costs.
+- [Lab — Embedding Projector](/lab-directory-/labs/embedding-projector/index.html): Explore semantic space of embeddings.
+- [Labs](/lab-directory-/labs/index.html): 16 interactive labs.
+- [Lab — KV Cache & Inference Memory Lab](/lab-directory-/labs/kv-cache-lab/index.html): How KV cache grows and how paging changes throughput.
+- [Lab — Loss Curves Lab](/lab-directory-/labs/loss-curve-lab/index.html): Read training curves like a practitioner.
+- [Lab — Math Decoder](/lab-directory-/labs/math-decoder/index.html): Decode the notation used in research papers.
+- [Lab — Model Router](/lab-directory-/labs/model-router/index.html): Route prompts to the cheapest model that passes.
+- [Lab — Cost/Quality Pareto Explorer](/lab-directory-/labs/pareto-explorer/index.html): Compare models on price vs quality curves.
+- [Lab — PDF-to-RAG Readiness Scan](/lab-directory-/labs/pdf-rag-scan/index.html): Check whether a PDF will retrieve well.
+- [Lab — Prompt Eval Harness](/lab-directory-/labs/prompt-eval-harness/index.html): Test prompt variants against a fixed eval set.
+- [Lab — Quantization Compare](/lab-directory-/labs/quantization-compare/index.html): Compare 4-bit vs 8-bit vs full precision quality.
+- [Lab — RAG Chunking & Retrieval Lab](/lab-directory-/labs/rag-chunking-lab/index.html): Chunk size, overlap, and retrieval quality tradeoffs.
+- [Lab — Sampling Playground](/lab-directory-/labs/sampling-playground/index.html): Temperature, top-p, top-k effects on generation.
+- [Lab — Speculative Decoding Demo](/lab-directory-/labs/speculative-decoding-demo/index.html): Draft-model speedups, measured.
+- [Lab — Tokenizer Explorer](/lab-directory-/labs/tokenizer-explorer/index.html): See exactly how text splits into tokens across models.
+
+## papers
+- [Paper calendar](/lab-directory-/papers/calendar.html): Daily paper calendar in reading order.
+- [Papers](/lab-directory-/papers/index.html): 21 foundational papers in reading order.
+
+## landscape
+- [Research landscape](/lab-directory-/landscape/index.html): Companies and labs shaping AI.
+
+## roadmaps
+- [Roadmap — Agent Engineering](/lab-directory-/roadmaps/agent-engineering/index.html): Design, build, eval, and ship agents.
+- [Roadmap — AI Research Roadmap](/lab-directory-/roadmaps/ai-research/index.html): From math foundations to landmark papers, in order.
+- [Roadmaps](/lab-directory-/roadmaps/index.html): Learning paths in order.
+- [Roadmap — Inference Engineering](/lab-directory-/roadmaps/inference-engineering/index.html): Latency, KV cache, batching, quantization.
+- [Roadmap — Machine Learning Mathematics](/lab-directory-/roadmaps/ml-math/index.html): The math you need, topic by topic.
+- [Roadmap — System Design In Depth](/lab-directory-/roadmaps/system-design/index.html): Distributed systems for ML and agents.
+
+## library
+- [Library — Articles](/lab-directory-/library/articles/index.html): 34 curated articles resources.
+- [Library — Blogs](/lab-directory-/library/blogs/index.html): 45 curated blogs resources.
+- [Library — Books](/lab-directory-/library/books/index.html): 14 curated books resources.
+- [Library — Communities](/lab-directory-/library/communities/index.html): 29 curated communities resources.
+- [Library](/lab-directory-/library/index.html): Curated library: books, people, papers, blogs, articles, newsletters, communities, tools, media.
+- [Library — Media & video](/lab-directory-/library/media/index.html): 39 curated media & video resources.
+- [Library — Newsletters](/lab-directory-/library/newsletters/index.html): 42 curated newsletters resources.
+- [Library — Papers](/lab-directory-/library/papers/index.html): 21 curated papers resources.
+- [Library — Who to follow](/lab-directory-/library/people/index.html): 28 curated who to follow resources.
+- [Library — Tools & practice](/lab-directory-/library/tools/index.html): 37 curated tools & practice resources.
+
+## llm-architectures
+- [ALBERT — LLM Architecture Library](/lab-directory-/llm-architectures/albert/index.html): A Lite BERT with parameter-sharing across layers and factorized embeddings, cutting parameters by an order of magnitude.
+- [Aya — LLM Architecture Library](/lab-directory-/llm-architectures/aya/index.html): An open multilingual model covering 513 languages via instruction-tuned data.
+- [BART — LLM Architecture Library](/lab-directory-/llm-architectures/bart/index.html): Denoising autoencoder for sequence-to-sequence pretraining, combining BERT-style and GPT-style objectives.
+- [BERT — LLM Architecture Library](/lab-directory-/llm-architectures/bert/index.html): Bidirectional encoder trained with masked-language-model and next-sentence-prediction objectives; fine-tunes to most NLP tasks.
+- [BigBird — LLM Architecture Library](/lab-directory-/llm-architectures/bigbird/index.html): Sparse attention combining random, windowed, and global attention, proven Turing-complete for sequence functions.
+- [BLIP-2 — LLM Architecture Library](/lab-directory-/llm-architectures/blip-2/index.html): Bootstrapping Language-Image Pretraining with a lightweight Q-Former bridging frozen vision and language models.
+- [BLOOM — LLM Architecture Library](/lab-directory-/llm-architectures/bloom/index.html): A collaboratively trained open 176B model from the BigScience workshop, multilingual and openly licensed.
+- [Byte Latent Transformer — LLM Architecture Library](/lab-directory-/llm-architectures/blt/index.html): Tokenizer-free LLM that dynamically patches bytes based on entropy, robust to noise and multilingual text.
+- [Chinchilla — LLM Architecture Library](/lab-directory-/llm-architectures/chinchilla/index.html): Shows most LLMs are undertrained: compute-optimal training scales data and parameters roughly equally.
+- [CLIP — LLM Architecture Library](/lab-directory-/llm-architectures/clip/index.html): Contrastive Language-Image Pretraining: aligns image and text encoders in a shared embedding space.
+- [Code Llama — LLM Architecture Library](/lab-directory-/llm-architectures/codellama/index.html): Code-specialized LLaMA 2 variants with infilling and long-context training on code corpora.
+- [Command R — LLM Architecture Library](/lab-directory-/llm-architectures/command-r/index.html): Cohere's retrieval-optimized model with 128K context, tool use, and multilingual RAG support.
+- [DBRX — LLM Architecture Library](/lab-directory-/llm-architectures/dbrx/index.html): Open MoE trained on 12T tokens with 16 experts (4 active), built on the MosaicML platform.
+- [DeBERTa — LLM Architecture Library](/lab-directory-/llm-architectures/deberta/index.html): DeBERTa disentangles content and position with disentangled attention and an enhanced mask decoder.
+- [DeepSeek LLM — LLM Architecture Library](/lab-directory-/llm-architectures/deepseek-llm/index.html): Open models trained on 2T tokens with a focus on code and math, emphasizing data quality over scale.
+- [DeepSeekMoE — LLM Architecture Library](/lab-directory-/llm-architectures/deepseek-moe/index.html): Fine-grained MoE with shared isolated experts to capture common knowledge and reduce redundancy.
+- [DeepSeek-R1 — LLM Architecture Library](/lab-directory-/llm-architectures/deepseek-r1/index.html): Reasoning model trained with large-scale RL, producing long chain-of-thought traces; distilled versions open-sourced.
+- [DeepSeek-V2 — LLM Architecture Library](/lab-directory-/llm-architectures/deepseek-v2/index.html): MoE model introducing Multi-head Latent Attention for KV-cache compression plus deep expert specialization.
+- [DeepSeek-V3 — LLM Architecture Library](/lab-directory-/llm-architectures/deepseek-v3/index.html): 671B-total MoE trained with auxiliary-loss-free load balancing and multi-token prediction.
+- [DistilBERT — LLM Architecture Library](/lab-directory-/llm-architectures/distilbert/index.html): A distilled BERT: 40% smaller and 60% faster with 97% of the performance, via knowledge distillation.
+- [ELECTRA — LLM Architecture Library](/lab-directory-/llm-architectures/electra/index.html): Replaces masked-language modeling with replaced-token detection, training a discriminator on corrupted tokens.
+- [Falcon — LLM Architecture Library](/lab-directory-/llm-architectures/falcon/index.html): Models trained on RefinedWeb, a heavily filtered web corpus, with multi-query attention.
+- [Flamingo — LLM Architecture Library](/lab-directory-/llm-architectures/flamingo/index.html): Few-shot multimodal model that conditions a frozen LM on interleaved image-text via gated cross-attention.
+- [FlashAttention — LLM Architecture Library](/lab-directory-/llm-architectures/flashattention/index.html): IO-aware exact attention algorithm that tiles computation to avoid reading/writing the full attention matrix from HBM.
+- [Fuyu-8B — LLM Architecture Library](/lab-directory-/llm-architectures/fuyu-8b/index.html): Multimodal transformer that feeds image patches directly into a decoder-only LM without a separate vision encoder.
+- [Gated DeltaNet — LLM Architecture Library](/lab-directory-/llm-architectures/gated-delta-net/index.html): Delta-rule linear attention with gating, enabling chunkwise parallel training of a delta-rule recurrent net.
+- [Gemma 2 — LLM Architecture Library](/lab-directory-/llm-architectures/gemma-2/index.html): Improved Gemma with sliding-window attention, interleaved local/global layers, and knowledge distillation.
+- [Gemma 3 — LLM Architecture Library](/lab-directory-/llm-architectures/gemma-3/index.html): Multimodal-capable Gemma with a 128K context window and a vision encoder for images.
+- [Gemma — LLM Architecture Library](/lab-directory-/llm-architectures/gemma/index.html): Lightweight open models from Google built from Gemini research, with a responsible-use license.
+- [Gopher — LLM Architecture Library](/lab-directory-/llm-architectures/gopher/index.html): A 280B model family studied for scaling effects, with a 7.1% relative improvement over prior 280B models on 81 tasks.
+- [GPT-2 — LLM Architecture Library](/lab-directory-/llm-architectures/gpt-2/index.html): A larger GPT trained on web text, demonstrating zero-shot task transfer as scale increases.
+- [GPT-3 — LLM Architecture Library](/lab-directory-/llm-architectures/gpt-3/index.html): A 175B-parameter decoder-only model showing few-shot in-context learning without gradient updates.
+- [GPT-J — LLM Architecture Library](/lab-directory-/llm-architectures/gpt-j/index.html): A 6B open decoder-only model trained on the Pile with a mesh-transformer implementation.
+- [GPT-Neo — LLM Architecture Library](/lab-directory-/llm-architectures/gpt-neo/index.html): An open replication of GPT-3 trained on the Pile, released with weights by the EleutherAI collective.
+- [GPT-NeoX — LLM Architecture Library](/lab-directory-/llm-architectures/gpt-neox/index.html): A 20B open model trained with the Megatron-DeepSpeed stack, with fully open training pipeline.
+- [GPT — LLM Architecture Library](/lab-directory-/llm-architectures/gpt/index.html): The first Generative Pre-trained Transformer: a decoder-only stack trained with causal language modeling on raw text.
+- [Granite — LLM Architecture Library](/lab-directory-/llm-architectures/granite/index.html): IBM's open enterprise model family trained on curated, license-cleared data with long-context variants.
+- [Griffin — LLM Architecture Library](/lab-directory-/llm-architectures/griffin/index.html): Hybrid architecture combining linear recurrences (RG-LRU) with local attention, outperforming Mamba at same scale.
+- [Grok-1 — LLM Architecture Library](/lab-directory-/llm-architectures/grok-1/index.html): Open-weighted 314B MoE from xAI with a 128K context and real-time X data access in the product.
+- [GShard — LLM Architecture Library](/lab-directory-/llm-architectures/gshard/index.html): Scales MoE to 600B parameters with conditional computation and a differentiable load-balancing loss.
+- [H-Net — LLM Architecture Library](/lab-directory-/llm-architectures/h-net/index.html): Hierarchical network that dynamically chunks input with learned segmentation, removing the tokenizer bottleneck.
+- [Hyena — LLM Architecture Library](/lab-directory-/llm-architectures/hyena/index.html): Replaces attention with long convolutions plus gating, subquadratic in sequence length.
+- [LLM Architecture Library](/lab-directory-/llm-architectures/index.html): 93 LLM architectures with diagrams and metadata.
+- [InternVL — LLM Architecture Library](/lab-directory-/llm-architectures/internvl/index.html): Open multimodal model scaling the vision encoder to 6B with dynamic high-resolution input.
+- [Jamba — LLM Architecture Library](/lab-directory-/llm-architectures/jamba/index.html): Hybrid Transformer-Mamba MoE: interleaves attention and Mamba layers with MoE FFNs for throughput and quality.
+- [Kosmos-2 — LLM Architecture Library](/lab-directory-/llm-architectures/kosmos-2/index.html): Multimodal large language model with grounding: connects image regions to text spans.
+- [Linformer — LLM Architecture Library](/lab-directory-/llm-architectures/linformer/index.html): Projects the keys and values to a lower dimension, giving linear-complexity self-attention.
+- [LLaDA — LLM Architecture Library](/lab-directory-/llm-architectures/llada/index.html): Large Language Diffusion Model: a masked diffusion model over discrete text tokens, trained with a uniform masking strategy.
+- [LLaMA 2 — LLM Architecture Library](/lab-directory-/llm-architectures/llama-2/index.html): Open foundation and chat models with doubled training data and grouped-query attention for longer context.
+- [LLaMA 3 — LLM Architecture Library](/lab-directory-/llm-architectures/llama-3/index.html): A herd of models up to 405B trained on 15T tokens with a 128K tokenizer and improved post-training.
+- [LLaMA — LLM Architecture Library](/lab-directory-/llm-architectures/llama/index.html): Open foundation models from 7B to 65B trained on trillions of public tokens; smaller models competitive at their scale.
+- [LLaVA — LLM Architecture Library](/lab-directory-/llm-architectures/llava/index.html): Large Language and Vision Assistant: connects a CLIP vision encoder to a Vicuna LLM via a projection layer.
+- [Longformer — LLM Architecture Library](/lab-directory-/llm-architectures/longformer/index.html): Replaces full self-attention with a sliding-window plus global attention pattern to scale linearly in sequence length.
+- [Mamba-2 (SSD) — LLM Architecture Library](/lab-directory-/llm-architectures/mamba-2/index.html): Structured State Space Duality: reformulates selective SSMs as matrix multiplications, making them hardware-efficient.
+- [Mamba (S6) — LLM Architecture Library](/lab-directory-/llm-architectures/mamba/index.html): Selective state space model with input-dependent SSM parameters, giving linear-time sequence modeling and long context.
+- [MegaByte — LLM Architecture Library](/lab-directory-/llm-architectures/megabyte/index.html): Byte-level Transformer that patches fixed-size byte groups, removing tokenizer fragility for multilingual text.
+- [Mercury — LLM Architecture Library](/lab-directory-/llm-architectures/mercury/index.html): Commercial diffusion-based LLM using coarse-to-fine parallel decoding for orders-of-magnitude faster generation.
+- [Mistral 7B — LLM Architecture Library](/lab-directory-/llm-architectures/mistral-7b/index.html): A 7B model using grouped-query attention and sliding-window attention, outperforming larger models of its time.
+- [Mixtral 8x22B — LLM Architecture Library](/lab-directory-/llm-architectures/mixtral-8x22b/index.html): Larger sparse MoE with 64K context and improved multilingual and reasoning.
+- [Mixtral 8x7B — LLM Architecture Library](/lab-directory-/llm-architectures/mixtral-8x7b/index.html): Sparse MoE with 8 expert FFNs per layer; a router picks 2 experts per token.
+- [OpenAI o1 — LLM Architecture Library](/lab-directory-/llm-architectures/o1/index.html): Proprietary reasoning model that scales test-time compute with long internal chain-of-thought before answering.
+- [OLMo — LLM Architecture Library](/lab-directory-/llm-architectures/olmo/index.html): Fully open language model with open data (Dolma), code, and training details from AI2.
+- [OPT — LLM Architecture Library](/lab-directory-/llm-architectures/opt/index.html): Open Pre-trained Transformer: a fully open suite from 125M to 175B parameters matching GPT-3 performance.
+- [PagedAttention (vLLM) — LLM Architecture Library](/lab-directory-/llm-architectures/pagedattention/index.html): OS-style paged virtual memory for KV cache, enabling near-zero waste and high-throughput LLM serving.
+- [PaLI — LLM Architecture Library](/lab-directory-/llm-architectures/pali/index.html): Pathways Language and Image model jointly training on image captioning and VQA at scale.
+- [PaLM 2 — LLM Architecture Library](/lab-directory-/llm-architectures/palm-2/index.html): An updated PaLM with a more diverse multilingual and code training mixture and improved reasoning data.
+- [PaLM — LLM Architecture Library](/lab-directory-/llm-architectures/palm/index.html): Pathways Language Model: a dense decoder trained via the Pathways system with parallel layer scaling.
+- [Performer — LLM Architecture Library](/lab-directory-/llm-architectures/performer/index.html): Approximates softmax attention with kernel feature maps (FAVOR+) for linear-time attention.
+- [Phi-1 — LLM Architecture Library](/lab-directory-/llm-architectures/phi-1/index.html): 'Textbooks Are All You Need': a small model trained on high-quality synthetic textbook data.
+- [Phi-2 — LLM Architecture Library](/lab-directory-/llm-architectures/phi-2/index.html): Scaled-up Phi trained on textbook-quality data plus synthetic exercises, rivaling 25x larger models.
+- [Phi-3 — LLM Architecture Library](/lab-directory-/llm-architectures/phi-3/index.html): Small models (3.8B–14B) trained on 4.8T tokens with long-context variants for on-device use.
+- [Pix2Struct — LLM Architecture Library](/lab-directory-/llm-architectures/pix2struct/index.html): Image-to-text model for visually-situated language: renders screenshots as images and parses structure as text.
+- [Qwen-VL — LLM Architecture Library](/lab-directory-/llm-architectures/qwen-vl/index.html): Vision-language Qwen with a vision encoder, cross-attention layers, and multi-image support.
+- [Qwen — LLM Architecture Library](/lab-directory-/llm-architectures/qwen/index.html): The Tongyi Qianwen series with strong multilingual (Chinese/English) capabilities and long context.
+- [Qwen1.5-MoE — LLM Architecture Library](/lab-directory-/llm-architectures/qwen1.5-moe/index.html): Small MoE achieving dense-7B-level performance with only 2.7B active parameters per token.
+- [Qwen2 — LLM Architecture Library](/lab-directory-/llm-architectures/qwen2/index.html): Next-gen Qwen with 128K context, better multilingual and coding, and a 7T-token training corpus.
+- [Qwen3 — LLM Architecture Library](/lab-directory-/llm-architectures/qwen3/index.html): Hybrid thinking/non-thinking modes in one model, with dense and MoE variants up to 235B total parameters.
+- [RecurrentGemma — LLM Architecture Library](/lab-directory-/llm-architectures/recurrentgemma/index.html): Gemma-family model replacing attention with Griffin-style linear recurrence for efficient inference.
+- [Reformer — LLM Architecture Library](/lab-directory-/llm-architectures/reformer/index.html): Uses locality-sensitive hashing attention and reversible residual layers to cut memory for very long sequences.
+- [RetNet — LLM Architecture Library](/lab-directory-/llm-architectures/retnet/index.html): Retention Network: parallel training with recurrent inference and explicit retention of past context.
+- [RoBERTa — LLM Architecture Library](/lab-directory-/llm-architectures/roberta/index.html): A robustly optimized BERT approach showing that training longer, with more data and without NSP, improves results.
+- [RWKV — LLM Architecture Library](/lab-directory-/llm-architectures/rwkv/index.html): Receptance Weighted Key Value: a linear-attention RNN with Transformer-level scaling and parallelizable training.
+- [S4 — LLM Architecture Library](/lab-directory-/llm-architectures/s4/index.html): Structured State Space sequence model: a principled deep SSM with a HiPPO-initialized linear state space.
+- [S5 — LLM Architecture Library](/lab-directory-/llm-architectures/s5/index.html): Simplified S4 with a single diagonal state matrix and parallel scan, simplifying the SSM parameterization.
+- [Samba — LLM Architecture Library](/lab-directory-/llm-architectures/samba/index.html): Combines Mamba SSM with sliding-window attention and MLP layers, achieving strong long-context performance.
+- [StableLM — LLM Architecture Library](/lab-directory-/llm-architectures/stablelm/index.html): Open decoder-only models from Stability AI trained on a 1.5T-token dataset.
+- [Switch Transformer — LLM Architecture Library](/lab-directory-/llm-architectures/switch-transformer/index.html): Simplifies MoE to a single expert per token (switch routing), reaching trillion-parameter scale efficiently.
+- [T5 — LLM Architecture Library](/lab-directory-/llm-architectures/t5/index.html): Text-to-Text Transfer Transformer: frames every NLP problem as text-to-text with a unified encoder-decoder.
+- [Titans — LLM Architecture Library](/lab-directory-/llm-architectures/titans/index.html): Neural long-term memory module that learns to memorize at test time, treated as a meta in-context learner.
+- [Transformer — LLM Architecture Library](/lab-directory-/llm-architectures/transformer/index.html): The original sequence-to-sequence architecture built entirely on self-attention, replacing recurrence with parallelizable attention blocks.
+- [Test-Time Training layers — LLM Architecture Library](/lab-directory-/llm-architectures/ttt/index.html): Layers that update their hidden state via gradient descent on a self-supervised objective during inference.
+- [XLNet — LLM Architecture Library](/lab-directory-/llm-architectures/xlnet/index.html): Generalized autoregressive pretraining that learns bidirectional context via permutation language modeling.
+- [Yi — LLM Architecture Library](/lab-directory-/llm-architectures/yi/index.html): Bilingual (English/Chinese) models from 01.AI with very long context support.
+- [Zamba — LLM Architecture Library](/lab-directory-/llm-architectures/zamba/index.html): Hybrid where a single shared attention layer is placed every few Mamba layers, keeping quality with SSM speed.
+
+## writing
+- [Agent-consumable sites](/lab-directory-/writing/agent-consumable-sites/index.html): Agent-consumable sites — llms.txt + JSON endpoints make a site legible to machines..
+- [Designing an architecture library](/lab-directory-/writing/designing-an-architecture-library/index.html): Designing an architecture library — One directory per architecture, with diagram + metadata, scales better than one giant page..
+- [Evals before features](/lab-directory-/writing/evals-before-features/index.html): Evals before features — If you can't measure it, you can't ship it..
+- [Fan-out vs single query](/lab-directory-/writing/fanout-vs-single-query/index.html): Fan-out vs single query — Why one prompt should decompose into many retrievals..
+- [Writing](/lab-directory-/writing/index.html): Original writing archive.
+- [KV cache is the bottleneck](/lab-directory-/writing/kv-cache-is-the-bottleneck/index.html): KV cache is the bottleneck — Serving cost is dominated by memory movement, not FLOPs..
+- [MoE vs dense at inference](/lab-directory-/writing/moe-vs-dense/index.html): MoE vs dense at inference — When sparse experts win and when they don't..
+- [Multi-agent builds work](/lab-directory-/writing/multi-agent-builds/index.html): Multi-agent builds work — Specialist passes beat one generalist pass for large generation jobs..
+- [RAG chunking matters more than the model](/lab-directory-/writing/rag-chunking-matters/index.html): RAG chunking matters more than the model — Retrieval quality is mostly a data problem..
+- [Reasoning is test-time compute](/lab-directory-/writing/reasoning-is-test-time-compute/index.html): Reasoning is test-time compute — o1-style models trade latency for accuracy..
+- [Small models are a big deal](/lab-directory-/writing/small-models-big-deal/index.html): Small models are a big deal — Distilled 3B models cover most production tasks..
+- [SSMs vs attention](/lab-directory-/writing/ssm-vs-attention/index.html): SSMs vs attention — Linear recurrence trades some quality for linear cost..
+- [Why agents need llms.txt](/lab-directory-/writing/why-agents-need-llms-txt/index.html): Why agents need llms.txt — Agents read indexes, not homepages. A short standard beats scraping..
+
+## glossary
+- [Glossary](/lab-directory-/glossary/index.html): 41 core AI/LLM terms.
+
+## agents
+- [For Agents](/lab-directory-/agents/index.html): Machine-readable endpoints for agent consumers.

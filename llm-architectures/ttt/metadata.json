@@ -1,0 +1,19 @@
+{
+  "slug": "ttt",
+  "name": "Test-Time Training layers",
+  "year": 2024,
+  "organization": "Stanford/UC Berkeley",
+  "category": "State-space (SSM)",
+  "layers": "—",
+  "parameters": "—",
+  "context": "—",
+  "paper": "https://arxiv.org/abs/2407.04620",
+  "description": "Layers that update their hidden state via gradient descent on a self-supervised objective during inference.",
+  "key_points": [
+    "Gradient descent at test time",
+    "Inner-loop learning per token",
+    "Memory updated online"
+  ],
+  "diagram": "/lab-directory-/llm-architectures/ttt/diagram.svg",
+  "page": "/lab-directory-/llm-architectures/ttt/"
+}

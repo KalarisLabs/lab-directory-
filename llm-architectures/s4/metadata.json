@@ -1,0 +1,19 @@
+{
+  "slug": "s4",
+  "name": "S4",
+  "year": 2021,
+  "organization": "Stanford",
+  "category": "State-space (SSM)",
+  "layers": 48,
+  "parameters": "—",
+  "context": "16K tokens",
+  "paper": "https://arxiv.org/abs/2111.00396",
+  "description": "Structured State Space sequence model: a principled deep SSM with a HiPPO-initialized linear state space.",
+  "key_points": [
+    "Continuous-time SSM discretized for deep learning",
+    "Long-range dependency modeling",
+    "Foundation of modern SSMs"
+  ],
+  "diagram": "/lab-directory-/llm-architectures/s4/diagram.svg",
+  "page": "/lab-directory-/llm-architectures/s4/"
+}

@@ -1,0 +1,19 @@
+{
+  "slug": "gopher",
+  "name": "Gopher",
+  "year": 2021,
+  "organization": "DeepMind",
+  "category": "Decoder-only",
+  "layers": 80,
+  "parameters": "280B",
+  "context": "2048 tokens",
+  "paper": "https://arxiv.org/abs/2112.11446",
+  "description": "A 280B model family studied for scaling effects, with a 7.1% relative improvement over prior 280B models on 81 tasks.",
+  "key_points": [
+    "Scale improves accuracy across tasks",
+    "Data quality and filtering matter",
+    "Decides compute-optimal allocation"
+  ],
+  "diagram": "/lab-directory-/llm-architectures/gopher/diagram.svg",
+  "page": "/lab-directory-/llm-architectures/gopher/"
+}

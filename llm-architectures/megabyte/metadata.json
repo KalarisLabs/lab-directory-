@@ -1,0 +1,19 @@
+{
+  "slug": "megabyte",
+  "name": "MegaByte",
+  "year": 2023,
+  "organization": "Meta",
+  "category": "Decoder-only",
+  "layers": "—",
+  "parameters": "—",
+  "context": "—",
+  "paper": "https://arxiv.org/abs/2305.07185",
+  "description": "Byte-level Transformer that patches fixed-size byte groups, removing tokenizer fragility for multilingual text.",
+  "key_points": [
+    "Fixed 8-byte patches as tokens",
+    "Global attention over patches",
+    "Robust multilingual modeling"
+  ],
+  "diagram": "/lab-directory-/llm-architectures/megabyte/diagram.svg",
+  "page": "/lab-directory-/llm-architectures/megabyte/"
+}

@@ -1,0 +1,19 @@
+{
+  "slug": "mixtral-8x22b",
+  "name": "Mixtral 8x22B",
+  "year": 2024,
+  "organization": "Mistral AI",
+  "category": "Mixture-of-Experts",
+  "layers": 56,
+  "parameters": "141B total / 39B active",
+  "context": "65536 tokens",
+  "paper": "https://mistral.ai/news/mixtral-8x22",
+  "description": "Larger sparse MoE with 64K context and improved multilingual and reasoning.",
+  "key_points": [
+    "8 experts, 2 active per token",
+    "64K context",
+    "Frontier open MoE"
+  ],
+  "diagram": "/lab-directory-/llm-architectures/mixtral-8x22b/diagram.svg",
+  "page": "/lab-directory-/llm-architectures/mixtral-8x22b/"
+}

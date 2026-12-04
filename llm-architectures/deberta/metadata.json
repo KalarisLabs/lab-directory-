@@ -1,0 +1,19 @@
+{
+  "slug": "deberta",
+  "name": "DeBERTa",
+  "year": 2020,
+  "organization": "Microsoft",
+  "category": "Encoder-only",
+  "layers": 24,
+  "parameters": "1.5B",
+  "context": "512 tokens",
+  "paper": "https://arxiv.org/abs/2006.03654",
+  "description": "DeBERTa disentangles content and position with disentangled attention and an enhanced mask decoder.",
+  "key_points": [
+    "Disentangled attention for content vs position",
+    "Enhanced mask decoder pretraining",
+    "Strong NLU benchmark results"
+  ],
+  "diagram": "/lab-directory-/llm-architectures/deberta/diagram.svg",
+  "page": "/lab-directory-/llm-architectures/deberta/"
+}

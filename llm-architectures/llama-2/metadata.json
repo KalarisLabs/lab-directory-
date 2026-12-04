@@ -1,0 +1,19 @@
+{
+  "slug": "llama-2",
+  "name": "LLaMA 2",
+  "year": 2023,
+  "organization": "Meta",
+  "category": "Decoder-only",
+  "layers": 80,
+  "parameters": "70B",
+  "context": "4096 tokens",
+  "paper": "https://arxiv.org/abs/2307.09288",
+  "description": "Open foundation and chat models with doubled training data and grouped-query attention for longer context.",
+  "key_points": [
+    "2T tokens of training data",
+    "GQA for efficient KV cache",
+    "Chat variant with RLHF"
+  ],
+  "diagram": "/lab-directory-/llm-architectures/llama-2/diagram.svg",
+  "page": "/lab-directory-/llm-architectures/llama-2/"
+}

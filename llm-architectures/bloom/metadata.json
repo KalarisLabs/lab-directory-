@@ -1,0 +1,19 @@
+{
+  "slug": "bloom",
+  "name": "BLOOM",
+  "year": 2022,
+  "organization": "BigScience",
+  "category": "Decoder-only",
+  "layers": 70,
+  "parameters": "176B",
+  "context": "2048 tokens",
+  "paper": "https://arxiv.org/abs/2211.05100",
+  "description": "A collaboratively trained open 176B model from the BigScience workshop, multilingual and openly licensed.",
+  "key_points": [
+    "176 languages, 46 natural + 13 programming",
+    "ALiBi positional embeddings",
+    "Open-access large model"
+  ],
+  "diagram": "/lab-directory-/llm-architectures/bloom/diagram.svg",
+  "page": "/lab-directory-/llm-architectures/bloom/"
+}

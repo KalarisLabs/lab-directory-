@@ -1,0 +1,19 @@
+{
+  "slug": "internvl",
+  "name": "InternVL",
+  "year": 2024,
+  "organization": "Shanghai AI Lab",
+  "category": "Multimodal",
+  "layers": 80,
+  "parameters": "—",
+  "context": "—",
+  "paper": "https://arxiv.org/abs/2312.14238",
+  "description": "Open multimodal model scaling the vision encoder to 6B with dynamic high-resolution input.",
+  "key_points": [
+    "Large vision encoder (6B)",
+    "Contrastive + generative training",
+    "Strong OCR and multimodal benchmarks"
+  ],
+  "diagram": "/lab-directory-/llm-architectures/internvl/diagram.svg",
+  "page": "/lab-directory-/llm-architectures/internvl/"
+}

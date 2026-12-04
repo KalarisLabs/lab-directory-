@@ -1,0 +1,19 @@
+{
+  "slug": "pali",
+  "name": "PaLI",
+  "year": 2022,
+  "organization": "Google",
+  "category": "Multimodal",
+  "layers": "—",
+  "parameters": "17B",
+  "context": "—",
+  "paper": "https://arxiv.org/abs/2209.12358",
+  "description": "Pathways Language and Image model jointly training on image captioning and VQA at scale.",
+  "key_points": [
+    "Joint vision-language pretraining",
+    "Multilingual captioning",
+    "Scales to 17B"
+  ],
+  "diagram": "/lab-directory-/llm-architectures/pali/diagram.svg",
+  "page": "/lab-directory-/llm-architectures/pali/"
+}

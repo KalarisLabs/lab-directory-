@@ -1,0 +1,19 @@
+{
+  "slug": "qwen-vl",
+  "name": "Qwen-VL",
+  "year": 2023,
+  "organization": "Alibaba",
+  "category": "Multimodal",
+  "layers": 32,
+  "parameters": "—",
+  "context": "—",
+  "paper": "https://arxiv.org/abs/2308.12966",
+  "description": "Vision-language Qwen with a vision encoder, cross-attention layers, and multi-image support.",
+  "key_points": [
+    "Visual receiver + cross-attention",
+    "Multi-image understanding",
+    "Open VL chat"
+  ],
+  "diagram": "/lab-directory-/llm-architectures/qwen-vl/diagram.svg",
+  "page": "/lab-directory-/llm-architectures/qwen-vl/"
+}

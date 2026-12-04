@@ -1,0 +1,19 @@
+{
+  "slug": "gpt-3",
+  "name": "GPT-3",
+  "year": 2020,
+  "organization": "OpenAI",
+  "category": "Decoder-only",
+  "layers": 96,
+  "parameters": "175B",
+  "context": "2048 tokens",
+  "paper": "https://arxiv.org/abs/2005.14165",
+  "description": "A 175B-parameter decoder-only model showing few-shot in-context learning without gradient updates.",
+  "key_points": [
+    "In-context learning scales with model size",
+    "96 layers, 12288 hidden dims",
+    "Foundation of modern prompting"
+  ],
+  "diagram": "/lab-directory-/llm-architectures/gpt-3/diagram.svg",
+  "page": "/lab-directory-/llm-architectures/gpt-3/"
+}

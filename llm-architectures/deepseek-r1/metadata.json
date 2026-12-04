@@ -1,0 +1,19 @@
+{
+  "slug": "deepseek-r1",
+  "name": "DeepSeek-R1",
+  "year": 2025,
+  "organization": "DeepSeek",
+  "category": "Reasoning",
+  "layers": 61,
+  "parameters": "671B total",
+  "context": "128000 tokens",
+  "paper": "https://arxiv.org/abs/2501.12948",
+  "description": "Reasoning model trained with large-scale RL, producing long chain-of-thought traces; distilled versions open-sourced.",
+  "key_points": [
+    "RL-driven reasoning emergence",
+    "Cold-start data before RL",
+    "Distills: 1.5B–70B Qwen/Llama"
+  ],
+  "diagram": "/lab-directory-/llm-architectures/deepseek-r1/diagram.svg",
+  "page": "/lab-directory-/llm-architectures/deepseek-r1/"
+}

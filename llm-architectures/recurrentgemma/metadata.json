@@ -1,0 +1,19 @@
+{
+  "slug": "recurrentgemma",
+  "name": "RecurrentGemma",
+  "year": 2024,
+  "organization": "Google",
+  "category": "Hybrid",
+  "layers": 24,
+  "parameters": "9B",
+  "context": "—",
+  "paper": "https://arxiv.org/abs/2402.19427",
+  "description": "Gemma-family model replacing attention with Griffin-style linear recurrence for efficient inference.",
+  "key_points": [
+    "Linear recurrence instead of attention",
+    "2B/9B sizes",
+    "Fast on-device inference"
+  ],
+  "diagram": "/lab-directory-/llm-architectures/recurrentgemma/diagram.svg",
+  "page": "/lab-directory-/llm-architectures/recurrentgemma/"
+}

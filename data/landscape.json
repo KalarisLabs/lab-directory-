@@ -1,0 +1,256 @@
+{
+  "companies": [
+    {
+      "name": "OpenAI",
+      "url": "https://openai.com/",
+      "note": "Frontier models and reasoning research."
+    },
+    {
+      "name": "Anthropic",
+      "url": "https://www.anthropic.com/",
+      "note": "Constitutional AI and interpretability."
+    },
+    {
+      "name": "Google DeepMind",
+      "url": "https://deepmind.google/",
+      "note": "Gemini, AlphaFold, RL."
+    },
+    {
+      "name": "Meta AI",
+      "url": "https://ai.meta.com/",
+      "note": "Llama and open research."
+    },
+    {
+      "name": "Mistral AI",
+      "url": "https://mistral.ai/",
+      "note": "Efficient open-weight models."
+    },
+    {
+      "name": "xAI",
+      "url": "https://x.ai/",
+      "note": "Grok models."
+    },
+    {
+      "name": "Cohere",
+      "url": "https://cohere.com/",
+      "note": "Enterprise and retrieval-optimized models."
+    },
+    {
+      "name": "AI2",
+      "url": "https://allenai.org/",
+      "note": "OLMo and open science."
+    },
+    {
+      "name": "DeepSeek",
+      "url": "https://www.deepseek.com/",
+      "note": "Open MoE and reasoning models."
+    },
+    {
+      "name": "Alibaba (Qwen)",
+      "url": "https://qwenlm.github.io/",
+      "note": "Qwen model family."
+    },
+    {
+      "name": "01.AI",
+      "url": "https://www.01.ai/",
+      "note": "Yi bilingual models."
+    },
+    {
+      "name": "Amazon",
+      "url": "https://aws.amazon.com/ai/",
+      "note": "Nova models and Bedrock."
+    },
+    {
+      "name": "Microsoft",
+      "url": "https://www.microsoft.com/ai/",
+      "note": "Phi models and Azure AI."
+    },
+    {
+      "name": "NVIDIA",
+      "url": "https://www.nvidia.com/en-us/ai/",
+      "note": "Nemotron, inference infrastructure."
+    },
+    {
+      "name": "Apple",
+      "url": "https://machinelearning.apple.com/",
+      "note": "On-device foundation models."
+    },
+    {
+      "name": "Databricks",
+      "url": "https://www.databricks.com/",
+      "note": "DBRX and enterprise data intelligence."
+    },
+    {
+      "name": "Snowflake",
+      "url": "https://www.snowflake.com/en/",
+      "note": "Arctic and enterprise LLMs."
+    },
+    {
+      "name": "Salesforce",
+      "url": "https://www.salesforce.com/ai/",
+      "note": "xGen and enterprise agents."
+    },
+    {
+      "name": "Adobe",
+      "url": "https://www.adobe.com/ai/",
+      "note": "Firefly generative models."
+    },
+    {
+      "name": "Hugging Face",
+      "url": "https://huggingface.co/",
+      "note": "The open model hub."
+    },
+    {
+      "name": "Together AI",
+      "url": "https://www.together.ai/",
+      "note": "Open model inference at scale."
+    },
+    {
+      "name": "Groq",
+      "url": "https://groq.com/",
+      "note": "Ultra-fast LPU inference."
+    },
+    {
+      "name": "Cerebras",
+      "url": "https://www.cerebras.ai/",
+      "note": "Wafer-scale training and inference."
+    },
+    {
+      "name": "SambaNova",
+      "url": "https://sambanova.ai/",
+      "note": "Enterprise AI hardware."
+    },
+    {
+      "name": "ByteDance",
+      "url": "https://www.bytedance.com/",
+      "note": "Seed models and Doubao."
+    }
+  ],
+  "labs": [
+    {
+      "name": "Stanford CRFM",
+      "url": "https://crfm.stanford.edu/",
+      "note": "Foundation model research center."
+    },
+    {
+      "name": "Stanford SAIL",
+      "url": "https://ai.stanford.edu/",
+      "note": "AI lab: NLP, vision, robotics."
+    },
+    {
+      "name": "MIT CSAIL",
+      "url": "https://www.csail.mit.edu/",
+      "note": "Broad AI research."
+    },
+    {
+      "name": "Berkeley BAIR",
+      "url": "https://bair.berkeley.edu/",
+      "note": "Robotics, RL, LLMs."
+    },
+    {
+      "name": "CMU SCS",
+      "url": "https://www.cs.cmu.edu/",
+      "note": "ML, NLP, systems."
+    },
+    {
+      "name": "Princeton NLP",
+      "url": "https://nlp.cs.princeton.edu/",
+      "note": "Language model theory and practice."
+    },
+    {
+      "name": "ETH Zurich",
+      "url": "https://www.ethz.ch/",
+      "note": "AI Center: ML theory and systems."
+    },
+    {
+      "name": "EPFL",
+      "url": "https://www.epfl.ch/",
+      "note": "Machine learning institute."
+    },
+    {
+      "name": "University of Washington",
+      "url": "https://www.cs.washington.edu/",
+      "note": "NLP and AI2."
+    },
+    {
+      "name": "Allen Institute (AI2)",
+      "url": "https://allenai.org/",
+      "note": "OLMo, semantic scholar."
+    },
+    {
+      "name": "EleutherAI",
+      "url": "https://www.eleuther.ai/",
+      "note": "Open model collective."
+    },
+    {
+      "name": "LAION",
+      "url": "https://laion.ai/",
+      "note": "Open multimodal datasets."
+    },
+    {
+      "name": "BigScience",
+      "url": "https://bigscience.huggingface.co/",
+      "note": "Collaborative open LLM project."
+    },
+    {
+      "name": "MosaicML",
+      "url": "https://www.mosaicml.com/",
+      "note": "Efficient training; joined Databricks."
+    },
+    {
+      "name": "Together AI Research",
+      "url": "https://www.together.ai/research",
+      "note": "Open model research."
+    },
+    {
+      "name": "Carnegie Mellon LTI",
+      "url": "https://lti.cs.cmu.edu/",
+      "note": "Language technologies."
+    },
+    {
+      "name": "TU Darmstadt",
+      "url": "https://www.informatik.tu-darmstadt.de/",
+      "note": "UKP lab: NLP."
+    },
+    {
+      "name": "INRIA",
+      "url": "https://www.inria.fr/",
+      "note": "French AI research."
+    },
+    {
+      "name": "NVIDIA Research",
+      "url": "https://www.nvidia.com/en-us/research/",
+      "note": "Nemotron and ML research."
+    },
+    {
+      "name": "Microsoft Research",
+      "url": "https://www.microsoft.com/en-us/research/",
+      "note": "Phi and broad AI research."
+    },
+    {
+      "name": "Google Research",
+      "url": "https://research.google/",
+      "note": "Transformers, scaling, ML."
+    },
+    {
+      "name": "Apple ML Research",
+      "url": "https://machinelearning.apple.com/research/",
+      "note": "On-device and privacy ML."
+    },
+    {
+      "name": "Cohere For AI",
+      "url": "https://cohere.com/research",
+      "note": "Open research arm."
+    },
+    {
+      "name": "DeepMind",
+      "url": "https://deepmind.google/",
+      "note": "Frontier science."
+    },
+    {
+      "name": "Meta FAIR",
+      "url": "https://ai.meta.com/",
+      "note": "Fundamental AI research."
+    }
+  ]
+}

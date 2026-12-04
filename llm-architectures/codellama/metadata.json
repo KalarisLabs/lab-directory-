@@ -1,0 +1,19 @@
+{
+  "slug": "codellama",
+  "name": "Code Llama",
+  "year": 2023,
+  "organization": "Meta",
+  "category": "Decoder-only",
+  "layers": 80,
+  "parameters": "70B",
+  "context": "16384 tokens",
+  "paper": "https://arxiv.org/abs/2308.12950",
+  "description": "Code-specialized LLaMA 2 variants with infilling and long-context training on code corpora.",
+  "key_points": [
+    "Code + natural language pretraining",
+    "Infilling objective for code completion",
+    "Up to 100K context versions"
+  ],
+  "diagram": "/lab-directory-/llm-architectures/codellama/diagram.svg",
+  "page": "/lab-directory-/llm-architectures/codellama/"
+}

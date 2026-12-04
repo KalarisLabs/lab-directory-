@@ -1,0 +1,19 @@
+{
+  "slug": "gated-delta-net",
+  "name": "Gated DeltaNet",
+  "year": 2024,
+  "organization": "DeepMind",
+  "category": "State-space (SSM)",
+  "layers": 48,
+  "parameters": "—",
+  "context": "—",
+  "paper": "https://arxiv.org/abs/2412.06464",
+  "description": "Delta-rule linear attention with gating, enabling chunkwise parallel training of a delta-rule recurrent net.",
+  "key_points": [
+    "Delta rule updates for memory",
+    "Chunkwise parallel training",
+    "Gated linear attention"
+  ],
+  "diagram": "/lab-directory-/llm-architectures/gated-delta-net/diagram.svg",
+  "page": "/lab-directory-/llm-architectures/gated-delta-net/"
+}

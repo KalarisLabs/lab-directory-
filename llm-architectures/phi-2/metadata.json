@@ -1,0 +1,19 @@
+{
+  "slug": "phi-2",
+  "name": "Phi-2",
+  "year": 2023,
+  "organization": "Microsoft",
+  "category": "Decoder-only",
+  "layers": 32,
+  "parameters": "2.7B",
+  "context": "2048 tokens",
+  "paper": "https://arxiv.org/abs/2309.05653",
+  "description": "Scaled-up Phi trained on textbook-quality data plus synthetic exercises, rivaling 25x larger models.",
+  "key_points": [
+    "2.7B matches 70B-class on reasoning benchmarks",
+    "Expanded synthetic curriculum",
+    "Small-model frontier"
+  ],
+  "diagram": "/lab-directory-/llm-architectures/phi-2/diagram.svg",
+  "page": "/lab-directory-/llm-architectures/phi-2/"
+}

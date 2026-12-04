@@ -1,0 +1,19 @@
+{
+  "slug": "s5",
+  "name": "S5",
+  "year": 2023,
+  "organization": "Stanford",
+  "category": "State-space (SSM)",
+  "layers": 24,
+  "parameters": "—",
+  "context": "—",
+  "paper": "https://arxiv.org/abs/2208.04933",
+  "description": "Simplified S4 with a single diagonal state matrix and parallel scan, simplifying the SSM parameterization.",
+  "key_points": [
+    "Diagonal-plus-low-rank simplification",
+    "Fully parallel scan",
+    "Simpler, faster SSM"
+  ],
+  "diagram": "/lab-directory-/llm-architectures/s5/diagram.svg",
+  "page": "/lab-directory-/llm-architectures/s5/"
+}

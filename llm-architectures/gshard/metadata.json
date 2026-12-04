@@ -1,0 +1,19 @@
+{
+  "slug": "gshard",
+  "name": "GShard",
+  "year": 2020,
+  "organization": "Google",
+  "category": "Mixture-of-Experts",
+  "layers": 64,
+  "parameters": "600B",
+  "context": "2048 tokens",
+  "paper": "https://arxiv.org/abs/2006.16668",
+  "description": "Scales MoE to 600B parameters with conditional computation and a differentiable load-balancing loss.",
+  "key_points": [
+    "MoE layers in Transformer FFNs",
+    "Capacity factor controls sparsity",
+    "Multilingual translation at scale"
+  ],
+  "diagram": "/lab-directory-/llm-architectures/gshard/diagram.svg",
+  "page": "/lab-directory-/llm-architectures/gshard/"
+}

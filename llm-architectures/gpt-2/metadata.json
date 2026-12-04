@@ -1,0 +1,19 @@
+{
+  "slug": "gpt-2",
+  "name": "GPT-2",
+  "year": 2019,
+  "organization": "OpenAI",
+  "category": "Decoder-only",
+  "layers": 48,
+  "parameters": "1.5B",
+  "context": "1024 tokens",
+  "paper": "https://arxiv.org/abs/1908.10084",
+  "description": "A larger GPT trained on web text, demonstrating zero-shot task transfer as scale increases.",
+  "key_points": [
+    "Zero-shot multitask via prompt framing",
+    "WebText training corpus",
+    "Scaling improves task transfer"
+  ],
+  "diagram": "/lab-directory-/llm-architectures/gpt-2/diagram.svg",
+  "page": "/lab-directory-/llm-architectures/gpt-2/"
+}

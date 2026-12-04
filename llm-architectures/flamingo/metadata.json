@@ -1,0 +1,19 @@
+{
+  "slug": "flamingo",
+  "name": "Flamingo",
+  "year": 2022,
+  "organization": "DeepMind",
+  "category": "Multimodal",
+  "layers": 80,
+  "parameters": "80B",
+  "context": "—",
+  "paper": "https://arxiv.org/abs/2204.14198",
+  "description": "Few-shot multimodal model that conditions a frozen LM on interleaved image-text via gated cross-attention.",
+  "key_points": [
+    "Gated cross-attention into frozen LM",
+    "Interleaved image/text few-shot",
+    "80B with visual inputs"
+  ],
+  "diagram": "/lab-directory-/llm-architectures/flamingo/diagram.svg",
+  "page": "/lab-directory-/llm-architectures/flamingo/"
+}

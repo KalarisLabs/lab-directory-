@@ -1,0 +1,19 @@
+{
+  "slug": "pix2struct",
+  "name": "Pix2Struct",
+  "year": 2022,
+  "organization": "Google",
+  "category": "Multimodal",
+  "layers": "—",
+  "parameters": "—",
+  "context": "—",
+  "paper": "https://arxiv.org/abs/2210.03347",
+  "description": "Image-to-text model for visually-situated language: renders screenshots as images and parses structure as text.",
+  "key_points": [
+    "Screenshot understanding as pretraining",
+    "Variable-resolution image inputs",
+    "UI and document parsing"
+  ],
+  "diagram": "/lab-directory-/llm-architectures/pix2struct/diagram.svg",
+  "page": "/lab-directory-/llm-architectures/pix2struct/"
+}

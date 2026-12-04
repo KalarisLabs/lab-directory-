@@ -1,0 +1,19 @@
+{
+  "slug": "hyena",
+  "name": "Hyena",
+  "year": 2023,
+  "organization": "Stanford",
+  "category": "State-space (SSM)",
+  "layers": 48,
+  "parameters": "—",
+  "context": "1M tokens",
+  "paper": "https://arxiv.org/abs/2302.10866",
+  "description": "Replaces attention with long convolutions plus gating, subquadratic in sequence length.",
+  "key_points": [
+    "Long convolution as attention replacement",
+    "Data-controlled linear operators",
+    "Subquadratic sequence modeling"
+  ],
+  "diagram": "/lab-directory-/llm-architectures/hyena/diagram.svg",
+  "page": "/lab-directory-/llm-architectures/hyena/"
+}

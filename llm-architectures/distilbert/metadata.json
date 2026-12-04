@@ -1,0 +1,19 @@
+{
+  "slug": "distilbert",
+  "name": "DistilBERT",
+  "year": 2019,
+  "organization": "Hugging Face",
+  "category": "Encoder-only",
+  "layers": 6,
+  "parameters": "66M",
+  "context": "512 tokens",
+  "paper": "https://arxiv.org/abs/1910.01108",
+  "description": "A distilled BERT: 40% smaller and 60% faster with 97% of the performance, via knowledge distillation.",
+  "key_points": [
+    "Knowledge distillation from teacher",
+    "Half the layers, same width",
+    "Production-friendly encoder"
+  ],
+  "diagram": "/lab-directory-/llm-architectures/distilbert/diagram.svg",
+  "page": "/lab-directory-/llm-architectures/distilbert/"
+}

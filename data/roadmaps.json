@@ -1,0 +1,67 @@
+[
+  {
+    "slug": "ai-research",
+    "name": "AI Research Roadmap",
+    "note": "From math foundations to landmark papers, in order.",
+    "steps": [
+      "Math foundations",
+      "Classical ML",
+      "Neural networks",
+      "Language models",
+      "Alignment & RL",
+      "Frontier topics"
+    ]
+  },
+  {
+    "slug": "system-design",
+    "name": "System Design In Depth",
+    "note": "Distributed systems for ML and agents.",
+    "steps": [
+      "Foundations",
+      "Storage",
+      "Training systems",
+      "Inference systems",
+      "Agent systems",
+      "Reliability"
+    ]
+  },
+  {
+    "slug": "inference-engineering",
+    "name": "Inference Engineering",
+    "note": "Latency, KV cache, batching, quantization.",
+    "steps": [
+      "Latency anatomy",
+      "Memory",
+      "Batching",
+      "Acceleration",
+      "Serving design",
+      "Measurement"
+    ]
+  },
+  {
+    "slug": "ml-math",
+    "name": "Machine Learning Mathematics",
+    "note": "The math you need, topic by topic.",
+    "steps": [
+      "Linear algebra",
+      "Probability",
+      "Optimization",
+      "Learning theory",
+      "Deep learning math",
+      "LLM-relevant math"
+    ]
+  },
+  {
+    "slug": "agent-engineering",
+    "name": "Agent Engineering",
+    "note": "Design, build, eval, and ship agents.",
+    "steps": [
+      "Agent loop",
+      "Tools & MCP",
+      "Memory",
+      "Planning",
+      "Evals",
+      "Shipping"
+    ]
+  }
+]

@@ -1,0 +1,19 @@
+{
+  "slug": "command-r",
+  "name": "Command R",
+  "year": 2024,
+  "organization": "Cohere",
+  "category": "Decoder-only",
+  "layers": 104,
+  "parameters": "35B",
+  "context": "128000 tokens",
+  "paper": "https://arxiv.org/abs/2403.05268",
+  "description": "Cohere's retrieval-optimized model with 128K context, tool use, and multilingual RAG support.",
+  "key_points": [
+    "Optimized for RAG and tool use",
+    "10 languages",
+    "128K context"
+  ],
+  "diagram": "/lab-directory-/llm-architectures/command-r/diagram.svg",
+  "page": "/lab-directory-/llm-architectures/command-r/"
+}

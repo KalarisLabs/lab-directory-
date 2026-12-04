@@ -1,0 +1,19 @@
+{
+  "slug": "linformer",
+  "name": "Linformer",
+  "year": 2020,
+  "organization": "Meta/Stanford",
+  "category": "Encoder-only",
+  "layers": 12,
+  "parameters": "41M",
+  "context": "4096 tokens",
+  "paper": "https://arxiv.org/abs/2006.04768",
+  "description": "Projects the keys and values to a lower dimension, giving linear-complexity self-attention.",
+  "key_points": [
+    "Low-rank projection of K and V",
+    "Linear attention with minimal loss",
+    "Simple and effective speedup"
+  ],
+  "diagram": "/lab-directory-/llm-architectures/linformer/diagram.svg",
+  "page": "/lab-directory-/llm-architectures/linformer/"
+}
