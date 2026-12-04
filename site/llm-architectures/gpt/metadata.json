@@ -1,0 +1,19 @@
+{
+  "slug": "gpt",
+  "name": "GPT",
+  "year": 2018,
+  "organization": "OpenAI",
+  "category": "Decoder-only",
+  "layers": 12,
+  "parameters": "117M",
+  "context": "512 tokens",
+  "paper": "https://cdn.openai.com/research-covers/language-unsupervised/language_understanding_paper.pdf",
+  "description": "The first Generative Pre-trained Transformer: a decoder-only stack trained with causal language modeling on raw text.",
+  "key_points": [
+    "Unsupervised pretraining + supervised fine-tuning",
+    "Causal (masked) self-attention",
+    "Transfer learning for NLP tasks"
+  ],
+  "diagram": "/llm-architectures/gpt/diagram.svg",
+  "page": "/llm-architectures/gpt/"
+}

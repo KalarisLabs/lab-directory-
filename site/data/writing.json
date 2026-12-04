@@ -1,0 +1,86 @@
+[
+  {
+    "slug": "why-agents-need-llms-txt",
+    "title": "Why agents need llms.txt",
+    "summary": "Agents read indexes, not homepages. A short standard beats scraping.",
+    "body": "Agents don't browse homepages; they fetch indexes. llms.txt gives a model a curated map of a site in one request, with links and one-line descriptions. This site ships llms.txt, llms-full.txt, a sitemap, an RSS feed, and JSON endpoints so an agent can load exactly the slice it needs.",
+    "url": "/writing/why-agents-need-llms-txt/"
+  },
+  {
+    "slug": "fanout-vs-single-query",
+    "title": "Fan-out vs single query",
+    "summary": "Why one prompt should decompose into many retrievals.",
+    "body": "A single query gets a single answer. Fan-out decomposes one intent into many sub-queries — definitions, comparisons, edge cases — and merges the results. Retrieval systems and agents both work better when the query is fanned out deliberately instead of left to the model's first guess.",
+    "url": "/writing/fanout-vs-single-query/"
+  },
+  {
+    "slug": "designing-an-architecture-library",
+    "title": "Designing an architecture library",
+    "summary": "One directory per architecture, with diagram + metadata, scales better than one giant page.",
+    "body": "One directory per architecture scales better than one giant page: each entry owns its diagram image, metadata.json, README.md, and HTML page, and the whole library is indexable via a single architectures.json. Agents can list the directory and fetch only the entry they need.",
+    "url": "/writing/designing-an-architecture-library/"
+  },
+  {
+    "slug": "evals-before-features",
+    "title": "Evals before features",
+    "summary": "If you can't measure it, you can't ship it.",
+    "body": "An eval set is a test suite for behavior. Before adding a feature to an agent or prompt, write the eval that would catch a regression; otherwise you are shipping vibes.",
+    "url": "/writing/evals-before-features/"
+  },
+  {
+    "slug": "kv-cache-is-the-bottleneck",
+    "title": "KV cache is the bottleneck",
+    "summary": "Serving cost is dominated by memory movement, not FLOPs.",
+    "body": "At inference time, serving cost is dominated by moving the KV cache through memory, not by FLOPs. PagedAttention and friends attack memory waste; quantization and GQA shrink the cache itself. Optimize memory movement first.",
+    "url": "/writing/kv-cache-is-the-bottleneck/"
+  },
+  {
+    "slug": "moe-vs-dense",
+    "title": "MoE vs dense at inference",
+    "summary": "When sparse experts win and when they don't.",
+    "body": "MoE models activate only a fraction of parameters per token, so they give large-model quality at small-model inference cost — but they need more memory to hold all experts. Dense models are simpler to serve and fine-tune. Pick by bottleneck: throughput vs memory vs simplicity.",
+    "url": "/writing/moe-vs-dense/"
+  },
+  {
+    "slug": "ssm-vs-attention",
+    "title": "SSMs vs attention",
+    "summary": "Linear recurrence trades some quality for linear cost.",
+    "body": "State-space models replace attention with a linear recurrence: linear cost in sequence length, but sometimes weaker in-context recall. Hybrids (Jamba, Griffin, Zamba) keep a little attention for quality and SSM for speed.",
+    "url": "/writing/ssm-vs-attention/"
+  },
+  {
+    "slug": "rag-chunking-matters",
+    "title": "RAG chunking matters more than the model",
+    "summary": "Retrieval quality is mostly a data problem.",
+    "body": "Retrieval quality is mostly a data problem: chunk size, overlap, metadata, and reranking decide what the model sees. Swap the embedding model last, after the chunking is right.",
+    "url": "/writing/rag-chunking-matters/"
+  },
+  {
+    "slug": "small-models-big-deal",
+    "title": "Small models are a big deal",
+    "summary": "Distilled 3B models cover most production tasks.",
+    "body": "Distilled 3B–8B models cover the majority of production tasks at a fraction of the cost. Start small, measure with evals, and scale up only where the small model fails.",
+    "url": "/writing/small-models-big-deal/"
+  },
+  {
+    "slug": "reasoning-is-test-time-compute",
+    "title": "Reasoning is test-time compute",
+    "summary": "o1-style models trade latency for accuracy.",
+    "body": "Reasoning models spend extra compute at inference — long chains of thought, search, verification — trading latency for accuracy. Budget forcing and s1-style methods show the tradeoff is controllable.",
+    "url": "/writing/reasoning-is-test-time-compute/"
+  },
+  {
+    "slug": "multi-agent-builds",
+    "title": "Multi-agent builds work",
+    "summary": "Specialist passes beat one generalist pass for large generation jobs.",
+    "body": "Large generation jobs benefit from specialist passes: one agent curates data, another designs structure, another renders, another validates. Each pass is reproducible and independently re-runnable — which is exactly how this site was built.",
+    "url": "/writing/multi-agent-builds/"
+  },
+  {
+    "slug": "agent-consumable-sites",
+    "title": "Agent-consumable sites",
+    "summary": "llms.txt + JSON endpoints make a site legible to machines.",
+    "body": "If agents are your consumers, make the site legible to them: llms.txt for the index, JSON endpoints for data, per-page metadata.json, clean markdown mirrors, and a sitemap. Machines should never have to scrape HTML to get structured facts.",
+    "url": "/writing/agent-consumable-sites/"
+  }
+]

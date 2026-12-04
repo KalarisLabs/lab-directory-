@@ -1,0 +1,19 @@
+{
+  "slug": "grok-1",
+  "name": "Grok-1",
+  "year": 2024,
+  "organization": "xAI",
+  "category": "Mixture-of-Experts",
+  "layers": 64,
+  "parameters": "314B",
+  "context": "131072 tokens",
+  "paper": "https://github.com/xai-org/grok-1",
+  "description": "Open-weighted 314B MoE from xAI with a 128K context and real-time X data access in the product.",
+  "key_points": [
+    "314B parameters, open weights (Apache 2.0)",
+    "8 experts, 2 active",
+    "128K context"
+  ],
+  "diagram": "/llm-architectures/grok-1/diagram.svg",
+  "page": "/llm-architectures/grok-1/"
+}

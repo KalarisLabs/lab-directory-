@@ -1,0 +1,19 @@
+{
+  "slug": "titans",
+  "name": "Titans",
+  "year": 2024,
+  "organization": "Google",
+  "category": "State-space (SSM)",
+  "layers": "—",
+  "parameters": "—",
+  "context": "—",
+  "paper": "https://arxiv.org/abs/2501.00663",
+  "description": "Neural long-term memory module that learns to memorize at test time, treated as a meta in-context learner.",
+  "key_points": [
+    "Test-time learning as a layer",
+    "Surprise-driven memory updates",
+    "Memory as a learnable module"
+  ],
+  "diagram": "/llm-architectures/titans/diagram.svg",
+  "page": "/llm-architectures/titans/"
+}

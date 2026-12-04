@@ -1,0 +1,19 @@
+{
+  "slug": "gpt-j",
+  "name": "GPT-J",
+  "year": 2021,
+  "organization": "EleutherAI",
+  "category": "Decoder-only",
+  "layers": 28,
+  "parameters": "6B",
+  "context": "2048 tokens",
+  "paper": "https://github.com/kingoflolz/mesh-transformer-jax",
+  "description": "A 6B open decoder-only model trained on the Pile with a mesh-transformer implementation.",
+  "key_points": [
+    "Open 6B-parameter model",
+    "Parallel attention + FFN layers",
+    "Popular open alternative to GPT-3"
+  ],
+  "diagram": "/llm-architectures/gpt-j/diagram.svg",
+  "page": "/llm-architectures/gpt-j/"
+}

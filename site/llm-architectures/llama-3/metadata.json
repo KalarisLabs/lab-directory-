@@ -1,0 +1,19 @@
+{
+  "slug": "llama-3",
+  "name": "LLaMA 3",
+  "year": 2024,
+  "organization": "Meta",
+  "category": "Decoder-only",
+  "layers": 126,
+  "parameters": "405B",
+  "context": "8192 tokens",
+  "paper": "https://arxiv.org/abs/2407.21783",
+  "description": "A herd of models up to 405B trained on 15T tokens with a 128K tokenizer and improved post-training.",
+  "key_points": [
+    "128K vocabulary, GQA",
+    "15T+ token multilingual corpus",
+    "Frontier open-weight performance"
+  ],
+  "diagram": "/llm-architectures/llama-3/diagram.svg",
+  "page": "/llm-architectures/llama-3/"
+}

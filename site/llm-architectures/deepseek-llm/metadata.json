@@ -1,0 +1,19 @@
+{
+  "slug": "deepseek-llm",
+  "name": "DeepSeek LLM",
+  "year": 2024,
+  "organization": "DeepSeek",
+  "category": "Decoder-only",
+  "layers": 60,
+  "parameters": "67B",
+  "context": "4096 tokens",
+  "paper": "https://arxiv.org/abs/2401.02954",
+  "description": "Open models trained on 2T tokens with a focus on code and math, emphasizing data quality over scale.",
+  "key_points": [
+    "Decoupled learning-rate schedule",
+    "Strong code and math skills",
+    "Open 7B/67B weights"
+  ],
+  "diagram": "/llm-architectures/deepseek-llm/diagram.svg",
+  "page": "/llm-architectures/deepseek-llm/"
+}

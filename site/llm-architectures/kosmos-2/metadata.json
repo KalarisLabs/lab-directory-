@@ -1,0 +1,19 @@
+{
+  "slug": "kosmos-2",
+  "name": "Kosmos-2",
+  "year": 2023,
+  "organization": "Microsoft",
+  "category": "Multimodal",
+  "layers": "—",
+  "parameters": "—",
+  "context": "—",
+  "paper": "https://arxiv.org/abs/2302.14818",
+  "description": "Multimodal large language model with grounding: connects image regions to text spans.",
+  "key_points": [
+    "Grounding: link text to image regions",
+    "Multimodal pretraining with grounding data",
+    "Referring expressions"
+  ],
+  "diagram": "/llm-architectures/kosmos-2/diagram.svg",
+  "page": "/llm-architectures/kosmos-2/"
+}

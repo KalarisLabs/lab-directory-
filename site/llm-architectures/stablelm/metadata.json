@@ -1,0 +1,19 @@
+{
+  "slug": "stablelm",
+  "name": "StableLM",
+  "year": 2023,
+  "organization": "Stability AI",
+  "category": "Decoder-only",
+  "layers": 48,
+  "parameters": "7B",
+  "context": "4096 tokens",
+  "paper": "https://github.com/Stability-AI/StableLM",
+  "description": "Open decoder-only models from Stability AI trained on a 1.5T-token dataset.",
+  "key_points": [
+    "Transparent open training data",
+    "3B and 7B base + alpha variants",
+    "Apache 2.0 weights"
+  ],
+  "diagram": "/llm-architectures/stablelm/diagram.svg",
+  "page": "/llm-architectures/stablelm/"
+}

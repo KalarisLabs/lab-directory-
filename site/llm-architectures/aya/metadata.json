@@ -1,0 +1,19 @@
+{
+  "slug": "aya",
+  "name": "Aya",
+  "year": 2024,
+  "organization": "Cohere",
+  "category": "Decoder-only",
+  "layers": 32,
+  "parameters": "23B",
+  "context": "8192 tokens",
+  "paper": "https://arxiv.org/abs/2402.07827",
+  "description": "An open multilingual model covering 513 languages via instruction-tuned data.",
+  "key_points": [
+    "513 languages",
+    "Instruction-following focus",
+    "Open weights"
+  ],
+  "diagram": "/llm-architectures/aya/diagram.svg",
+  "page": "/llm-architectures/aya/"
+}

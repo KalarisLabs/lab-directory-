@@ -1,0 +1,19 @@
+{
+  "slug": "roberta",
+  "name": "RoBERTa",
+  "year": 2019,
+  "organization": "Meta",
+  "category": "Encoder-only",
+  "layers": 12,
+  "parameters": "125M",
+  "context": "512 tokens",
+  "paper": "https://arxiv.org/abs/1907.11692",
+  "description": "A robustly optimized BERT approach showing that training longer, with more data and without NSP, improves results.",
+  "key_points": [
+    "Removes next-sentence prediction",
+    "Dynamic masking and larger batches",
+    "Simple changes, large gains"
+  ],
+  "diagram": "/llm-architectures/roberta/diagram.svg",
+  "page": "/llm-architectures/roberta/"
+}

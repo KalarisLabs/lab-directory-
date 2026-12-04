@@ -1,0 +1,19 @@
+{
+  "slug": "qwen",
+  "name": "Qwen",
+  "year": 2023,
+  "organization": "Alibaba",
+  "category": "Decoder-only",
+  "layers": 32,
+  "parameters": "72B",
+  "context": "32768 tokens",
+  "paper": "https://arxiv.org/abs/2309.16609",
+  "description": "The Tongyi Qianwen series with strong multilingual (Chinese/English) capabilities and long context.",
+  "key_points": [
+    "Multi-language pretraining",
+    "32K context with extrapolation",
+    "Open weights across sizes"
+  ],
+  "diagram": "/llm-architectures/qwen/diagram.svg",
+  "page": "/llm-architectures/qwen/"
+}

@@ -1,0 +1,19 @@
+{
+  "slug": "llada",
+  "name": "LLaDA",
+  "year": 2025,
+  "organization": "RUC/GSAI",
+  "category": "Diffusion LLM",
+  "layers": 32,
+  "parameters": "8B",
+  "context": "—",
+  "paper": "https://arxiv.org/abs/2502.09992",
+  "description": "Large Language Diffusion Model: a masked diffusion model over discrete text tokens, trained with a uniform masking strategy.",
+  "key_points": [
+    "Discrete diffusion for text generation",
+    "Uniform-time masking schedule",
+    "Parallel token decoding"
+  ],
+  "diagram": "/llm-architectures/llada/diagram.svg",
+  "page": "/llm-architectures/llada/"
+}

@@ -1,0 +1,19 @@
+{
+  "slug": "dbrx",
+  "name": "DBRX",
+  "year": 2024,
+  "organization": "Databricks/MosaicML",
+  "category": "Mixture-of-Experts",
+  "layers": 80,
+  "parameters": "132B total / 36B active",
+  "context": "32768 tokens",
+  "paper": "https://www.databricks.com/blog/introducing-dbrx-new-state-art-open-llm",
+  "description": "Open MoE trained on 12T tokens with 16 experts (4 active), built on the MosaicML platform.",
+  "key_points": [
+    "16-of-4 fine-grained routing",
+    "12T token DBRX corpus",
+    "Open weights"
+  ],
+  "diagram": "/llm-architectures/dbrx/diagram.svg",
+  "page": "/llm-architectures/dbrx/"
+}

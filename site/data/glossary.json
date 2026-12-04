@@ -1,0 +1,166 @@
+[
+  {
+    "term": "LLM",
+    "definition": "Large Language Model — a neural model trained to predict and generate text."
+  },
+  {
+    "term": "Transformer",
+    "definition": "Attention-based architecture that processes sequences in parallel."
+  },
+  {
+    "term": "Attention",
+    "definition": "Mechanism that lets each token weigh the relevance of other tokens."
+  },
+  {
+    "term": "KV cache",
+    "definition": "Cached key/value tensors reused across decoding steps to avoid recomputation."
+  },
+  {
+    "term": "RAG",
+    "definition": "Retrieval-Augmented Generation — grounding answers in retrieved documents."
+  },
+  {
+    "term": "Embedding",
+    "definition": "A dense vector representation of text, image, or other data."
+  },
+  {
+    "term": "Token",
+    "definition": "The atomic unit of text a model reads (subword, word, or byte)."
+  },
+  {
+    "term": "Context window",
+    "definition": "Maximum number of tokens a model can process at once."
+  },
+  {
+    "term": "Fine-tuning",
+    "definition": "Further training a pretrained model on task-specific data."
+  },
+  {
+    "term": "LoRA",
+    "definition": "Low-rank adaptation; fine-tuning via small trainable low-rank matrices."
+  },
+  {
+    "term": "Quantization",
+    "definition": "Reducing numerical precision (e.g., 16→4 bit) to shrink and speed up models."
+  },
+  {
+    "term": "MoE",
+    "definition": "Mixture of Experts — only a subset of parameters activate per token."
+  },
+  {
+    "term": "SSM",
+    "definition": "State Space Model — linear-time sequence model with a recurrent state."
+  },
+  {
+    "term": "Mamba",
+    "definition": "Selective SSM with input-dependent state transitions."
+  },
+  {
+    "term": "Speculative decoding",
+    "definition": "Draft with a small model, verify with the large one, for speed."
+  },
+  {
+    "term": "Chain-of-Thought",
+    "definition": "Prompting that elicits step-by-step reasoning."
+  },
+  {
+    "term": "ReAct",
+    "definition": "Reasoning + acting loop for agents."
+  },
+  {
+    "term": "MCP",
+    "definition": "Model Context Protocol — standard interface for tools and data for agents."
+  },
+  {
+    "term": "RLHF",
+    "definition": "Reinforcement Learning from Human Feedback — aligning models to preferences."
+  },
+  {
+    "term": "DPO",
+    "definition": "Direct Preference Optimization — alignment without an explicit reward model."
+  },
+  {
+    "term": "Distillation",
+    "definition": "Training a small model to imitate a larger teacher model."
+  },
+  {
+    "term": "In-context learning",
+    "definition": "Performing a task from examples in the prompt, no gradient updates."
+  },
+  {
+    "term": "Hallucination",
+    "definition": "Confident generation of false or ungrounded information."
+  },
+  {
+    "term": "Eval",
+    "definition": "Systematic measurement of model or agent behavior on a test set."
+  },
+  {
+    "term": "Agent",
+    "definition": "A system that loops: plan, use tools, observe results, repeat."
+  },
+  {
+    "term": "Tool use",
+    "definition": "Letting a model call external functions or APIs."
+  },
+  {
+    "term": "System prompt",
+    "definition": "The instructions that steer a model's behavior."
+  },
+  {
+    "term": "Temperature",
+    "definition": "Sampling parameter controlling randomness of generation."
+  },
+  {
+    "term": "Top-p / top-k",
+    "definition": "Sampling filters limiting the token candidate set."
+  },
+  {
+    "term": "Perplexity",
+    "definition": "Exponential of average negative log-likelihood; a LM quality metric."
+  },
+  {
+    "term": "FlashAttention",
+    "definition": "IO-aware exact attention with tiled recomputation."
+  },
+  {
+    "term": "PagedAttention",
+    "definition": "OS-style paging of KV cache blocks for efficient serving."
+  },
+  {
+    "term": "GQA",
+    "definition": "Grouped-Query Attention — shares KV heads across query heads."
+  },
+  {
+    "term": "RoPE",
+    "definition": "Rotary Position Embedding — encodes positions by rotating vectors."
+  },
+  {
+    "term": "SwiGLU",
+    "definition": "Gated activation function common in modern LLMs."
+  },
+  {
+    "term": "Chinchilla scaling",
+    "definition": "Compute-optimal training: scale data and parameters together."
+  },
+  {
+    "term": "Diffusion LLM",
+    "definition": "Language model that denoises discrete tokens instead of autoregressing."
+  },
+  {
+    "term": "Test-time compute",
+    "definition": "Extra inference-time reasoning budget (search, CoT) to improve answers."
+  },
+  {
+    "term": "A2A",
+    "definition": "Agent2Agent protocol — interoperability between agents."
+  },
+  {
+    "term": "ACP",
+    "definition": "Agent Client Protocol — editors/IDEs talking to agents."
+  },
+  {
+    "term": "llms.txt",
+    "definition": "Community standard for an LLM-friendly index of a website."
+  }
+]

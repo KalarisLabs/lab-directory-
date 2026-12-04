@@ -1,0 +1,19 @@
+{
+  "slug": "switch-transformer",
+  "name": "Switch Transformer",
+  "year": 2021,
+  "organization": "Google",
+  "category": "Mixture-of-Experts",
+  "layers": 128,
+  "parameters": "1.6T",
+  "context": "2048 tokens",
+  "paper": "https://arxiv.org/abs/2101.03961",
+  "description": "Simplifies MoE to a single expert per token (switch routing), reaching trillion-parameter scale efficiently.",
+  "key_points": [
+    "One expert per token",
+    "Simplified routing, stable training",
+    "1.6T parameters"
+  ],
+  "diagram": "/llm-architectures/switch-transformer/diagram.svg",
+  "page": "/llm-architectures/switch-transformer/"
+}

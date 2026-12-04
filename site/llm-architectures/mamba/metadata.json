@@ -1,0 +1,19 @@
+{
+  "slug": "mamba",
+  "name": "Mamba (S6)",
+  "year": 2023,
+  "organization": "CMU/Princeton",
+  "category": "State-space (SSM)",
+  "layers": 64,
+  "parameters": "2.8B",
+  "context": "1M tokens (theoretical)",
+  "paper": "https://arxiv.org/abs/2312.00752",
+  "description": "Selective state space model with input-dependent SSM parameters, giving linear-time sequence modeling and long context.",
+  "key_points": [
+    "Selective SSM: input-dependent transitions",
+    "Hardware-aware parallel scan",
+    "Linear scaling, 5x faster than Transformers"
+  ],
+  "diagram": "/llm-architectures/mamba/diagram.svg",
+  "page": "/llm-architectures/mamba/"
+}

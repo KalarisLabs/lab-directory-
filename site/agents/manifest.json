@@ -1,0 +1,25 @@
+{
+  "site": "Fanout Clone",
+  "purpose": "Curated AI/LLM engineering resources + LLM architecture library, consumable by agents",
+  "endpoints": {
+    "llms_txt": "/llms.txt",
+    "llms_full_txt": "/llms-full.txt",
+    "sitemap": "/sitemap.xml",
+    "rss": "/feed.xml",
+    "catalog": "/data/catalog.json",
+    "courses": "/data/courses.json",
+    "architectures": "/data/architectures.json",
+    "labs": "/data/labs.json",
+    "landscape": "/data/landscape.json",
+    "roadmaps": "/data/roadmaps.json",
+    "glossary": "/data/glossary.json",
+    "writing": "/data/writing.json",
+    "per_architecture_metadata": "/llm-architectures/<slug>/metadata.json",
+    "per_architecture_diagram": "/llm-architectures/<slug>/diagram.svg"
+  },
+  "notes": [
+    "Every HTML page carries JSON-LD structured data.",
+    "Architecture library: one directory per architecture under /llm-architectures/.",
+    "All content is static; no JavaScript required for consumption."
+  ]
+}

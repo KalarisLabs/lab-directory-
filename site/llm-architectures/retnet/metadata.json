@@ -1,0 +1,19 @@
+{
+  "slug": "retnet",
+  "name": "RetNet",
+  "year": 2023,
+  "organization": "Microsoft",
+  "category": "State-space (SSM)",
+  "layers": 32,
+  "parameters": "13B",
+  "context": "—",
+  "paper": "https://arxiv.org/abs/2307.08621",
+  "description": "Retention Network: parallel training with recurrent inference and explicit retention of past context.",
+  "key_points": [
+    "Dual form: parallel + recurrent",
+    "Retention mechanism replaces attention",
+    "O(1) inference cost"
+  ],
+  "diagram": "/llm-architectures/retnet/diagram.svg",
+  "page": "/llm-architectures/retnet/"
+}

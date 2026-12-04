@@ -1,0 +1,19 @@
+{
+  "slug": "rwkv",
+  "name": "RWKV",
+  "year": 2023,
+  "organization": "BlinkDL",
+  "category": "State-space (SSM)",
+  "layers": 32,
+  "parameters": "14B",
+  "context": "—",
+  "paper": "https://arxiv.org/abs/2305.13048",
+  "description": "Receptance Weighted Key Value: a linear-attention RNN with Transformer-level scaling and parallelizable training.",
+  "key_points": [
+    "RNN with linear attention (WKV)",
+    "Time-mixing and channel-mixing blocks",
+    "Train parallel, infer recurrent"
+  ],
+  "diagram": "/llm-architectures/rwkv/diagram.svg",
+  "page": "/llm-architectures/rwkv/"
+}

@@ -1,0 +1,19 @@
+{
+  "slug": "bert",
+  "name": "BERT",
+  "year": 2018,
+  "organization": "Google",
+  "category": "Encoder-only",
+  "layers": 12,
+  "parameters": "110M",
+  "context": "512 tokens",
+  "paper": "https://arxiv.org/abs/1810.04805",
+  "description": "Bidirectional encoder trained with masked-language-model and next-sentence-prediction objectives; fine-tunes to most NLP tasks.",
+  "key_points": [
+    "Deep bidirectional representations via masking",
+    "Segment embeddings for sentence pairs",
+    "Pretrain once, fine-tune for many tasks"
+  ],
+  "diagram": "/llm-architectures/bert/diagram.svg",
+  "page": "/llm-architectures/bert/"
+}

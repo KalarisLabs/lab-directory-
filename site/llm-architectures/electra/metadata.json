@@ -1,0 +1,19 @@
+{
+  "slug": "electra",
+  "name": "ELECTRA",
+  "year": 2020,
+  "organization": "Google",
+  "category": "Encoder-only",
+  "layers": 12,
+  "parameters": "110M",
+  "context": "512 tokens",
+  "paper": "https://arxiv.org/abs/2003.10555",
+  "description": "Replaces masked-language modeling with replaced-token detection, training a discriminator on corrupted tokens.",
+  "key_points": [
+    "Sample-efficient: every token is a training signal",
+    "GAN-like objective without instability",
+    "Small models match much larger ones"
+  ],
+  "diagram": "/llm-architectures/electra/diagram.svg",
+  "page": "/llm-architectures/electra/"
+}

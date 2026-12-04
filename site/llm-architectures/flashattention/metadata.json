@@ -1,0 +1,19 @@
+{
+  "slug": "flashattention",
+  "name": "FlashAttention",
+  "year": 2022,
+  "organization": "Stanford",
+  "category": "Inference system",
+  "layers": "—",
+  "parameters": "—",
+  "context": "—",
+  "paper": "https://arxiv.org/abs/2205.14135",
+  "description": "IO-aware exact attention algorithm that tiles computation to avoid reading/writing the full attention matrix from HBM.",
+  "key_points": [
+    "Tiling + recomputation for exact attention",
+    "2-4x faster, linear memory",
+    "Standard in modern training"
+  ],
+  "diagram": "/llm-architectures/flashattention/diagram.svg",
+  "page": "/llm-architectures/flashattention/"
+}

@@ -1,0 +1,19 @@
+{
+  "slug": "o1",
+  "name": "OpenAI o1",
+  "year": 2024,
+  "organization": "OpenAI",
+  "category": "Reasoning",
+  "layers": "—",
+  "parameters": "—",
+  "context": "—",
+  "paper": "https://openai.com/o1/",
+  "description": "Proprietary reasoning model that scales test-time compute with long internal chain-of-thought before answering.",
+  "key_points": [
+    "Long hidden reasoning traces",
+    "RL for reasoning strategies",
+    "New test-time compute paradigm"
+  ],
+  "diagram": "/llm-architectures/o1/diagram.svg",
+  "page": "/llm-architectures/o1/"
+}

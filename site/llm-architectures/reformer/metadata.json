@@ -1,0 +1,19 @@
+{
+  "slug": "reformer",
+  "name": "Reformer",
+  "year": 2020,
+  "organization": "Google",
+  "category": "Encoder-only",
+  "layers": 12,
+  "parameters": "150M",
+  "context": "1M tokens",
+  "paper": "https://arxiv.org/abs/2001.04451",
+  "description": "Uses locality-sensitive hashing attention and reversible residual layers to cut memory for very long sequences.",
+  "key_points": [
+    "LSH attention approximates full attention",
+    "Reversible blocks reduce memory",
+    "Trains on million-token sequences"
+  ],
+  "diagram": "/llm-architectures/reformer/diagram.svg",
+  "page": "/llm-architectures/reformer/"
+}

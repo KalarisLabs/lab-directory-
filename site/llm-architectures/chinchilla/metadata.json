@@ -1,0 +1,19 @@
+{
+  "slug": "chinchilla",
+  "name": "Chinchilla",
+  "year": 2022,
+  "organization": "DeepMind",
+  "category": "Decoder-only",
+  "layers": 80,
+  "parameters": "70B",
+  "context": "2048 tokens",
+  "paper": "https://arxiv.org/abs/2203.15556",
+  "description": "Shows most LLMs are undertrained: compute-optimal training scales data and parameters roughly equally.",
+  "key_points": [
+    "Data scales with model size equally",
+    "70B Chinchilla beats 530B Megatron-LM",
+    "Redefined scaling-law practice"
+  ],
+  "diagram": "/llm-architectures/chinchilla/diagram.svg",
+  "page": "/llm-architectures/chinchilla/"
+}

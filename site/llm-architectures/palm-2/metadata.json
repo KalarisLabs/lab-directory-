@@ -1,0 +1,19 @@
+{
+  "slug": "palm-2",
+  "name": "PaLM 2",
+  "year": 2023,
+  "organization": "Google",
+  "category": "Decoder-only",
+  "layers": 100,
+  "parameters": "340B",
+  "context": "4096 tokens",
+  "paper": "https://arxiv.org/abs/2305.10403",
+  "description": "An updated PaLM with a more diverse multilingual and code training mixture and improved reasoning data.",
+  "key_points": [
+    "Multilingual and code-heavy mixture",
+    "Better reasoning and coding",
+    "Powers Google products"
+  ],
+  "diagram": "/llm-architectures/palm-2/diagram.svg",
+  "page": "/llm-architectures/palm-2/"
+}

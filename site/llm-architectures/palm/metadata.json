@@ -1,0 +1,19 @@
+{
+  "slug": "palm",
+  "name": "PaLM",
+  "year": 2022,
+  "organization": "Google",
+  "category": "Decoder-only",
+  "layers": 118,
+  "parameters": "540B",
+  "context": "2048 tokens",
+  "paper": "https://arxiv.org/abs/2204.02311",
+  "description": "Pathways Language Model: a dense decoder trained via the Pathways system with parallel layer scaling.",
+  "key_points": [
+    "Pathways system for massive parallelism",
+    "SentencePiece tokenizer, SwiGLU activations",
+    "Strong reasoning and multilingual results"
+  ],
+  "diagram": "/llm-architectures/palm/diagram.svg",
+  "page": "/llm-architectures/palm/"
+}

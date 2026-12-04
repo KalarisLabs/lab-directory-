@@ -1,0 +1,19 @@
+{
+  "slug": "xlnet",
+  "name": "XLNet",
+  "year": 2019,
+  "organization": "Google/CMU",
+  "category": "Decoder-only",
+  "layers": 12,
+  "parameters": "340M",
+  "context": "512 tokens",
+  "paper": "https://arxiv.org/abs/1906.08237",
+  "description": "Generalized autoregressive pretraining that learns bidirectional context via permutation language modeling.",
+  "key_points": [
+    "Permutation-based training captures both directions",
+    "Two-stream self-attention",
+    "Beats BERT on several benchmarks"
+  ],
+  "diagram": "/llm-architectures/xlnet/diagram.svg",
+  "page": "/llm-architectures/xlnet/"
+}

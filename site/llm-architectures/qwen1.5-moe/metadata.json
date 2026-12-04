@@ -1,0 +1,19 @@
+{
+  "slug": "qwen1.5-moe",
+  "name": "Qwen1.5-MoE",
+  "year": 2024,
+  "organization": "Alibaba",
+  "category": "Mixture-of-Experts",
+  "layers": 28,
+  "parameters": "14.3B total / 2.7B active",
+  "context": "32768 tokens",
+  "paper": "https://arxiv.org/abs/2402.07785",
+  "description": "Small MoE achieving dense-7B-level performance with only 2.7B active parameters per token.",
+  "key_points": [
+    "Fine-grained experts",
+    "2.7B active of 14.3B total",
+    "Efficient small MoE"
+  ],
+  "diagram": "/llm-architectures/qwen1.5-moe/diagram.svg",
+  "page": "/llm-architectures/qwen1.5-moe/"
+}

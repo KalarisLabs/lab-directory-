@@ -1,0 +1,19 @@
+{
+  "slug": "mixtral-8x7b",
+  "name": "Mixtral 8x7B",
+  "year": 2023,
+  "organization": "Mistral AI",
+  "category": "Mixture-of-Experts",
+  "layers": 32,
+  "parameters": "46.7B total / 12.9B active",
+  "context": "32768 tokens",
+  "paper": "https://arxiv.org/abs/2401.04088",
+  "description": "Sparse MoE with 8 expert FFNs per layer; a router picks 2 experts per token.",
+  "key_points": [
+    "Sparse expert routing per token",
+    "6x faster inference than 70B dense",
+    "Apache 2.0"
+  ],
+  "diagram": "/llm-architectures/mixtral-8x7b/diagram.svg",
+  "page": "/llm-architectures/mixtral-8x7b/"
+}

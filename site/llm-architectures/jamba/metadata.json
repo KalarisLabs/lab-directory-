@@ -1,0 +1,19 @@
+{
+  "slug": "jamba",
+  "name": "Jamba",
+  "year": 2024,
+  "organization": "AI21 Labs",
+  "category": "Hybrid",
+  "layers": 52,
+  "parameters": "52B total / 12B active",
+  "context": "256000 tokens",
+  "paper": "https://arxiv.org/abs/2403.19887",
+  "description": "Hybrid Transformer-Mamba MoE: interleaves attention and Mamba layers with MoE FFNs for throughput and quality.",
+  "key_points": [
+    "Transformer + Mamba + MoE in one stack",
+    "256K context",
+    "High throughput at 52B"
+  ],
+  "diagram": "/llm-architectures/jamba/diagram.svg",
+  "page": "/llm-architectures/jamba/"
+}

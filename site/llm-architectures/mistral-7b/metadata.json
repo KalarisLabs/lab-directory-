@@ -1,0 +1,19 @@
+{
+  "slug": "mistral-7b",
+  "name": "Mistral 7B",
+  "year": 2023,
+  "organization": "Mistral AI",
+  "category": "Decoder-only",
+  "layers": 32,
+  "parameters": "7.3B",
+  "context": "32768 tokens",
+  "paper": "https://arxiv.org/abs/2310.06825",
+  "description": "A 7B model using grouped-query attention and sliding-window attention, outperforming larger models of its time.",
+  "key_points": [
+    "GQA + sliding window attention",
+    "Apache 2.0 license",
+    "Strong small-model efficiency"
+  ],
+  "diagram": "/llm-architectures/mistral-7b/diagram.svg",
+  "page": "/llm-architectures/mistral-7b/"
+}

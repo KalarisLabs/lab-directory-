@@ -1,0 +1,19 @@
+{
+  "slug": "clip",
+  "name": "CLIP",
+  "year": 2021,
+  "organization": "OpenAI",
+  "category": "Multimodal",
+  "layers": 24,
+  "parameters": "400M",
+  "context": "—",
+  "paper": "https://arxiv.org/abs/2103.00020",
+  "description": "Contrastive Language-Image Pretraining: aligns image and text encoders in a shared embedding space.",
+  "key_points": [
+    "Contrastive image-text alignment",
+    "Zero-shot image classification",
+    "Foundation for vision-language models"
+  ],
+  "diagram": "/llm-architectures/clip/diagram.svg",
+  "page": "/llm-architectures/clip/"
+}

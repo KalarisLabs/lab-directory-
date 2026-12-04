@@ -1,0 +1,19 @@
+{
+  "slug": "mercury",
+  "name": "Mercury",
+  "year": 2025,
+  "organization": "Inception Labs",
+  "category": "Diffusion LLM",
+  "layers": "—",
+  "parameters": "—",
+  "context": "—",
+  "paper": "https://www.inceptionlabs.ai/blog/mercury",
+  "description": "Commercial diffusion-based LLM using coarse-to-fine parallel decoding for orders-of-magnitude faster generation.",
+  "key_points": [
+    "Parallel token generation via diffusion",
+    "Coarse-to-fine refinement",
+    "Fast speculative-style decoding"
+  ],
+  "diagram": "/llm-architectures/mercury/diagram.svg",
+  "page": "/llm-architectures/mercury/"
+}

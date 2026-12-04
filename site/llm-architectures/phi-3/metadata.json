@@ -1,0 +1,19 @@
+{
+  "slug": "phi-3",
+  "name": "Phi-3",
+  "year": 2024,
+  "organization": "Microsoft",
+  "category": "Decoder-only",
+  "layers": 96,
+  "parameters": "14B",
+  "context": "128000 tokens",
+  "paper": "https://arxiv.org/abs/2404.14219",
+  "description": "Small models (3.8B–14B) trained on 4.8T tokens with long-context variants for on-device use.",
+  "key_points": [
+    "128K long-context variant",
+    "Runs on phones",
+    "State-of-the-art for size"
+  ],
+  "diagram": "/llm-architectures/phi-3/diagram.svg",
+  "page": "/llm-architectures/phi-3/"
+}

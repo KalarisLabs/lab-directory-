@@ -1,0 +1,19 @@
+{
+  "slug": "performer",
+  "name": "Performer",
+  "year": 2020,
+  "organization": "Google",
+  "category": "Encoder-only",
+  "layers": 12,
+  "parameters": "257M",
+  "context": "2048 tokens",
+  "paper": "https://arxiv.org/abs/2009.14794",
+  "description": "Approximates softmax attention with kernel feature maps (FAVOR+) for linear-time attention.",
+  "key_points": [
+    "Kernelized attention via random features",
+    "Linear memory and compute in sequence length",
+    "Preserves softmax quality approximately"
+  ],
+  "diagram": "/llm-architectures/performer/diagram.svg",
+  "page": "/llm-architectures/performer/"
+}

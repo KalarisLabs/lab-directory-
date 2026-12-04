@@ -1,0 +1,779 @@
+{
+  "tracks": [
+    {
+      "slug": "ai-engineering",
+      "title": "AI Engineering",
+      "tagline": "From one model call to production agents.",
+      "modules": [
+        {
+          "title": "Start here: the AI engineering map",
+          "lessons": [
+            {
+              "title": "What AI engineering actually is",
+              "minutes": 7,
+              "free": true
+            },
+            {
+              "title": "The modern AI stack at a glance",
+              "minutes": 10,
+              "free": true
+            },
+            {
+              "title": "One model call, end to end",
+              "minutes": 10,
+              "free": true
+            }
+          ]
+        },
+        {
+          "title": "Embeddings and retrieval",
+          "lessons": [
+            {
+              "title": "From raw data to vectors",
+              "minutes": 9,
+              "free": true
+            },
+            {
+              "title": "Vector embeddings and semantic space",
+              "minutes": 5,
+              "free": true
+            },
+            {
+              "title": "Choosing a vector store",
+              "minutes": 6,
+              "free": false
+            },
+            {
+              "title": "Vector compression",
+              "minutes": 6,
+              "free": false
+            },
+            {
+              "title": "Compression and quantization",
+              "minutes": 5,
+              "free": false
+            },
+            {
+              "title": "Vector search mechanics",
+              "minutes": 8,
+              "free": false
+            },
+            {
+              "title": "Indexing at scale",
+              "minutes": 5,
+              "free": false
+            },
+            {
+              "title": "From query to result",
+              "minutes": 6,
+              "free": false
+            },
+            {
+              "title": "Inside a vector database",
+              "minutes": 7,
+              "free": false
+            }
+          ]
+        },
+        {
+          "title": "LLM foundations",
+          "lessons": [
+            {
+              "title": "What a large language model does",
+              "minutes": 2,
+              "free": true
+            },
+            {
+              "title": "How LLMs learn and generate",
+              "minutes": 9,
+              "free": false
+            },
+            {
+              "title": "Text generation step by step",
+              "minutes": 7,
+              "free": false
+            },
+            {
+              "title": "Making a model useful",
+              "minutes": 8,
+              "free": false
+            },
+            {
+              "title": "Retrieval-augmented generation",
+              "minutes": 6,
+              "free": false
+            }
+          ]
+        },
+        {
+          "title": "LLM internals",
+          "lessons": [
+            {
+              "title": "Positional embeddings",
+              "minutes": 4,
+              "free": false
+            },
+            {
+              "title": "Attention, head by head",
+              "minutes": 6,
+              "free": false
+            },
+            {
+              "title": "The transformer block",
+              "minutes": 7,
+              "free": false
+            },
+            {
+              "title": "KV cache and why it matters",
+              "minutes": 7,
+              "free": false
+            },
+            {
+              "title": "What attention actually changes",
+              "minutes": 5,
+              "free": false
+            }
+          ]
+        },
+        {
+          "title": "Transformer walkthrough",
+          "lessons": [
+            {
+              "title": "Masked attention",
+              "minutes": 5,
+              "free": true
+            },
+            {
+              "title": "Multi-head attention",
+              "minutes": 5,
+              "free": true
+            },
+            {
+              "title": "Tracing tensor shapes",
+              "minutes": 5,
+              "free": false
+            }
+          ]
+        },
+        {
+          "title": "LLM optimizations",
+          "lessons": [
+            {
+              "title": "Paged attention",
+              "minutes": 5,
+              "free": false
+            },
+            {
+              "title": "Mixture of experts",
+              "minutes": 6,
+              "free": false
+            },
+            {
+              "title": "FlashAttention",
+              "minutes": 6,
+              "free": false
+            },
+            {
+              "title": "Working a KV-cache allocation",
+              "minutes": 5,
+              "free": false
+            }
+          ]
+        },
+        {
+          "title": "Model tradeoffs",
+          "lessons": [
+            {
+              "title": "Quantization in practice",
+              "minutes": 8,
+              "free": false
+            },
+            {
+              "title": "Sparse attention patterns",
+              "minutes": 8,
+              "free": false
+            },
+            {
+              "title": "Teaching a smaller model",
+              "minutes": 7,
+              "free": false
+            },
+            {
+              "title": "Speculative decoding",
+              "minutes": 9,
+              "free": false
+            },
+            {
+              "title": "Match the optimization to the bottleneck",
+              "minutes": 6,
+              "free": false
+            }
+          ]
+        },
+        {
+          "title": "Reasoning and verification",
+          "lessons": [
+            {
+              "title": "Reasoning models and RLHF",
+              "minutes": 10,
+              "free": false
+            },
+            {
+              "title": "Chain of thought",
+              "minutes": 6,
+              "free": false
+            },
+            {
+              "title": "Tool use in LLMs",
+              "minutes": 6,
+              "free": false
+            },
+            {
+              "title": "Tree of thought",
+              "minutes": 6,
+              "free": false
+            },
+            {
+              "title": "Diagnosing reasoning failures",
+              "minutes": 5,
+              "free": false
+            }
+          ]
+        },
+        {
+          "title": "MCP and agents",
+          "lessons": [
+            {
+              "title": "Context engineering",
+              "minutes": 11,
+              "free": false
+            },
+            {
+              "title": "The agent loop",
+              "minutes": 11,
+              "free": false
+            },
+            {
+              "title": "Model Context Protocol",
+              "minutes": 11,
+              "free": false
+            },
+            {
+              "title": "Building a checkable agent plan",
+              "minutes": 5,
+              "free": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ai-research",
+      "title": "AI Research",
+      "tagline": "From math foundations to the frontier papers.",
+      "modules": [
+        {
+          "title": "Mathematical foundations",
+          "lessons": [
+            {
+              "title": "Linear algebra for ML",
+              "minutes": 15,
+              "free": true
+            },
+            {
+              "title": "Probability and information theory",
+              "minutes": 18,
+              "free": true
+            },
+            {
+              "title": "Optimization basics",
+              "minutes": 12,
+              "free": false
+            }
+          ]
+        },
+        {
+          "title": "Classical ML",
+          "lessons": [
+            {
+              "title": "Regression and classification",
+              "minutes": 12,
+              "free": false
+            },
+            {
+              "title": "Bias-variance and generalization",
+              "minutes": 10,
+              "free": false
+            },
+            {
+              "title": "Kernels and SVMs",
+              "minutes": 10,
+              "free": false
+            }
+          ]
+        },
+        {
+          "title": "Neural networks",
+          "lessons": [
+            {
+              "title": "Backprop from first principles",
+              "minutes": 14,
+              "free": false
+            },
+            {
+              "title": "CNNs for vision",
+              "minutes": 12,
+              "free": false
+            },
+            {
+              "title": "RNNs and sequence models",
+              "minutes": 12,
+              "free": false
+            }
+          ]
+        },
+        {
+          "title": "Language models",
+          "lessons": [
+            {
+              "title": "From n-grams to transformers",
+              "minutes": 16,
+              "free": false
+            },
+            {
+              "title": "Scaling laws",
+              "minutes": 12,
+              "free": false
+            },
+            {
+              "title": "Emergence and capability jumps",
+              "minutes": 10,
+              "free": false
+            }
+          ]
+        },
+        {
+          "title": "Alignment and RL",
+          "lessons": [
+            {
+              "title": "RLHF pipeline",
+              "minutes": 14,
+              "free": false
+            },
+            {
+              "title": "Constitutional methods",
+              "minutes": 10,
+              "free": false
+            },
+            {
+              "title": "Reward hacking and evals",
+              "minutes": 10,
+              "free": false
+            }
+          ]
+        },
+        {
+          "title": "Frontier topics",
+          "lessons": [
+            {
+              "title": "Multimodality",
+              "minutes": 12,
+              "free": false
+            },
+            {
+              "title": "Efficient architectures (MoE, SSM)",
+              "minutes": 12,
+              "free": false
+            },
+            {
+              "title": "Test-time compute and reasoning",
+              "minutes": 10,
+              "free": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "system-design",
+      "title": "System Design In Depth",
+      "tagline": "Distributed systems for ML and agent workloads.",
+      "modules": [
+        {
+          "title": "Foundations",
+          "lessons": [
+            {
+              "title": "Latency, throughput, tail latency",
+              "minutes": 10,
+              "free": true
+            },
+            {
+              "title": "Caching layers",
+              "minutes": 12,
+              "free": false
+            },
+            {
+              "title": "Load balancing",
+              "minutes": 10,
+              "free": false
+            }
+          ]
+        },
+        {
+          "title": "Storage",
+          "lessons": [
+            {
+              "title": "Object stores and data lakes",
+              "minutes": 12,
+              "free": false
+            },
+            {
+              "title": "Stream processing",
+              "minutes": 14,
+              "free": false
+            },
+            {
+              "title": "Feature stores",
+              "minutes": 10,
+              "free": false
+            }
+          ]
+        },
+        {
+          "title": "Training systems",
+          "lessons": [
+            {
+              "title": "Data parallelism",
+              "minutes": 12,
+              "free": false
+            },
+            {
+              "title": "Model and pipeline parallelism",
+              "minutes": 14,
+              "free": false
+            },
+            {
+              "title": "Checkpointing and fault tolerance",
+              "minutes": 10,
+              "free": false
+            }
+          ]
+        },
+        {
+          "title": "Inference systems",
+          "lessons": [
+            {
+              "title": "Batching strategies",
+              "minutes": 12,
+              "free": false
+            },
+            {
+              "title": "KV-cache management",
+              "minutes": 12,
+              "free": false
+            },
+            {
+              "title": "Speculative and parallel decoding",
+              "minutes": 10,
+              "free": false
+            }
+          ]
+        },
+        {
+          "title": "Agent systems",
+          "lessons": [
+            {
+              "title": "Tool servers and sandboxing",
+              "minutes": 12,
+              "free": false
+            },
+            {
+              "title": "Orchestration patterns",
+              "minutes": 12,
+              "free": false
+            },
+            {
+              "title": "Observability for agents",
+              "minutes": 10,
+              "free": false
+            }
+          ]
+        },
+        {
+          "title": "Reliability",
+          "lessons": [
+            {
+              "title": "Eval pipelines in CI",
+              "minutes": 12,
+              "free": false
+            },
+            {
+              "title": "Fallbacks and graceful degradation",
+              "minutes": 10,
+              "free": false
+            },
+            {
+              "title": "Cost control",
+              "minutes": 10,
+              "free": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "inference-engineering",
+      "title": "Inference Engineering",
+      "tagline": "Make models fast, cheap, and reliable in production.",
+      "modules": [
+        {
+          "title": "Latency anatomy",
+          "lessons": [
+            {
+              "title": "Prefill vs decode",
+              "minutes": 10,
+              "free": true
+            },
+            {
+              "title": "Time to first token",
+              "minutes": 8,
+              "free": true
+            },
+            {
+              "title": "Tokens per second",
+              "minutes": 8,
+              "free": false
+            }
+          ]
+        },
+        {
+          "title": "Memory",
+          "lessons": [
+            {
+              "title": "KV cache math",
+              "minutes": 12,
+              "free": false
+            },
+            {
+              "title": "PagedAttention and vLLM",
+              "minutes": 14,
+              "free": false
+            },
+            {
+              "title": "Quantization schemes",
+              "minutes": 12,
+              "free": false
+            }
+          ]
+        },
+        {
+          "title": "Batching",
+          "lessons": [
+            {
+              "title": "Continuous batching",
+              "minutes": 12,
+              "free": false
+            },
+            {
+              "title": "Chunked prefill",
+              "minutes": 10,
+              "free": false
+            },
+            {
+              "title": "Prefix caching",
+              "minutes": 10,
+              "free": false
+            }
+          ]
+        },
+        {
+          "title": "Acceleration",
+          "lessons": [
+            {
+              "title": "Speculative decoding",
+              "minutes": 12,
+              "free": false
+            },
+            {
+              "title": "FlashAttention internals",
+              "minutes": 12,
+              "free": false
+            },
+            {
+              "title": "Compiler stacks (TensorRT-LLM, SGLang)",
+              "minutes": 14,
+              "free": false
+            }
+          ]
+        },
+        {
+          "title": "Serving design",
+          "lessons": [
+            {
+              "title": "Routing and model cascades",
+              "minutes": 10,
+              "free": false
+            },
+            {
+              "title": "Rate limits and queues",
+              "minutes": 10,
+              "free": false
+            },
+            {
+              "title": "Multi-LoRA serving",
+              "minutes": 10,
+              "free": false
+            }
+          ]
+        },
+        {
+          "title": "Measurement",
+          "lessons": [
+            {
+              "title": "Benchmarking honestly",
+              "minutes": 12,
+              "free": false
+            },
+            {
+              "title": "Cost per token",
+              "minutes": 10,
+              "free": false
+            },
+            {
+              "title": "SLOs for LLM apps",
+              "minutes": 10,
+              "free": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ml-math",
+      "title": "Machine Learning Mathematics",
+      "tagline": "The math you need, in the order you need it.",
+      "modules": [
+        {
+          "title": "Linear algebra",
+          "lessons": [
+            {
+              "title": "Vectors, matrices, tensors",
+              "minutes": 10,
+              "free": true
+            },
+            {
+              "title": "Eigenvalues and SVD",
+              "minutes": 12,
+              "free": true
+            },
+            {
+              "title": "Matrix calculus",
+              "minutes": 12,
+              "free": false
+            }
+          ]
+        },
+        {
+          "title": "Probability",
+          "lessons": [
+            {
+              "title": "Distributions and sampling",
+              "minutes": 12,
+              "free": true
+            },
+            {
+              "title": "Bayes' rule and inference",
+              "minutes": 12,
+              "free": false
+            },
+            {
+              "title": "Information theory",
+              "minutes": 10,
+              "free": false
+            }
+          ]
+        },
+        {
+          "title": "Optimization",
+          "lessons": [
+            {
+              "title": "Gradient descent variants",
+              "minutes": 12,
+              "free": false
+            },
+            {
+              "title": "Convexity",
+              "minutes": 10,
+              "free": false
+            },
+            {
+              "title": "Second-order methods",
+              "minutes": 10,
+              "free": false
+            }
+          ]
+        },
+        {
+          "title": "Learning theory",
+          "lessons": [
+            {
+              "title": "Generalization bounds",
+              "minutes": 12,
+              "free": false
+            },
+            {
+              "title": "PAC learning",
+              "minutes": 10,
+              "free": false
+            },
+            {
+              "title": "Double descent",
+              "minutes": 10,
+              "free": false
+            }
+          ]
+        },
+        {
+          "title": "Deep learning math",
+          "lessons": [
+            {
+              "title": "Backprop as chain rule",
+              "minutes": 12,
+              "free": false
+            },
+            {
+              "title": "Attention as a bilinear form",
+              "minutes": 10,
+              "free": false
+            },
+            {
+              "title": "Normalization and stability",
+              "minutes": 10,
+              "free": false
+            }
+          ]
+        },
+        {
+          "title": "LLM-relevant math",
+          "lessons": [
+            {
+              "title": "Scaling laws empirics",
+              "minutes": 10,
+              "free": false
+            },
+            {
+              "title": "Softmax and log-sum-exp tricks",
+              "minutes": 8,
+              "free": false
+            },
+            {
+              "title": "RoPE and position encodings",
+              "minutes": 10,
+              "free": false
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "slug": "gemma-3",
+  "name": "Gemma 3",
+  "year": 2025,
+  "organization": "Google",
+  "category": "Decoder-only",
+  "layers": 62,
+  "parameters": "27B",
+  "context": "131072 tokens",
+  "paper": "https://arxiv.org/abs/2503.19786",
+  "description": "Multimodal-capable Gemma with a 128K context window and a vision encoder for images.",
+  "key_points": [
+    "Vision encoder + LLM backbone",
+    "128K context",
+    "1B–27B sizes"
+  ],
+  "diagram": "/llm-architectures/gemma-3/diagram.svg",
+  "page": "/llm-architectures/gemma-3/"
+}

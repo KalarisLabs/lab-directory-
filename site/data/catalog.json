@@ -1,0 +1,1521 @@
+{
+  "site": "fanout clone — agent-native AI engineering resource hub",
+  "sections": {
+    "books": {
+      "title": "Books",
+      "tagline": "The shelf to own, in reading order.",
+      "count": 14,
+      "items": [
+        {
+          "name": "Designing Machine Learning Systems",
+          "url": "https://www.oreilly.com/library/view/designing-machine-learning/9781098107956/",
+          "note": "Chip Huyen's practical guide to building ML systems end to end."
+        },
+        {
+          "name": "AI Engineering",
+          "url": "https://www.oreilly.com/library/view/ai-engineering/9781098166281/",
+          "note": "Chip Huyen on engineering with foundation models: prompting to fine-tuning to RAG."
+        },
+        {
+          "name": "Build a Large Language Model (From Scratch)",
+          "url": "https://www.manning.com/books/build-a-large-language-model-from-scratch",
+          "note": "Sebastian Raschka's step-by-step LLM implementation."
+        },
+        {
+          "name": "Hands-On Machine Learning with Scikit-Learn, Keras & TensorFlow",
+          "url": "https://www.oreilly.com/library/view/hands-on-machine-learning/9781098125967/",
+          "note": "Géron's practical ML handbook."
+        },
+        {
+          "name": "Deep Learning",
+          "url": "https://www.deeplearningbook.org/",
+          "note": "Goodfellow, Bengio, Courville — the canonical deep learning textbook."
+        },
+        {
+          "name": "Understanding Deep Learning",
+          "url": "https://udlbook.github.io/udlbook/",
+          "note": "Simon J.D. Prince's visual, intuitive deep learning text."
+        },
+        {
+          "name": "Natural Language Processing with Transformers",
+          "url": "https://www.oreilly.com/library/view/natural-language-processing/9781098136789/",
+          "note": "Hugging Face team's NLP-with-transformers book."
+        },
+        {
+          "name": "Dive into Deep Learning",
+          "url": "https://d2l.ai/",
+          "note": "Interactive deep learning book with runnable code."
+        },
+        {
+          "name": "Probabilistic Machine Learning: An Introduction",
+          "url": "https://probml.github.io/pml-book/book1.html",
+          "note": "Kevin Murphy's modern probabilistic ML."
+        },
+        {
+          "name": "Probabilistic Machine Learning: Advanced Topics",
+          "url": "https://probml.github.io/pml-book/book2.html",
+          "note": "Murphy's follow-up covering deep generative models."
+        },
+        {
+          "name": "Speech and Language Processing",
+          "url": "https://web.stanford.edu/~jurafsky/slp3/",
+          "note": "Jurafsky & Martin's NLP standard reference."
+        },
+        {
+          "name": "Reinforcement Learning: An Introduction",
+          "url": "http://incompleteideas.net/book/the-book-2nd.html",
+          "note": "Sutton & Barto's RL bible."
+        },
+        {
+          "name": "The Hundred-Page Machine Learning Book",
+          "url": "https://www.themlbook.com/",
+          "note": "Burkov's compact ML overview."
+        },
+        {
+          "name": "Machine Learning Engineering",
+          "url": "https://www.mlebook.com/",
+          "note": "Burkov on production ML systems."
+        }
+      ]
+    },
+    "people": {
+      "title": "Who to follow",
+      "tagline": "Builders, educators, and researchers whose writing makes you better.",
+      "count": 28,
+      "items": [
+        {
+          "name": "Andrej Karpathy",
+          "url": "https://karpathy.ai/",
+          "note": "Co-founder of Eureka Labs; teaches neural nets from scratch."
+        },
+        {
+          "name": "Sebastian Raschka",
+          "url": "https://sebastianraschka.com/",
+          "note": "LLM researcher and author; prolific original explainers."
+        },
+        {
+          "name": "Chip Huyen",
+          "url": "https://huyenchip.com/",
+          "note": "ML systems and LLM engineering at scale."
+        },
+        {
+          "name": "Lilian Weng",
+          "url": "https://lilianweng.github.io/",
+          "note": "OpenAI researcher; deep dives on agents, RLHF, and prompting."
+        },
+        {
+          "name": "Jay Alammar",
+          "url": "https://jalammar.github.io/",
+          "note": "Visual explanations of transformers and LLMs."
+        },
+        {
+          "name": "Jeremy Howard",
+          "url": "https://www.fast.ai/",
+          "note": "fast.ai co-founder; practical deep learning education."
+        },
+        {
+          "name": "Rachel Thomas",
+          "url": "https://www.fast.ai/",
+          "note": "fast.ai co-founder; responsible AI."
+        },
+        {
+          "name": "François Chollet",
+          "url": "https://fchollet.com/",
+          "note": "Keras creator; ARC and machine intelligence."
+        },
+        {
+          "name": "Yann LeCun",
+          "url": "https://yann.lecun.com/",
+          "note": "Meta Chief AI Scientist; deep learning pioneer."
+        },
+        {
+          "name": "Demis Hassabis",
+          "url": "https://deepmind.google/",
+          "note": "DeepMind CEO; AlphaFold, AlphaGo."
+        },
+        {
+          "name": "Aidan Gomez",
+          "url": "https://www.cohere.com/",
+          "note": "Cohere CEO; RAG and enterprise LLMs."
+        },
+        {
+          "name": "Clem Delangue",
+          "url": "https://huggingface.co/",
+          "note": "Hugging Face CEO; open model ecosystem."
+        },
+        {
+          "name": "Thomas Wolf",
+          "url": "https://huggingface.co/",
+          "note": "Hugging Face CSO; transformers library."
+        },
+        {
+          "name": "Shawn Wang (swyx)",
+          "url": "https://www.swyx.io/",
+          "note": "Learn-in-public engineer; AI engineering patterns."
+        },
+        {
+          "name": "Hamel Husain",
+          "url": "https://hamel.dev/",
+          "note": "ML consultant; evals and LLM app engineering."
+        },
+        {
+          "name": "Eugene Yan",
+          "url": "https://eugeneyan.com/",
+          "note": "Applied ML, recsys, and RAG in production."
+        },
+        {
+          "name": "Simon Willison",
+          "url": "https://simonwillison.net/",
+          "note": "LLM tooling, prompting, and open-source software."
+        },
+        {
+          "name": "Grant Sanderson (3Blue1Brown)",
+          "url": "https://www.3blue1brown.com/",
+          "note": "Visual math and 'But what is a GPT?'"
+        },
+        {
+          "name": "Yannic Kilcher",
+          "url": "https://www.youtube.com/@YannicKilcher",
+          "note": "Daily paper walkthroughs."
+        },
+        {
+          "name": "Károly Zsolnai-Fehér (Two Minute Papers)",
+          "url": "https://www.youtube.com/@TwoMinutePapers",
+          "note": "Rapid paper summaries."
+        },
+        {
+          "name": "Lex Fridman",
+          "url": "https://lexfridman.com/podcast/",
+          "note": "Long-form interviews with AI researchers."
+        },
+        {
+          "name": "Pieter Abbeel",
+          "url": "https://people.eecs.berkeley.edu/~pabbeel/",
+          "note": "Berkeley professor; robotics and RL."
+        },
+        {
+          "name": "Sergey Levine",
+          "url": "https://sergeylev.com/",
+          "note": "Berkeley professor; deep RL for decision making."
+        },
+        {
+          "name": "Chelsea Finn",
+          "url": "https://cs.stanford.edu/~cbfinn/",
+          "note": "Stanford professor; robot learning and few-shot learning."
+        },
+        {
+          "name": "Percy Liang",
+          "url": "https://percyliang.org/",
+          "note": "Stanford professor; foundation models and data-centric AI."
+        },
+        {
+          "name": "Christopher Ré",
+          "url": "https://www.christopherre.com/",
+          "note": "Stanford professor; data systems and weak supervision."
+        },
+        {
+          "name": "Matei Zaharia",
+          "url": "https://www.cs.stanford.edu/~matei/",
+          "note": "Databricks CTO; Spark, MLflow, and LLM systems."
+        },
+        {
+          "name": "Ion Stoica",
+          "url": "https://people.eecs.berkeley.edu/~istoica/",
+          "note": "Berkeley professor; Ray and distributed ML systems."
+        }
+      ]
+    },
+    "papers": {
+      "title": "Papers",
+      "tagline": "The papers behind the stack, in prerequisite order.",
+      "count": 21,
+      "items": [
+        {
+          "name": "Attention Is All You Need",
+          "url": "https://arxiv.org/abs/1706.03762",
+          "note": "The original Transformer."
+        },
+        {
+          "name": "BERT: Pre-training of Deep Bidirectional Transformers",
+          "url": "https://arxiv.org/abs/1810.04805",
+          "note": "Bidirectional pretraining for NLP."
+        },
+        {
+          "name": "Language Models are Unsupervised Multitask Learners",
+          "url": "https://arxiv.org/abs/1908.10084",
+          "note": "GPT-2: zero-shot transfer."
+        },
+        {
+          "name": "Language Models are Few-Shot Learners",
+          "url": "https://arxiv.org/abs/2005.14165",
+          "note": "GPT-3: in-context learning."
+        },
+        {
+          "name": "Training language models to follow instructions with human feedback",
+          "url": "https://arxiv.org/abs/2203.02155",
+          "note": "InstructGPT / RLHF."
+        },
+        {
+          "name": "Scaling Laws for Neural Language Models",
+          "url": "https://arxiv.org/abs/2001.08361",
+          "note": "Kaplan et al. on compute, data, parameters."
+        },
+        {
+          "name": "An Empirical Analysis of Compute-Optimal LLM Training",
+          "url": "https://arxiv.org/abs/2203.15556",
+          "note": "Chinchilla scaling laws."
+        },
+        {
+          "name": "Emergent Abilities of Large Language Models",
+          "url": "https://arxiv.org/abs/2206.07682",
+          "note": "Abilities that appear at scale."
+        },
+        {
+          "name": "Chain-of-Thought Prompting Elicits Reasoning in Large Language Models",
+          "url": "https://arxiv.org/abs/2201.11903",
+          "note": "CoT prompting."
+        },
+        {
+          "name": "ReAct: Synergizing Reasoning and Acting in Language Models",
+          "url": "https://arxiv.org/abs/2210.03629",
+          "note": "Agents that reason and act."
+        },
+        {
+          "name": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+          "url": "https://arxiv.org/abs/2005.11401",
+          "note": "RAG."
+        },
+        {
+          "name": "Tree of Thoughts: Deliberate Problem Solving with LLMs",
+          "url": "https://arxiv.org/abs/2305.10601",
+          "note": "Search over reasoning paths."
+        },
+        {
+          "name": "Training language models to follow instructions",
+          "url": "https://arxiv.org/abs/2203.02155",
+          "note": "Instruction tuning."
+        },
+        {
+          "name": "LLaMA: Open and Efficient Foundation Language Models",
+          "url": "https://arxiv.org/abs/2302.13971",
+          "note": "Open foundation models."
+        },
+        {
+          "name": "LoRA: Low-Rank Adaptation of Large Language Models",
+          "url": "https://arxiv.org/abs/2106.09685",
+          "note": "Parameter-efficient fine-tuning."
+        },
+        {
+          "name": "QLoRA: Efficient Finetuning of Quantized LLMs",
+          "url": "https://arxiv.org/abs/2305.14314",
+          "note": "4-bit fine-tuning."
+        },
+        {
+          "name": "FlashAttention: Fast and Memory-Efficient Exact Attention",
+          "url": "https://arxiv.org/abs/2205.14135",
+          "note": "IO-aware exact attention."
+        },
+        {
+          "name": "PagedAttention: Easy, High-Throughput LLM Serving",
+          "url": "https://arxiv.org/abs/2309.06180",
+          "note": "vLLM KV-cache paging."
+        },
+        {
+          "name": "Group Query Attention (GQA)",
+          "url": "https://arxiv.org/abs/2305.13245",
+          "note": "Faster KV-cache via grouped queries."
+        },
+        {
+          "name": "RoPE: Rotary Position Embedding",
+          "url": "https://arxiv.org/abs/2104.09864",
+          "note": "Relative positions via rotation."
+        },
+        {
+          "name": "Mamba: Linear-Time Sequence Modeling with Selective State Spaces",
+          "url": "https://arxiv.org/abs/2312.00752",
+          "note": "Selective SSMs."
+        }
+      ]
+    },
+    "blogs": {
+      "title": "Blogs",
+      "tagline": "Writers and teams that actually explain how modern AI works.",
+      "count": 45,
+      "items": [
+        {
+          "name": "Lilian Weng's blog",
+          "url": "https://lilianweng.github.io/",
+          "note": "Deep, well-cited ML essays."
+        },
+        {
+          "name": "Jay Alammar's blog",
+          "url": "https://jalammar.github.io/",
+          "note": "Visual transformer explainers."
+        },
+        {
+          "name": "Sebastian Raschka's magazine",
+          "url": "https://magazine.sebastianraschka.com/",
+          "note": "LLM research dissected."
+        },
+        {
+          "name": "Chip Huyen's blog",
+          "url": "https://huyenchip.com/",
+          "note": "ML/LLM systems engineering."
+        },
+        {
+          "name": "colah's blog",
+          "url": "https://colah.github.io/",
+          "note": "Neural net interpretability classics."
+        },
+        {
+          "name": "Distill",
+          "url": "https://distill.pub/",
+          "note": "Clear interactive ML research."
+        },
+        {
+          "name": "OpenAI blog",
+          "url": "https://openai.com/blog/",
+          "note": "Model and research announcements."
+        },
+        {
+          "name": "Google DeepMind blog",
+          "url": "https://deepmind.google/discover/blog/",
+          "note": "Frontier research posts."
+        },
+        {
+          "name": "Meta AI blog",
+          "url": "https://ai.meta.com/blog/",
+          "note": "Llama and open research."
+        },
+        {
+          "name": "Anthropic research",
+          "url": "https://www.anthropic.com/research",
+          "note": "Interpretability and model behavior."
+        },
+        {
+          "name": "Mistral AI",
+          "url": "https://mistral.ai/news/",
+          "note": "Open-weight model releases."
+        },
+        {
+          "name": "Hugging Face blog",
+          "url": "https://huggingface.co/blog",
+          "note": "Ecosystem and library updates."
+        },
+        {
+          "name": "Google Research blog",
+          "url": "https://research.google/blog/",
+          "note": "Broad research coverage."
+        },
+        {
+          "name": "AWS Machine Learning blog",
+          "url": "https://aws.amazon.com/blogs/machine-learning/",
+          "note": "Production ML on AWS."
+        },
+        {
+          "name": "Microsoft Research blog",
+          "url": "https://www.microsoft.com/en-us/research/blog/",
+          "note": "Research across labs."
+        },
+        {
+          "name": "BAIR blog",
+          "url": "https://bair.berkeley.edu/blog/",
+          "note": "Berkeley AI research."
+        },
+        {
+          "name": "Stanford SAIL blog",
+          "url": "https://ai.stanford.edu/blog/",
+          "note": "Stanford AI lab posts."
+        },
+        {
+          "name": "CMU ML blog",
+          "url": "https://blog.ml.cmu.edu/",
+          "note": "Carnegie Mellon ML research."
+        },
+        {
+          "name": "The Gradient",
+          "url": "https://thegradient.pub/",
+          "note": "Interpretive ML publication."
+        },
+        {
+          "name": "Eugene Yan",
+          "url": "https://eugeneyan.com/",
+          "note": "Applied ML systems notes."
+        },
+        {
+          "name": "swyx",
+          "url": "https://www.swyx.io/",
+          "note": "AI engineering essays."
+        },
+        {
+          "name": "Hamel Husain",
+          "url": "https://hamel.dev/",
+          "note": "LLM evals and apps."
+        },
+        {
+          "name": "Simon Willison",
+          "url": "https://simonwillison.net/",
+          "note": "LLM tooling and prompting."
+        },
+        {
+          "name": "Andrej Karpathy",
+          "url": "https://karpathy.bearblog.dev/",
+          "note": "Teaching-grade explanations."
+        },
+        {
+          "name": "Off the convex path",
+          "url": "https://offconvex.org/",
+          "note": "Theory-flavored ML writing."
+        },
+        {
+          "name": "The Batch (DeepLearning.AI)",
+          "url": "https://www.deeplearning.ai/the-batch/",
+          "note": "Weekly AI news analysis."
+        },
+        {
+          "name": "AlphaSignal",
+          "url": "https://alphasignal.ai/",
+          "note": "AI research digest."
+        },
+        {
+          "name": "Interconnects (Nathan Lambert)",
+          "url": "https://www.interconnects.ai/",
+          "note": "Model and policy analysis."
+        },
+        {
+          "name": "Gradient Flow",
+          "url": "https://gradientflow.com/",
+          "note": "Enterprise AI news."
+        },
+        {
+          "name": "MLOps Community",
+          "url": "https://mlops.community/",
+          "note": "MLOps practice and tools."
+        },
+        {
+          "name": "Neptune.ai blog",
+          "url": "https://neptune.ai/blog",
+          "note": "Experiment tracking and MLOps."
+        },
+        {
+          "name": "Weights & Biases",
+          "url": "https://wandb.ai/site/articles/",
+          "note": "Experiments and reports."
+        },
+        {
+          "name": "LangChain blog",
+          "url": "https://blog.langchain.com/",
+          "note": "Agent framework updates."
+        },
+        {
+          "name": "LlamaIndex blog",
+          "url": "https://www.llamaindex.ai/blog",
+          "note": "RAG and data framework posts."
+        },
+        {
+          "name": "Pinecone learning",
+          "url": "https://www.pinecone.io/learn/",
+          "note": "Vector search education."
+        },
+        {
+          "name": "Weaviate blog",
+          "url": "https://weaviate.io/blog",
+          "note": "Vector database engineering."
+        },
+        {
+          "name": "Qdrant blog",
+          "url": "https://qdrant.tech/blog/",
+          "note": "Vector search internals."
+        },
+        {
+          "name": "Chroma blog",
+          "url": "https://www.trychroma.com/blog",
+          "note": "Embedding database posts."
+        },
+        {
+          "name": "Modal blog",
+          "url": "https://modal.com/blog",
+          "note": "Serverless GPU infrastructure."
+        },
+        {
+          "name": "Baseten blog",
+          "url": "https://www.baseten.co/blog/",
+          "note": "Model inference engineering."
+        },
+        {
+          "name": "Together AI blog",
+          "url": "https://www.together.ai/blog",
+          "note": "Open-model inference."
+        },
+        {
+          "name": "Fireworks AI blog",
+          "url": "https://fireworks.ai/blog",
+          "note": "Fast open-model serving."
+        },
+        {
+          "name": "Groq blog",
+          "url": "https://wow.groq.com/",
+          "note": "LPU inference speed."
+        },
+        {
+          "name": "Cerebras blog",
+          "url": "https://www.cerebras.net/blog",
+          "note": "Wafer-scale compute."
+        },
+        {
+          "name": "SambaNova blog",
+          "url": "https://sambanova.ai/blog",
+          "note": "Enterprise AI hardware."
+        }
+      ]
+    },
+    "articles": {
+      "title": "Articles",
+      "tagline": "Standalone essays and guides worth reading once, thinking about for years.",
+      "count": 34,
+      "items": [
+        {
+          "name": "The Bitter Lesson",
+          "url": "https://www.inaoë.com/en/blog/the-bitter-lesson/",
+          "note": "Rich Sutton on scale beating cleverness."
+        },
+        {
+          "name": "LLM Powered Autonomous Agents",
+          "url": "https://lilianweng.github.io/posts/2023-06-23-agent/",
+          "note": "Lilian Weng's agent survey."
+        },
+        {
+          "name": "Prompt Engineering Guide",
+          "url": "https://www.promptingguide.ai/",
+          "note": "DAIR-AI's comprehensive prompting reference."
+        },
+        {
+          "name": "Software Is Changing (Again)",
+          "url": "https://karpathy.bearblog.dev/llm-intro/",
+          "note": "Karpathy on the new LLM programming paradigm."
+        },
+        {
+          "name": "Welcome to the Era of Experience",
+          "url": "https://storage.googleapis.com/deepmind-media/Era-of-Experience%20/TheEraofExperience7.pdf",
+          "note": "Silver & Sutton on RL-driven agents."
+        },
+        {
+          "name": "What Is ChatGPT Doing … and Why Does It Work?",
+          "url": "https://writings.stephenwolfram.com/2023/02/chatgpt-wolfram/",
+          "note": "Wolfram's accessible explanation."
+        },
+        {
+          "name": "The Illustrated Transformer",
+          "url": "https://jalammar.github.io/illustrated-transformer/",
+          "note": "Visual walkthrough of the architecture."
+        },
+        {
+          "name": "The Illustrated GPT-2",
+          "url": "https://jalammar.github.io/illustrated-gpt2/",
+          "note": "How GPT-2 generates text."
+        },
+        {
+          "name": "Visualizing A Neural Machine Translation Model",
+          "url": "https://jalammar.github.io/visualizing-neural-machine-translation-mechanics-of-seq2seq-models-with-attention/",
+          "note": "Seq2seq attention visualized."
+        },
+        {
+          "name": "A Visual Guide to Using BERT",
+          "url": "https://jalammar.github.io/a-visual-guide-to-using-bert-for-the-first-time/",
+          "note": "BERT embeddings in practice."
+        },
+        {
+          "name": "But what is a GPT?",
+          "url": "https://www.youtube.com/watch?v=wjZofJX0v4M",
+          "note": "3Blue1Brown's visual intro to transformers."
+        },
+        {
+          "name": "A Mathematical Framework for Transformer Circuits",
+          "url": "https://transformer-circuits.pub/2021/framework/index.html",
+          "note": "Anthropic mechanistic interpretability."
+        },
+        {
+          "name": "The Annotated Transformer",
+          "url": "https://nlp.seas.harvard.edu/annotated-transformer/",
+          "note": "Harvard NLP's line-by-line Transformer."
+        },
+        {
+          "name": "Transformers from Scratch",
+          "url": "https://e2eml.school/transformers.html",
+          "note": "Brandon Rohrer's from-scratch build."
+        },
+        {
+          "name": "The First Law of Complexodynamics",
+          "url": "https://scottaaronson.blog/?p=762",
+          "note": "Scott Aaronson on complexity and learning."
+        },
+        {
+          "name": "Generative Agents: Interactive Simulacra of Human Behavior",
+          "url": "https://arxiv.org/abs/2304.03442",
+          "note": "Stanford's Smallville agent simulation."
+        },
+        {
+          "name": "Sparks of Artificial General Intelligence",
+          "url": "https://arxiv.org/abs/2303.12712",
+          "note": "Early GPT-4 behavior study."
+        },
+        {
+          "name": "Are Emergent Abilities of Large Language Models a Mirage?",
+          "url": "https://arxiv.org/abs/2304.15004",
+          "note": "Challenging the emergence narrative."
+        },
+        {
+          "name": "Language Models (mostly) Know What They Know",
+          "url": "https://arxiv.org/abs/2207.05221",
+          "note": "Calibrated self-knowledge in LLMs."
+        },
+        {
+          "name": "Constitutional AI",
+          "url": "https://arxiv.org/abs/2212.08073",
+          "note": "Anthropic's RLAIF approach."
+        },
+        {
+          "name": "Direct Preference Optimization (DPO)",
+          "url": "https://arxiv.org/abs/2305.18290",
+          "note": "RL-free alignment via preferences."
+        },
+        {
+          "name": "Quiet-STaR",
+          "url": "https://arxiv.org/abs/2403.09629",
+          "note": "Teaching LMs to think before speaking."
+        },
+        {
+          "name": "Simple test-time scaling (s1)",
+          "url": "https://arxiv.org/abs/2501.19393",
+          "note": "Budget forcing improves reasoning cheaply."
+        },
+        {
+          "name": "Mixture-of-Experts explained",
+          "url": "https://huggingface.co/blog/moe",
+          "note": "Hugging Face's MoE guide."
+        },
+        {
+          "name": "KV Cache explained",
+          "url": "https://huggingface.co/blog/llm-inference",
+          "note": "How inference caching works."
+        },
+        {
+          "name": "Quantization overview",
+          "url": "https://huggingface.co/docs/transformers/main/en/quantization",
+          "note": "GGUF/GPTQ/AWQ in practice."
+        },
+        {
+          "name": "Speculative decoding",
+          "url": "https://huggingface.co/blog/whisper#speculative-decoding",
+          "note": "Draft-model acceleration."
+        },
+        {
+          "name": "RAG at scale: chunking strategies",
+          "url": "https://www.pinecone.io/learn/chunking-strategies/",
+          "note": "Practical retrieval design."
+        },
+        {
+          "name": "Agentic RAG vs RAG",
+          "url": "https://www.llamaindex.ai/blog/agentic-rag",
+          "note": "When to add agency to retrieval."
+        },
+        {
+          "name": "Evals for LLM apps",
+          "url": "https://hamel.dev/blog/posts/evals/",
+          "note": "Hamel's practical eval guide."
+        },
+        {
+          "name": "The rise of the LLM OS",
+          "url": "https://a16z.com/the-rise-of-the-ai-os/",
+          "note": "a16z on LLM-centric stacks."
+        },
+        {
+          "name": "Foundation models and fair use",
+          "url": "https://stanford-crfm.github.io/",
+          "note": "CRFM's foundation model report."
+        },
+        {
+          "name": "A Survey of RL for LLMs",
+          "url": "https://arxiv.org/abs/2312.13397",
+          "note": "RLHF, PPO, DPO landscape."
+        },
+        {
+          "name": "Small models, big impact",
+          "url": "https://magazine.sebastianraschka.com/",
+          "note": "Why small open models matter."
+        }
+      ]
+    },
+    "newsletters": {
+      "title": "Newsletters",
+      "tagline": "Research analysis and engineering digests, cadence noted.",
+      "count": 42,
+      "items": [
+        {
+          "name": "The Batch",
+          "url": "https://www.deeplearning.ai/the-batch/",
+          "note": "Weekly."
+        },
+        {
+          "name": "AlphaSignal",
+          "url": "https://alphasignal.ai/",
+          "note": "~Daily research signal."
+        },
+        {
+          "name": "Latent Space",
+          "url": "https://www.latent.space/",
+          "note": "Weekly engineering deep dives."
+        },
+        {
+          "name": "TLDR AI",
+          "url": "https://tldr.tech/ai",
+          "note": "Daily."
+        },
+        {
+          "name": "The Rundown",
+          "url": "https://www.therundown.ai/",
+          "note": "Daily."
+        },
+        {
+          "name": "Import AI (Jack Clark)",
+          "url": "https://jack-clark.net/",
+          "note": "Weekly."
+        },
+        {
+          "name": "Interconnects",
+          "url": "https://www.interconnects.ai/",
+          "note": "Weekly-ish analysis."
+        },
+        {
+          "name": "Gradient Flow",
+          "url": "https://gradientflow.com/",
+          "note": "Weekly enterprise AI."
+        },
+        {
+          "name": "MLOps Community",
+          "url": "https://mlops.community/",
+          "note": "Weekly."
+        },
+        {
+          "name": "Data Elixir",
+          "url": "https://dataelixir.com/",
+          "note": "Weekly data news."
+        },
+        {
+          "name": "NLP News (Sebastian Ruder)",
+          "url": "https://nlpnewsletter.substack.com/",
+          "note": "~Monthly deep NLP."
+        },
+        {
+          "name": "Last Week in AI",
+          "url": "https://lastweekin.ai/",
+          "note": "Weekly."
+        },
+        {
+          "name": "The Sequence",
+          "url": "https://thesequence.substack.com/",
+          "note": "Weekly deep dives."
+        },
+        {
+          "name": "Ahead of AI (Raschka)",
+          "url": "https://magazine.sebastianraschka.com/",
+          "note": "Weekly-ish research."
+        },
+        {
+          "name": "TLDR Data",
+          "url": "https://tldr.tech/data",
+          "note": "Daily."
+        },
+        {
+          "name": "Ben's Bites",
+          "url": "https://www.bensbites.com/",
+          "note": "Daily."
+        },
+        {
+          "name": "Deep Learning Weekly",
+          "url": "https://www.deeplearningweekly.com/",
+          "note": "Weekly."
+        },
+        {
+          "name": "The Neuron",
+          "url": "https://www.theneuron.ai/",
+          "note": "Daily AI news."
+        },
+        {
+          "name": "Emergent Mind",
+          "url": "https://www.emergentmind.com/",
+          "note": "Daily paper digest."
+        },
+        {
+          "name": "Turing Post",
+          "url": "https://www.turingpost.com/",
+          "note": "Weekly research."
+        },
+        {
+          "name": "One Useful Thing (Ethan Mollick)",
+          "url": "https://www.oneusefulthing.org/",
+          "note": "Weekly applied AI."
+        },
+        {
+          "name": "ChinaTalk",
+          "url": "https://chinatalk.substack.com/",
+          "note": "China AI coverage."
+        },
+        {
+          "name": "SemiAnalysis",
+          "url": "https://www.semianalysis.com/",
+          "note": "Deep industry analysis."
+        },
+        {
+          "name": "The Diff",
+          "url": "https://www.thediff.co/",
+          "note": "Weekly tech analysis."
+        },
+        {
+          "name": "Stratechery",
+          "url": "https://stratechery.com/",
+          "note": "Weekly strategy."
+        },
+        {
+          "name": "The Pragmatic Engineer",
+          "url": "https://newsletter.pragmaticengineer.com/",
+          "note": "Weekly engineering."
+        },
+        {
+          "name": "Pointer",
+          "url": "https://pointer.io/",
+          "note": "Twice weekly eng."
+        },
+        {
+          "name": "TLDR",
+          "url": "https://tldr.tech/",
+          "note": "Daily dev news."
+        },
+        {
+          "name": "Bytes",
+          "url": "https://bytes.dev/",
+          "note": "Weekly frontend."
+        },
+        {
+          "name": "ByteByteGo",
+          "url": "https://blog.bytebytego.com/",
+          "note": "Weekly systems design."
+        },
+        {
+          "name": "KDnuggets",
+          "url": "https://www.kdnuggets.com/",
+          "note": "Weekly ML news."
+        },
+        {
+          "name": "Analytics Vidhya",
+          "url": "https://www.analyticsvidhya.com/blog/",
+          "note": "Frequent tutorials."
+        },
+        {
+          "name": "Machine Learning Mastery",
+          "url": "https://machinelearningmastery.com/blog/",
+          "note": "Tutorials."
+        },
+        {
+          "name": "Towards Data Science",
+          "url": "https://towardsdatascience.com/",
+          "note": "Community publication."
+        },
+        {
+          "name": "AI Time Journal",
+          "url": "https://aitimejournal.com/",
+          "note": "Daily AI news."
+        },
+        {
+          "name": "Data Science Weekly",
+          "url": "https://www.datascienceweekly.org/",
+          "note": "Weekly."
+        },
+        {
+          "name": "No Priors (Elad Gil)",
+          "url": "https://www.nopriors.emergent.io/",
+          "note": "Occasional deep interviews."
+        },
+        {
+          "name": "a16z Podcast",
+          "url": "https://a16z.com/podcasts/",
+          "note": "Occasional."
+        },
+        {
+          "name": "Practical AI",
+          "url": "https://changelog.com/practicalai",
+          "note": "Weekly ML chat."
+        },
+        {
+          "name": "AI Tidbits",
+          "url": "https://aitidbits.substack.com/",
+          "note": "Occasional deep dives."
+        },
+        {
+          "name": "Superhuman? AI Builder's list",
+          "url": "https://www.superhuman.ai/",
+          "note": "Tools + essays."
+        },
+        {
+          "name": "Futurepedia",
+          "url": "https://www.futurepedia.io/newsletter",
+          "note": "Weekly AI tools."
+        }
+      ]
+    },
+    "communities": {
+      "title": "Communities",
+      "tagline": "Where the real conversations happen.",
+      "count": 29,
+      "items": [
+        {
+          "name": "r/MachineLearning",
+          "url": "https://www.reddit.com/r/MachineLearning/",
+          "note": "Research discussion."
+        },
+        {
+          "name": "r/LocalLLaMA",
+          "url": "https://www.reddit.com/r/LocalLLaMA/",
+          "note": "Running LLMs locally."
+        },
+        {
+          "name": "r/LocalLLM",
+          "url": "https://www.reddit.com/r/LocalLLM/",
+          "note": "Local model news."
+        },
+        {
+          "name": "r/artificial",
+          "url": "https://www.reddit.com/r/artificial/",
+          "note": "General AI."
+        },
+        {
+          "name": "r/deeplearning",
+          "url": "https://www.reddit.com/r/deeplearning/",
+          "note": "Deep learning."
+        },
+        {
+          "name": "r/reinforcementlearning",
+          "url": "https://www.reddit.com/r/reinforcementlearning/",
+          "note": "RL community."
+        },
+        {
+          "name": "r/learnmachinelearning",
+          "url": "https://www.reddit.com/r/learnmachinelearning/",
+          "note": "Beginner ML."
+        },
+        {
+          "name": "Hugging Face Discord",
+          "url": "https://discord.gg/hugging-face",
+          "note": "Transformers ecosystem."
+        },
+        {
+          "name": "Hugging Face Forums",
+          "url": "https://discuss.huggingface.co/",
+          "note": "Q&A and help."
+        },
+        {
+          "name": "EleutherAI Discord",
+          "url": "https://discord.gg/eleutherai",
+          "note": "Open model research."
+        },
+        {
+          "name": "LangChain Discord",
+          "url": "https://discord.gg/langchain",
+          "note": "Agent framework."
+        },
+        {
+          "name": "LlamaIndex Discord",
+          "url": "https://discord.gg/llamaindex",
+          "note": "RAG framework."
+        },
+        {
+          "name": "Latent Space Discord",
+          "url": "https://discord.gg/latentspace",
+          "note": "AI engineering community."
+        },
+        {
+          "name": "MLOps Community Slack",
+          "url": "https://mlops.community/slack/",
+          "note": "Production ML."
+        },
+        {
+          "name": "AI Papers Academy Discord",
+          "url": "https://discord.gg/aipapersacademy",
+          "note": "Paper reading groups."
+        },
+        {
+          "name": "OpenRouter Discord",
+          "url": "https://discord.gg/openrouter",
+          "note": "Model routing."
+        },
+        {
+          "name": "Modal Discord",
+          "url": "https://discord.gg/modal",
+          "note": "Serverless compute."
+        },
+        {
+          "name": "vLLM Discord",
+          "url": "https://discord.gg/vllm",
+          "note": "Serving engine."
+        },
+        {
+          "name": "LM Studio Discord",
+          "url": "https://discord.gg/lmstudio",
+          "note": "Local inference GUI."
+        },
+        {
+          "name": "Ollama Discord",
+          "url": "https://discord.gg/ollama",
+          "note": "Local models."
+        },
+        {
+          "name": "Unsloth Discord",
+          "url": "https://discord.gg/unsloth",
+          "note": "Fast fine-tuning."
+        },
+        {
+          "name": "Axolotl Discord",
+          "url": "https://discord.gg/axolotl",
+          "note": "Fine-tuning tooling."
+        },
+        {
+          "name": "AI Engineer community",
+          "url": "https://www.ai.engineer/",
+          "note": "Summits and Discord."
+        },
+        {
+          "name": "fast.ai forums",
+          "url": "https://forums.fast.ai/",
+          "note": "Course and practice."
+        },
+        {
+          "name": "Kaggle",
+          "url": "https://www.kaggle.com/discussion",
+          "note": "Competitions and datasets."
+        },
+        {
+          "name": "Stack Overflow [llm]",
+          "url": "https://stackoverflow.com/questions/tagged/llm",
+          "note": "Q&A."
+        },
+        {
+          "name": "LAION Discord",
+          "url": "https://discord.gg/laion",
+          "note": "Open datasets."
+        },
+        {
+          "name": "Papers We Love",
+          "url": "https://paperswelove.org/",
+          "note": "Paper clubs worldwide."
+        },
+        {
+          "name": "r/MachineLearning Discord",
+          "url": "https://www.reddit.com/r/MachineLearning/wiki/index",
+          "note": "Subreddit community."
+        }
+      ]
+    },
+    "tools": {
+      "title": "Tools & practice",
+      "tagline": "Interactive visualizers, evals, leaderboards, and playgrounds.",
+      "count": 37,
+      "items": [
+        {
+          "name": "Hugging Face Hub",
+          "url": "https://huggingface.co/",
+          "note": "Models, datasets, spaces."
+        },
+        {
+          "name": "Ollama",
+          "url": "https://ollama.com/",
+          "note": "Run models locally, one command."
+        },
+        {
+          "name": "LM Studio",
+          "url": "https://lmstudio.ai/",
+          "note": "Desktop local inference."
+        },
+        {
+          "name": "llama.cpp",
+          "url": "https://github.com/ggml-org/llama.cpp",
+          "note": "C++ inference, quantized."
+        },
+        {
+          "name": "vLLM",
+          "url": "https://docs.vllm.ai/",
+          "note": "High-throughput serving."
+        },
+        {
+          "name": "SGLang",
+          "url": "https://docs.sglang.ai/",
+          "note": "Structured generation serving."
+        },
+        {
+          "name": "TensorRT-LLM",
+          "url": "https://github.com/NVIDIA/TensorRT-LLM",
+          "note": "NVIDIA-optimized inference."
+        },
+        {
+          "name": "llamafile",
+          "url": "https://github.com/mozilla-ai/llamafile",
+          "note": "Single-file model serving."
+        },
+        {
+          "name": "Jan",
+          "url": "https://jan.ai/",
+          "note": "Open-source local AI app."
+        },
+        {
+          "name": "KoboldCpp",
+          "url": "https://github.com/LostRuins/koboldcpp",
+          "note": "Easy local GGUF runner."
+        },
+        {
+          "name": "Text Generation WebUI",
+          "url": "https://github.com/oobabooga/text-generation-webui",
+          "note": "Full-featured local UI."
+        },
+        {
+          "name": "Open WebUI",
+          "url": "https://openwebui.com/",
+          "note": "Self-hosted chat UI."
+        },
+        {
+          "name": "LangChain",
+          "url": "https://www.langchain.com/",
+          "note": "Agent orchestration."
+        },
+        {
+          "name": "LlamaIndex",
+          "url": "https://www.llamaindex.ai/",
+          "note": "RAG framework."
+        },
+        {
+          "name": "CrewAI",
+          "url": "https://www.crewai.com/",
+          "note": "Multi-agent crews."
+        },
+        {
+          "name": "Microsoft AutoGen",
+          "url": "https://microsoft.github.io/autogen/",
+          "note": "Multi-agent conversations."
+        },
+        {
+          "name": "Semantic Kernel",
+          "url": "https://learn.microsoft.com/semantic-kernel/",
+          "note": "Microsoft agent SDK."
+        },
+        {
+          "name": "DSPy",
+          "url": "https://dspy.ai/",
+          "note": "Programmatic prompting."
+        },
+        {
+          "name": "Instructor",
+          "url": "https://python.useinstructor.com/",
+          "note": "Structured outputs."
+        },
+        {
+          "name": "TensorBoard",
+          "url": "https://www.tensorflow.org/tensorboard",
+          "note": "Training visualization."
+        },
+        {
+          "name": "Weights & Biases",
+          "url": "https://wandb.ai/",
+          "note": "Experiment tracking."
+        },
+        {
+          "name": "MLflow",
+          "url": "https://mlflow.org/",
+          "note": "Model lifecycle."
+        },
+        {
+          "name": "LangSmith",
+          "url": "https://www.langchain.com/langsmith",
+          "note": "LLM observability."
+        },
+        {
+          "name": "Arize Phoenix",
+          "url": "https://phoenix.arize.com/",
+          "note": "Open-source LLM tracing."
+        },
+        {
+          "name": "Ragas",
+          "url": "https://docs.ragas.io/",
+          "note": "RAG evaluation."
+        },
+        {
+          "name": "TruLens",
+          "url": "https://www.trulens.org/",
+          "note": "LLM app evals."
+        },
+        {
+          "name": "DeepEval",
+          "url": "https://deepeval.com/",
+          "note": "LLM unit testing."
+        },
+        {
+          "name": "Promptfoo",
+          "url": "https://promptfoo.dev/",
+          "note": "Prompt testing harness."
+        },
+        {
+          "name": "OpenAI Evals",
+          "url": "https://github.com/openai/evals",
+          "note": "Eval framework."
+        },
+        {
+          "name": "LMSYS Chatbot Arena",
+          "url": "https://chat.lmsys.org/",
+          "note": "Human-preference leaderboard."
+        },
+        {
+          "name": "Open LLM Leaderboard",
+          "url": "https://huggingface.co/spaces/open-llm-leaderboard/open_llm_leaderboard",
+          "note": "Open model rankings."
+        },
+        {
+          "name": "Papers with Code",
+          "url": "https://paperswithcode.com/",
+          "note": "Papers + code + benchmarks."
+        },
+        {
+          "name": "Google Colab",
+          "url": "https://colab.research.google.com/",
+          "note": "Free GPU notebooks."
+        },
+        {
+          "name": "Kaggle Notebooks",
+          "url": "https://www.kaggle.com/code",
+          "note": "GPU notebooks + datasets."
+        },
+        {
+          "name": "Modal",
+          "url": "https://modal.com/",
+          "note": "Serverless GPUs."
+        },
+        {
+          "name": "Replicate",
+          "url": "https://replicate.com/",
+          "note": "Run models via API."
+        },
+        {
+          "name": "Together AI Playground",
+          "url": "https://www.together.ai/",
+          "note": "Open model inference."
+        }
+      ]
+    },
+    "media": {
+      "title": "Media & video",
+      "tagline": "Channels, podcasts, and courses beyond the obvious names.",
+      "count": 39,
+      "items": [
+        {
+          "name": "3Blue1Brown",
+          "url": "https://www.youtube.com/@3blue1brown",
+          "note": "Visual math; 'But what is a GPT?'"
+        },
+        {
+          "name": "Two Minute Papers",
+          "url": "https://www.youtube.com/@TwoMinutePapers",
+          "note": "Rapid paper summaries."
+        },
+        {
+          "name": "Yannic Kilcher",
+          "url": "https://www.youtube.com/@YannicKilcher",
+          "note": "Paper walkthroughs."
+        },
+        {
+          "name": "Andrej Karpathy",
+          "url": "https://www.youtube.com/@AndrejKarpathy",
+          "note": "Neural nets zero to hero."
+        },
+        {
+          "name": "Lex Fridman Podcast",
+          "url": "https://www.youtube.com/@lexfridman",
+          "note": "Researcher interviews."
+        },
+        {
+          "name": "Latent Space",
+          "url": "https://www.latent.space/podcast",
+          "note": "AI engineering podcast."
+        },
+        {
+          "name": "Eye on AI",
+          "url": "https://www.youtube.com/@EyeOnAI",
+          "note": "AI interviews."
+        },
+        {
+          "name": "AI Explained",
+          "url": "https://www.youtube.com/@aiexplained-official",
+          "note": "Paper explainers."
+        },
+        {
+          "name": "Matthew Berman",
+          "url": "https://www.youtube.com/@matthewberman",
+          "note": "Model reviews."
+        },
+        {
+          "name": "DeepLearning.AI",
+          "url": "https://www.youtube.com/@Deeplearningai",
+          "note": "Courses and shorts."
+        },
+        {
+          "name": "Hugging Face",
+          "url": "https://www.youtube.com/@HuggingFace",
+          "note": "Ecosystem updates."
+        },
+        {
+          "name": "Computerphile",
+          "url": "https://www.youtube.com/@Computerphile",
+          "note": "CS deep dives."
+        },
+        {
+          "name": "MIT 6.S191",
+          "url": "https://introtodeeplearning.com/",
+          "note": "Intro to deep learning course."
+        },
+        {
+          "name": "Stanford CS224N",
+          "url": "https://www.youtube.com/playlist?list=PLoROMvodv4rOhcuXMZkNm7j3fVwBBY42z",
+          "note": "NLP with deep learning."
+        },
+        {
+          "name": "Stanford CS25",
+          "url": "https://www.youtube.com/playlist?list=PLoROMvodv4rOABXSygHTsbvUz4G_YQhB",
+          "note": "Transformers United."
+        },
+        {
+          "name": "Stanford CS336",
+          "url": "https://web.stanford.edu/class/cs336/",
+          "note": "Language modeling from scratch."
+        },
+        {
+          "name": "Berkeley CS182",
+          "url": "https://www.youtube.com/playlist?list=PL_iWQOsE6OXU9x9q6B4tQpjtOJi5gVZQ",
+          "note": "Deep learning course."
+        },
+        {
+          "name": "CMU 11-711 Advanced NLP",
+          "url": "https://www.youtube.com/playlist?list=PLrHDyVNELSAmBmdlR7t8n1h0rF0yA2Kp",
+          "note": "Advanced NLP lectures."
+        },
+        {
+          "name": "fast.ai course",
+          "url": "https://course.fast.ai/",
+          "note": "Practical deep learning."
+        },
+        {
+          "name": "Full Stack Deep Learning",
+          "url": "https://fullstackdeeplearning.com/",
+          "note": "Production ML systems."
+        },
+        {
+          "name": "Gradient Dissent",
+          "url": "https://www.youtube.com/@GradientDissent",
+          "note": "ML engineering podcast."
+        },
+        {
+          "name": "MLOps Podcast",
+          "url": "https://mlops.community/podcast/",
+          "note": "Production ML interviews."
+        },
+        {
+          "name": "Practical AI",
+          "url": "https://practicalai.fm/",
+          "note": "Applied ML podcast."
+        },
+        {
+          "name": "TWIML AI Podcast",
+          "url": "https://twimlai.com/",
+          "note": "Research interviews."
+        },
+        {
+          "name": "Data Skeptic",
+          "url": "https://dataskeptic.com/podcast",
+          "note": "ML concepts explained."
+        },
+        {
+          "name": "Linear Digressions",
+          "url": "https://lineardigressions.com/",
+          "note": "Data science podcast."
+        },
+        {
+          "name": "NLP Highlights",
+          "url": "https://nlp-highlights.com/",
+          "note": "Stanford NLP podcast."
+        },
+        {
+          "name": "The AI Podcast (NVIDIA)",
+          "url": "https://blogs.nvidia.com/ai-podcast/",
+          "note": "Industry interviews."
+        },
+        {
+          "name": "Unsupervised Learning",
+          "url": "https://unsupervisedlearning.libsyn.com/",
+          "note": "ML research podcast."
+        },
+        {
+          "name": "Dwarkesh Patel",
+          "url": "https://www.youtube.com/@DwarkeshPatel",
+          "note": "Deep researcher interviews."
+        },
+        {
+          "name": "Machine Learning Street Talk",
+          "url": "https://www.youtube.com/@MachineLearningStreetTalk",
+          "note": "ML theory podcast."
+        },
+        {
+          "name": "Sebastian Raschka",
+          "url": "https://www.youtube.com/@SebastianRaschka",
+          "note": "LLM research videos."
+        },
+        {
+          "name": "AI Coffee Break",
+          "url": "https://www.youtube.com/@AICoffeeBreak",
+          "note": "Short AI explainers."
+        },
+        {
+          "name": "The Robot Brains Podcast",
+          "url": "https://www.youtube.com/@robotbrains",
+          "note": "Murray Shanahan interviews."
+        },
+        {
+          "name": "No Priors",
+          "url": "https://www.youtube.com/@NoPriorsPodcast",
+          "note": "Elad Gil's interview podcast."
+        },
+        {
+          "name": "a16z Podcast",
+          "url": "https://a16z.com/podcasts/",
+          "note": "Tech and AI strategy."
+        },
+        {
+          "name": "AI and Games",
+          "url": "https://www.youtube.com/@AIandGames",
+          "note": "AI in games and agents."
+        },
+        {
+          "name": "Sentdex",
+          "url": "https://www.youtube.com/@sentdex",
+          "note": "Applied ML tutorials."
+        },
+        {
+          "name": "Nicholas Renotte",
+          "url": "https://www.youtube.com/@NicholasRenotte",
+          "note": "Data science projects."
+        }
+      ]
+    }
+  },
+  "labs": 16,
+  "landscape": {
+    "companies": 25,
+    "labs": 25
+  },
+  "roadmaps": 5,
+  "glossary": 41,
+  "writing": 12
+}

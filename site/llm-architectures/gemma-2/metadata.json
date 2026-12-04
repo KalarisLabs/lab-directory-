@@ -1,0 +1,19 @@
+{
+  "slug": "gemma-2",
+  "name": "Gemma 2",
+  "year": 2024,
+  "organization": "Google",
+  "category": "Decoder-only",
+  "layers": 48,
+  "parameters": "27B",
+  "context": "8192 tokens",
+  "paper": "https://arxiv.org/abs/2408.00118",
+  "description": "Improved Gemma with sliding-window attention, interleaved local/global layers, and knowledge distillation.",
+  "key_points": [
+    "Interleaved local + global attention",
+    "Distilled from larger teacher",
+    "27B competitive with larger models"
+  ],
+  "diagram": "/llm-architectures/gemma-2/diagram.svg",
+  "page": "/llm-architectures/gemma-2/"
+}

@@ -1,0 +1,1784 @@
+{
+  "count": 93,
+  "categories": [
+    "Decoder-only",
+    "Diffusion LLM",
+    "Encoder-decoder",
+    "Encoder-only",
+    "Hybrid",
+    "Inference system",
+    "Mixture-of-Experts",
+    "Multimodal",
+    "Reasoning",
+    "State-space (SSM)"
+  ],
+  "architectures": [
+    {
+      "slug": "transformer",
+      "name": "Transformer",
+      "year": 2017,
+      "organization": "Google",
+      "category": "Encoder-decoder",
+      "layers": 6,
+      "parameters": "65M",
+      "context": "512 tokens",
+      "paper": "https://arxiv.org/abs/1706.03762",
+      "description": "The original sequence-to-sequence architecture built entirely on self-attention, replacing recurrence with parallelizable attention blocks.",
+      "key_points": [
+        "Encoder-decoder with self- and cross-attention",
+        "Introduced multi-head attention and positional encodings",
+        "Basis for nearly every modern LLM"
+      ],
+      "diagram": "/llm-architectures/transformer/diagram.svg",
+      "page": "/llm-architectures/transformer/"
+    },
+    {
+      "slug": "bert",
+      "name": "BERT",
+      "year": 2018,
+      "organization": "Google",
+      "category": "Encoder-only",
+      "layers": 12,
+      "parameters": "110M",
+      "context": "512 tokens",
+      "paper": "https://arxiv.org/abs/1810.04805",
+      "description": "Bidirectional encoder trained with masked-language-model and next-sentence-prediction objectives; fine-tunes to most NLP tasks.",
+      "key_points": [
+        "Deep bidirectional representations via masking",
+        "Segment embeddings for sentence pairs",
+        "Pretrain once, fine-tune for many tasks"
+      ],
+      "diagram": "/llm-architectures/bert/diagram.svg",
+      "page": "/llm-architectures/bert/"
+    },
+    {
+      "slug": "gpt",
+      "name": "GPT",
+      "year": 2018,
+      "organization": "OpenAI",
+      "category": "Decoder-only",
+      "layers": 12,
+      "parameters": "117M",
+      "context": "512 tokens",
+      "paper": "https://cdn.openai.com/research-covers/language-unsupervised/language_understanding_paper.pdf",
+      "description": "The first Generative Pre-trained Transformer: a decoder-only stack trained with causal language modeling on raw text.",
+      "key_points": [
+        "Unsupervised pretraining + supervised fine-tuning",
+        "Causal (masked) self-attention",
+        "Transfer learning for NLP tasks"
+      ],
+      "diagram": "/llm-architectures/gpt/diagram.svg",
+      "page": "/llm-architectures/gpt/"
+    },
+    {
+      "slug": "gpt-2",
+      "name": "GPT-2",
+      "year": 2019,
+      "organization": "OpenAI",
+      "category": "Decoder-only",
+      "layers": 48,
+      "parameters": "1.5B",
+      "context": "1024 tokens",
+      "paper": "https://arxiv.org/abs/1908.10084",
+      "description": "A larger GPT trained on web text, demonstrating zero-shot task transfer as scale increases.",
+      "key_points": [
+        "Zero-shot multitask via prompt framing",
+        "WebText training corpus",
+        "Scaling improves task transfer"
+      ],
+      "diagram": "/llm-architectures/gpt-2/diagram.svg",
+      "page": "/llm-architectures/gpt-2/"
+    },
+    {
+      "slug": "roberta",
+      "name": "RoBERTa",
+      "year": 2019,
+      "organization": "Meta",
+      "category": "Encoder-only",
+      "layers": 12,
+      "parameters": "125M",
+      "context": "512 tokens",
+      "paper": "https://arxiv.org/abs/1907.11692",
+      "description": "A robustly optimized BERT approach showing that training longer, with more data and without NSP, improves results.",
+      "key_points": [
+        "Removes next-sentence prediction",
+        "Dynamic masking and larger batches",
+        "Simple changes, large gains"
+      ],
+      "diagram": "/llm-architectures/roberta/diagram.svg",
+      "page": "/llm-architectures/roberta/"
+    },
+    {
+      "slug": "t5",
+      "name": "T5",
+      "year": 2019,
+      "organization": "Google",
+      "category": "Encoder-decoder",
+      "layers": 12,
+      "parameters": "220M",
+      "context": "512 tokens",
+      "paper": "https://arxiv.org/abs/1910.10683",
+      "description": "Text-to-Text Transfer Transformer: frames every NLP problem as text-to-text with a unified encoder-decoder.",
+      "key_points": [
+        "Unified text-to-text framework",
+        "Span-corruption pretraining objective",
+        "Encoder-decoder with relative positions"
+      ],
+      "diagram": "/llm-architectures/t5/diagram.svg",
+      "page": "/llm-architectures/t5/"
+    },
+    {
+      "slug": "bart",
+      "name": "BART",
+      "year": 2019,
+      "organization": "Meta",
+      "category": "Encoder-decoder",
+      "layers": 12,
+      "parameters": "400M",
+      "context": "1024 tokens",
+      "paper": "https://arxiv.org/abs/1910.13461",
+      "description": "Denoising autoencoder for sequence-to-sequence pretraining, combining BERT-style and GPT-style objectives.",
+      "key_points": [
+        "Flexible noising schemes (masking, deletion, permutation)",
+        "Strong on summarization and translation",
+        "Bidirectional encoder + autoregressive decoder"
+      ],
+      "diagram": "/llm-architectures/bart/diagram.svg",
+      "page": "/llm-architectures/bart/"
+    },
+    {
+      "slug": "albert",
+      "name": "ALBERT",
+      "year": 2019,
+      "organization": "Google",
+      "category": "Encoder-only",
+      "layers": 12,
+      "parameters": "12M",
+      "context": "512 tokens",
+      "paper": "https://arxiv.org/abs/1909.11942",
+      "description": "A Lite BERT with parameter-sharing across layers and factorized embeddings, cutting parameters by an order of magnitude.",
+      "key_points": [
+        "Cross-layer parameter sharing",
+        "Sentence-order prediction instead of NSP",
+        "Same accuracy with far fewer parameters"
+      ],
+      "diagram": "/llm-architectures/albert/diagram.svg",
+      "page": "/llm-architectures/albert/"
+    },
+    {
+      "slug": "xlnet",
+      "name": "XLNet",
+      "year": 2019,
+      "organization": "Google/CMU",
+      "category": "Decoder-only",
+      "layers": 12,
+      "parameters": "340M",
+      "context": "512 tokens",
+      "paper": "https://arxiv.org/abs/1906.08237",
+      "description": "Generalized autoregressive pretraining that learns bidirectional context via permutation language modeling.",
+      "key_points": [
+        "Permutation-based training captures both directions",
+        "Two-stream self-attention",
+        "Beats BERT on several benchmarks"
+      ],
+      "diagram": "/llm-architectures/xlnet/diagram.svg",
+      "page": "/llm-architectures/xlnet/"
+    },
+    {
+      "slug": "distilbert",
+      "name": "DistilBERT",
+      "year": 2019,
+      "organization": "Hugging Face",
+      "category": "Encoder-only",
+      "layers": 6,
+      "parameters": "66M",
+      "context": "512 tokens",
+      "paper": "https://arxiv.org/abs/1910.01108",
+      "description": "A distilled BERT: 40% smaller and 60% faster with 97% of the performance, via knowledge distillation.",
+      "key_points": [
+        "Knowledge distillation from teacher",
+        "Half the layers, same width",
+        "Production-friendly encoder"
+      ],
+      "diagram": "/llm-architectures/distilbert/diagram.svg",
+      "page": "/llm-architectures/distilbert/"
+    },
+    {
+      "slug": "electra",
+      "name": "ELECTRA",
+      "year": 2020,
+      "organization": "Google",
+      "category": "Encoder-only",
+      "layers": 12,
+      "parameters": "110M",
+      "context": "512 tokens",
+      "paper": "https://arxiv.org/abs/2003.10555",
+      "description": "Replaces masked-language modeling with replaced-token detection, training a discriminator on corrupted tokens.",
+      "key_points": [
+        "Sample-efficient: every token is a training signal",
+        "GAN-like objective without instability",
+        "Small models match much larger ones"
+      ],
+      "diagram": "/llm-architectures/electra/diagram.svg",
+      "page": "/llm-architectures/electra/"
+    },
+    {
+      "slug": "deberta",
+      "name": "DeBERTa",
+      "year": 2020,
+      "organization": "Microsoft",
+      "category": "Encoder-only",
+      "layers": 24,
+      "parameters": "1.5B",
+      "context": "512 tokens",
+      "paper": "https://arxiv.org/abs/2006.03654",
+      "description": "DeBERTa disentangles content and position with disentangled attention and an enhanced mask decoder.",
+      "key_points": [
+        "Disentangled attention for content vs position",
+        "Enhanced mask decoder pretraining",
+        "Strong NLU benchmark results"
+      ],
+      "diagram": "/llm-architectures/deberta/diagram.svg",
+      "page": "/llm-architectures/deberta/"
+    },
+    {
+      "slug": "longformer",
+      "name": "Longformer",
+      "year": 2020,
+      "organization": "Stanford/AllenAI",
+      "category": "Encoder-only",
+      "layers": 12,
+      "parameters": "149M",
+      "context": "4096 tokens",
+      "paper": "https://arxiv.org/abs/2004.05150",
+      "description": "Replaces full self-attention with a sliding-window plus global attention pattern to scale linearly in sequence length.",
+      "key_points": [
+        "Local windowed attention + task-specific global tokens",
+        "Linear complexity in sequence length",
+        "Handles long documents"
+      ],
+      "diagram": "/llm-architectures/longformer/diagram.svg",
+      "page": "/llm-architectures/longformer/"
+    },
+    {
+      "slug": "bigbird",
+      "name": "BigBird",
+      "year": 2020,
+      "organization": "Google",
+      "category": "Encoder-only",
+      "layers": 12,
+      "parameters": "110M",
+      "context": "4096 tokens",
+      "paper": "https://arxiv.org/abs/2007.14062",
+      "description": "Sparse attention combining random, windowed, and global attention, proven Turing-complete for sequence functions.",
+      "key_points": [
+        "Random + window + global attention blocks",
+        "Theoretically justified sparse attention",
+        "Scales to long sequences"
+      ],
+      "diagram": "/llm-architectures/bigbird/diagram.svg",
+      "page": "/llm-architectures/bigbird/"
+    },
+    {
+      "slug": "reformer",
+      "name": "Reformer",
+      "year": 2020,
+      "organization": "Google",
+      "category": "Encoder-only",
+      "layers": 12,
+      "parameters": "150M",
+      "context": "1M tokens",
+      "paper": "https://arxiv.org/abs/2001.04451",
+      "description": "Uses locality-sensitive hashing attention and reversible residual layers to cut memory for very long sequences.",
+      "key_points": [
+        "LSH attention approximates full attention",
+        "Reversible blocks reduce memory",
+        "Trains on million-token sequences"
+      ],
+      "diagram": "/llm-architectures/reformer/diagram.svg",
+      "page": "/llm-architectures/reformer/"
+    },
+    {
+      "slug": "performer",
+      "name": "Performer",
+      "year": 2020,
+      "organization": "Google",
+      "category": "Encoder-only",
+      "layers": 12,
+      "parameters": "257M",
+      "context": "2048 tokens",
+      "paper": "https://arxiv.org/abs/2009.14794",
+      "description": "Approximates softmax attention with kernel feature maps (FAVOR+) for linear-time attention.",
+      "key_points": [
+        "Kernelized attention via random features",
+        "Linear memory and compute in sequence length",
+        "Preserves softmax quality approximately"
+      ],
+      "diagram": "/llm-architectures/performer/diagram.svg",
+      "page": "/llm-architectures/performer/"
+    },
+    {
+      "slug": "linformer",
+      "name": "Linformer",
+      "year": 2020,
+      "organization": "Meta/Stanford",
+      "category": "Encoder-only",
+      "layers": 12,
+      "parameters": "41M",
+      "context": "4096 tokens",
+      "paper": "https://arxiv.org/abs/2006.04768",
+      "description": "Projects the keys and values to a lower dimension, giving linear-complexity self-attention.",
+      "key_points": [
+        "Low-rank projection of K and V",
+        "Linear attention with minimal loss",
+        "Simple and effective speedup"
+      ],
+      "diagram": "/llm-architectures/linformer/diagram.svg",
+      "page": "/llm-architectures/linformer/"
+    },
+    {
+      "slug": "gpt-3",
+      "name": "GPT-3",
+      "year": 2020,
+      "organization": "OpenAI",
+      "category": "Decoder-only",
+      "layers": 96,
+      "parameters": "175B",
+      "context": "2048 tokens",
+      "paper": "https://arxiv.org/abs/2005.14165",
+      "description": "A 175B-parameter decoder-only model showing few-shot in-context learning without gradient updates.",
+      "key_points": [
+        "In-context learning scales with model size",
+        "96 layers, 12288 hidden dims",
+        "Foundation of modern prompting"
+      ],
+      "diagram": "/llm-architectures/gpt-3/diagram.svg",
+      "page": "/llm-architectures/gpt-3/"
+    },
+    {
+      "slug": "gpt-neo",
+      "name": "GPT-Neo",
+      "year": 2021,
+      "organization": "EleutherAI",
+      "category": "Decoder-only",
+      "layers": 24,
+      "parameters": "1.3B",
+      "context": "2048 tokens",
+      "paper": "https://arxiv.org/abs/2204.06745",
+      "description": "An open replication of GPT-3 trained on the Pile, released with weights by the EleutherAI collective.",
+      "key_points": [
+        "Fully open weights and data",
+        "Community-trained GPT-3 alternative",
+        "Democratized large-model access"
+      ],
+      "diagram": "/llm-architectures/gpt-neo/diagram.svg",
+      "page": "/llm-architectures/gpt-neo/"
+    },
+    {
+      "slug": "gpt-j",
+      "name": "GPT-J",
+      "year": 2021,
+      "organization": "EleutherAI",
+      "category": "Decoder-only",
+      "layers": 28,
+      "parameters": "6B",
+      "context": "2048 tokens",
+      "paper": "https://github.com/kingoflolz/mesh-transformer-jax",
+      "description": "A 6B open decoder-only model trained on the Pile with a mesh-transformer implementation.",
+      "key_points": [
+        "Open 6B-parameter model",
+        "Parallel attention + FFN layers",
+        "Popular open alternative to GPT-3"
+      ],
+      "diagram": "/llm-architectures/gpt-j/diagram.svg",
+      "page": "/llm-architectures/gpt-j/"
+    },
+    {
+      "slug": "gopher",
+      "name": "Gopher",
+      "year": 2021,
+      "organization": "DeepMind",
+      "category": "Decoder-only",
+      "layers": 80,
+      "parameters": "280B",
+      "context": "2048 tokens",
+      "paper": "https://arxiv.org/abs/2112.11446",
+      "description": "A 280B model family studied for scaling effects, with a 7.1% relative improvement over prior 280B models on 81 tasks.",
+      "key_points": [
+        "Scale improves accuracy across tasks",
+        "Data quality and filtering matter",
+        "Decides compute-optimal allocation"
+      ],
+      "diagram": "/llm-architectures/gopher/diagram.svg",
+      "page": "/llm-architectures/gopher/"
+    },
+    {
+      "slug": "chinchilla",
+      "name": "Chinchilla",
+      "year": 2022,
+      "organization": "DeepMind",
+      "category": "Decoder-only",
+      "layers": 80,
+      "parameters": "70B",
+      "context": "2048 tokens",
+      "paper": "https://arxiv.org/abs/2203.15556",
+      "description": "Shows most LLMs are undertrained: compute-optimal training scales data and parameters roughly equally.",
+      "key_points": [
+        "Data scales with model size equally",
+        "70B Chinchilla beats 530B Megatron-LM",
+        "Redefined scaling-law practice"
+      ],
+      "diagram": "/llm-architectures/chinchilla/diagram.svg",
+      "page": "/llm-architectures/chinchilla/"
+    },
+    {
+      "slug": "palm",
+      "name": "PaLM",
+      "year": 2022,
+      "organization": "Google",
+      "category": "Decoder-only",
+      "layers": 118,
+      "parameters": "540B",
+      "context": "2048 tokens",
+      "paper": "https://arxiv.org/abs/2204.02311",
+      "description": "Pathways Language Model: a dense decoder trained via the Pathways system with parallel layer scaling.",
+      "key_points": [
+        "Pathways system for massive parallelism",
+        "SentencePiece tokenizer, SwiGLU activations",
+        "Strong reasoning and multilingual results"
+      ],
+      "diagram": "/llm-architectures/palm/diagram.svg",
+      "page": "/llm-architectures/palm/"
+    },
+    {
+      "slug": "opt",
+      "name": "OPT",
+      "year": 2022,
+      "organization": "Meta",
+      "category": "Decoder-only",
+      "layers": 96,
+      "parameters": "175B",
+      "context": "2048 tokens",
+      "paper": "https://arxiv.org/abs/2205.01068",
+      "description": "Open Pre-trained Transformer: a fully open suite from 125M to 175B parameters matching GPT-3 performance.",
+      "key_points": [
+        "Full open release of weights and code",
+        "Log-scale documented training",
+        "Reproducible large-model research"
+      ],
+      "diagram": "/llm-architectures/opt/diagram.svg",
+      "page": "/llm-architectures/opt/"
+    },
+    {
+      "slug": "bloom",
+      "name": "BLOOM",
+      "year": 2022,
+      "organization": "BigScience",
+      "category": "Decoder-only",
+      "layers": 70,
+      "parameters": "176B",
+      "context": "2048 tokens",
+      "paper": "https://arxiv.org/abs/2211.05100",
+      "description": "A collaboratively trained open 176B model from the BigScience workshop, multilingual and openly licensed.",
+      "key_points": [
+        "176 languages, 46 natural + 13 programming",
+        "ALiBi positional embeddings",
+        "Open-access large model"
+      ],
+      "diagram": "/llm-architectures/bloom/diagram.svg",
+      "page": "/llm-architectures/bloom/"
+    },
+    {
+      "slug": "gpt-neox",
+      "name": "GPT-NeoX",
+      "year": 2022,
+      "organization": "EleutherAI",
+      "category": "Decoder-only",
+      "layers": 44,
+      "parameters": "20B",
+      "context": "2048 tokens",
+      "paper": "https://github.com/EleutherAI/gpt-neox",
+      "description": "A 20B open model trained with the Megatron-DeepSpeed stack, with fully open training pipeline.",
+      "key_points": [
+        "Megatron + DeepSpeed training stack",
+        "Rotary position embeddings",
+        "Open pipeline for large training"
+      ],
+      "diagram": "/llm-architectures/gpt-neox/diagram.svg",
+      "page": "/llm-architectures/gpt-neox/"
+    },
+    {
+      "slug": "palm-2",
+      "name": "PaLM 2",
+      "year": 2023,
+      "organization": "Google",
+      "category": "Decoder-only",
+      "layers": 100,
+      "parameters": "340B",
+      "context": "4096 tokens",
+      "paper": "https://arxiv.org/abs/2305.10403",
+      "description": "An updated PaLM with a more diverse multilingual and code training mixture and improved reasoning data.",
+      "key_points": [
+        "Multilingual and code-heavy mixture",
+        "Better reasoning and coding",
+        "Powers Google products"
+      ],
+      "diagram": "/llm-architectures/palm-2/diagram.svg",
+      "page": "/llm-architectures/palm-2/"
+    },
+    {
+      "slug": "llama",
+      "name": "LLaMA",
+      "year": 2023,
+      "organization": "Meta",
+      "category": "Decoder-only",
+      "layers": 32,
+      "parameters": "65B",
+      "context": "2048 tokens",
+      "paper": "https://arxiv.org/abs/2302.13971",
+      "description": "Open foundation models from 7B to 65B trained on trillions of public tokens; smaller models competitive at their scale.",
+      "key_points": [
+        "Open weights, research license",
+        "RMSNorm, SwiGLU, rotary embeddings",
+        "Catalyzed the open-model ecosystem"
+      ],
+      "diagram": "/llm-architectures/llama/diagram.svg",
+      "page": "/llm-architectures/llama/"
+    },
+    {
+      "slug": "llama-2",
+      "name": "LLaMA 2",
+      "year": 2023,
+      "organization": "Meta",
+      "category": "Decoder-only",
+      "layers": 80,
+      "parameters": "70B",
+      "context": "4096 tokens",
+      "paper": "https://arxiv.org/abs/2307.09288",
+      "description": "Open foundation and chat models with doubled training data and grouped-query attention for longer context.",
+      "key_points": [
+        "2T tokens of training data",
+        "GQA for efficient KV cache",
+        "Chat variant with RLHF"
+      ],
+      "diagram": "/llm-architectures/llama-2/diagram.svg",
+      "page": "/llm-architectures/llama-2/"
+    },
+    {
+      "slug": "llama-3",
+      "name": "LLaMA 3",
+      "year": 2024,
+      "organization": "Meta",
+      "category": "Decoder-only",
+      "layers": 126,
+      "parameters": "405B",
+      "context": "8192 tokens",
+      "paper": "https://arxiv.org/abs/2407.21783",
+      "description": "A herd of models up to 405B trained on 15T tokens with a 128K tokenizer and improved post-training.",
+      "key_points": [
+        "128K vocabulary, GQA",
+        "15T+ token multilingual corpus",
+        "Frontier open-weight performance"
+      ],
+      "diagram": "/llm-architectures/llama-3/diagram.svg",
+      "page": "/llm-architectures/llama-3/"
+    },
+    {
+      "slug": "codellama",
+      "name": "Code Llama",
+      "year": 2023,
+      "organization": "Meta",
+      "category": "Decoder-only",
+      "layers": 80,
+      "parameters": "70B",
+      "context": "16384 tokens",
+      "paper": "https://arxiv.org/abs/2308.12950",
+      "description": "Code-specialized LLaMA 2 variants with infilling and long-context training on code corpora.",
+      "key_points": [
+        "Code + natural language pretraining",
+        "Infilling objective for code completion",
+        "Up to 100K context versions"
+      ],
+      "diagram": "/llm-architectures/codellama/diagram.svg",
+      "page": "/llm-architectures/codellama/"
+    },
+    {
+      "slug": "mistral-7b",
+      "name": "Mistral 7B",
+      "year": 2023,
+      "organization": "Mistral AI",
+      "category": "Decoder-only",
+      "layers": 32,
+      "parameters": "7.3B",
+      "context": "32768 tokens",
+      "paper": "https://arxiv.org/abs/2310.06825",
+      "description": "A 7B model using grouped-query attention and sliding-window attention, outperforming larger models of its time.",
+      "key_points": [
+        "GQA + sliding window attention",
+        "Apache 2.0 license",
+        "Strong small-model efficiency"
+      ],
+      "diagram": "/llm-architectures/mistral-7b/diagram.svg",
+      "page": "/llm-architectures/mistral-7b/"
+    },
+    {
+      "slug": "qwen",
+      "name": "Qwen",
+      "year": 2023,
+      "organization": "Alibaba",
+      "category": "Decoder-only",
+      "layers": 32,
+      "parameters": "72B",
+      "context": "32768 tokens",
+      "paper": "https://arxiv.org/abs/2309.16609",
+      "description": "The Tongyi Qianwen series with strong multilingual (Chinese/English) capabilities and long context.",
+      "key_points": [
+        "Multi-language pretraining",
+        "32K context with extrapolation",
+        "Open weights across sizes"
+      ],
+      "diagram": "/llm-architectures/qwen/diagram.svg",
+      "page": "/llm-architectures/qwen/"
+    },
+    {
+      "slug": "qwen2",
+      "name": "Qwen2",
+      "year": 2024,
+      "organization": "Alibaba",
+      "category": "Decoder-only",
+      "layers": 80,
+      "parameters": "72B",
+      "context": "131072 tokens",
+      "paper": "https://arxiv.org/abs/2407.10671",
+      "description": "Next-gen Qwen with 128K context, better multilingual and coding, and a 7T-token training corpus.",
+      "key_points": [
+        "128K context via YaRN-style extrapolation",
+        "Improved multilingual and code data",
+        "Dense + MoE variants"
+      ],
+      "diagram": "/llm-architectures/qwen2/diagram.svg",
+      "page": "/llm-architectures/qwen2/"
+    },
+    {
+      "slug": "qwen3",
+      "name": "Qwen3",
+      "year": 2025,
+      "organization": "Alibaba",
+      "category": "Decoder-only",
+      "layers": 128,
+      "parameters": "235B",
+      "context": "131072 tokens",
+      "paper": "https://qwenlm.github.io/blog/qwen3/",
+      "description": "Hybrid thinking/non-thinking modes in one model, with dense and MoE variants up to 235B total parameters.",
+      "key_points": [
+        "Thinking mode switchable per request",
+        "Dense and MoE variants",
+        "32K native, 128K extended context"
+      ],
+      "diagram": "/llm-architectures/qwen3/diagram.svg",
+      "page": "/llm-architectures/qwen3/"
+    },
+    {
+      "slug": "yi",
+      "name": "Yi",
+      "year": 2024,
+      "organization": "01.AI",
+      "category": "Decoder-only",
+      "layers": 60,
+      "parameters": "34B",
+      "context": "200000 tokens",
+      "paper": "https://arxiv.org/abs/2403.04652",
+      "description": "Bilingual (English/Chinese) models from 01.AI with very long context support.",
+      "key_points": [
+        "Up to 200K context",
+        "Bilingual training data",
+        "Open weights"
+      ],
+      "diagram": "/llm-architectures/yi/diagram.svg",
+      "page": "/llm-architectures/yi/"
+    },
+    {
+      "slug": "deepseek-llm",
+      "name": "DeepSeek LLM",
+      "year": 2024,
+      "organization": "DeepSeek",
+      "category": "Decoder-only",
+      "layers": 60,
+      "parameters": "67B",
+      "context": "4096 tokens",
+      "paper": "https://arxiv.org/abs/2401.02954",
+      "description": "Open models trained on 2T tokens with a focus on code and math, emphasizing data quality over scale.",
+      "key_points": [
+        "Decoupled learning-rate schedule",
+        "Strong code and math skills",
+        "Open 7B/67B weights"
+      ],
+      "diagram": "/llm-architectures/deepseek-llm/diagram.svg",
+      "page": "/llm-architectures/deepseek-llm/"
+    },
+    {
+      "slug": "phi-1",
+      "name": "Phi-1",
+      "year": 2023,
+      "organization": "Microsoft",
+      "category": "Decoder-only",
+      "layers": 24,
+      "parameters": "1.3B",
+      "context": "2048 tokens",
+      "paper": "https://arxiv.org/abs/2306.11644",
+      "description": "'Textbooks Are All You Need': a small model trained on high-quality synthetic textbook data.",
+      "key_points": [
+        "Quality over quantity in data",
+        "1.3B beats much larger models on coding",
+        "Synthetic data generation"
+      ],
+      "diagram": "/llm-architectures/phi-1/diagram.svg",
+      "page": "/llm-architectures/phi-1/"
+    },
+    {
+      "slug": "phi-2",
+      "name": "Phi-2",
+      "year": 2023,
+      "organization": "Microsoft",
+      "category": "Decoder-only",
+      "layers": 32,
+      "parameters": "2.7B",
+      "context": "2048 tokens",
+      "paper": "https://arxiv.org/abs/2309.05653",
+      "description": "Scaled-up Phi trained on textbook-quality data plus synthetic exercises, rivaling 25x larger models.",
+      "key_points": [
+        "2.7B matches 70B-class on reasoning benchmarks",
+        "Expanded synthetic curriculum",
+        "Small-model frontier"
+      ],
+      "diagram": "/llm-architectures/phi-2/diagram.svg",
+      "page": "/llm-architectures/phi-2/"
+    },
+    {
+      "slug": "phi-3",
+      "name": "Phi-3",
+      "year": 2024,
+      "organization": "Microsoft",
+      "category": "Decoder-only",
+      "layers": 96,
+      "parameters": "14B",
+      "context": "128000 tokens",
+      "paper": "https://arxiv.org/abs/2404.14219",
+      "description": "Small models (3.8B–14B) trained on 4.8T tokens with long-context variants for on-device use.",
+      "key_points": [
+        "128K long-context variant",
+        "Runs on phones",
+        "State-of-the-art for size"
+      ],
+      "diagram": "/llm-architectures/phi-3/diagram.svg",
+      "page": "/llm-architectures/phi-3/"
+    },
+    {
+      "slug": "gemma",
+      "name": "Gemma",
+      "year": 2024,
+      "organization": "Google",
+      "category": "Decoder-only",
+      "layers": 28,
+      "parameters": "7B",
+      "context": "8192 tokens",
+      "paper": "https://arxiv.org/abs/2403.08295",
+      "description": "Lightweight open models from Google built from Gemini research, with a responsible-use license.",
+      "key_points": [
+        "Derived from Gemini architecture",
+        "2B and 7B sizes",
+        "KV-cache efficient"
+      ],
+      "diagram": "/llm-architectures/gemma/diagram.svg",
+      "page": "/llm-architectures/gemma/"
+    },
+    {
+      "slug": "gemma-2",
+      "name": "Gemma 2",
+      "year": 2024,
+      "organization": "Google",
+      "category": "Decoder-only",
+      "layers": 48,
+      "parameters": "27B",
+      "context": "8192 tokens",
+      "paper": "https://arxiv.org/abs/2408.00118",
+      "description": "Improved Gemma with sliding-window attention, interleaved local/global layers, and knowledge distillation.",
+      "key_points": [
+        "Interleaved local + global attention",
+        "Distilled from larger teacher",
+        "27B competitive with larger models"
+      ],
+      "diagram": "/llm-architectures/gemma-2/diagram.svg",
+      "page": "/llm-architectures/gemma-2/"
+    },
+    {
+      "slug": "gemma-3",
+      "name": "Gemma 3",
+      "year": 2025,
+      "organization": "Google",
+      "category": "Decoder-only",
+      "layers": 62,
+      "parameters": "27B",
+      "context": "131072 tokens",
+      "paper": "https://arxiv.org/abs/2503.19786",
+      "description": "Multimodal-capable Gemma with a 128K context window and a vision encoder for images.",
+      "key_points": [
+        "Vision encoder + LLM backbone",
+        "128K context",
+        "1B–27B sizes"
+      ],
+      "diagram": "/llm-architectures/gemma-3/diagram.svg",
+      "page": "/llm-architectures/gemma-3/"
+    },
+    {
+      "slug": "falcon",
+      "name": "Falcon",
+      "year": 2023,
+      "organization": "TII",
+      "category": "Decoder-only",
+      "layers": 40,
+      "parameters": "40B",
+      "context": "2048 tokens",
+      "paper": "https://falconllm.tii.ae/",
+      "description": "Models trained on RefinedWeb, a heavily filtered web corpus, with multi-query attention.",
+      "key_points": [
+        "Data-centric web filtering",
+        "Multi-query attention variant",
+        "Top open-model leaderboard ranks"
+      ],
+      "diagram": "/llm-architectures/falcon/diagram.svg",
+      "page": "/llm-architectures/falcon/"
+    },
+    {
+      "slug": "stablelm",
+      "name": "StableLM",
+      "year": 2023,
+      "organization": "Stability AI",
+      "category": "Decoder-only",
+      "layers": 48,
+      "parameters": "7B",
+      "context": "4096 tokens",
+      "paper": "https://github.com/Stability-AI/StableLM",
+      "description": "Open decoder-only models from Stability AI trained on a 1.5T-token dataset.",
+      "key_points": [
+        "Transparent open training data",
+        "3B and 7B base + alpha variants",
+        "Apache 2.0 weights"
+      ],
+      "diagram": "/llm-architectures/stablelm/diagram.svg",
+      "page": "/llm-architectures/stablelm/"
+    },
+    {
+      "slug": "olmo",
+      "name": "OLMo",
+      "year": 2024,
+      "organization": "AI2",
+      "category": "Decoder-only",
+      "layers": 32,
+      "parameters": "7B",
+      "context": "4096 tokens",
+      "paper": "https://arxiv.org/abs/2402.00838",
+      "description": "Fully open language model with open data (Dolma), code, and training details from AI2.",
+      "key_points": [
+        "Open weights, data, and code",
+        "Dolma: 3T-token open corpus",
+        "Reproducibility-first release"
+      ],
+      "diagram": "/llm-architectures/olmo/diagram.svg",
+      "page": "/llm-architectures/olmo/"
+    },
+    {
+      "slug": "granite",
+      "name": "Granite",
+      "year": 2024,
+      "organization": "IBM",
+      "category": "Decoder-only",
+      "layers": 48,
+      "parameters": "34B",
+      "context": "4096 tokens",
+      "paper": "https://arxiv.org/abs/2405.04324",
+      "description": "IBM's open enterprise model family trained on curated, license-cleared data with long-context variants.",
+      "key_points": [
+        "Enterprise-focused data curation",
+        "Code + multilingual emphasis",
+        "Apache 2.0, 3.x series"
+      ],
+      "diagram": "/llm-architectures/granite/diagram.svg",
+      "page": "/llm-architectures/granite/"
+    },
+    {
+      "slug": "command-r",
+      "name": "Command R",
+      "year": 2024,
+      "organization": "Cohere",
+      "category": "Decoder-only",
+      "layers": 104,
+      "parameters": "35B",
+      "context": "128000 tokens",
+      "paper": "https://arxiv.org/abs/2403.05268",
+      "description": "Cohere's retrieval-optimized model with 128K context, tool use, and multilingual RAG support.",
+      "key_points": [
+        "Optimized for RAG and tool use",
+        "10 languages",
+        "128K context"
+      ],
+      "diagram": "/llm-architectures/command-r/diagram.svg",
+      "page": "/llm-architectures/command-r/"
+    },
+    {
+      "slug": "aya",
+      "name": "Aya",
+      "year": 2024,
+      "organization": "Cohere",
+      "category": "Decoder-only",
+      "layers": 32,
+      "parameters": "23B",
+      "context": "8192 tokens",
+      "paper": "https://arxiv.org/abs/2402.07827",
+      "description": "An open multilingual model covering 513 languages via instruction-tuned data.",
+      "key_points": [
+        "513 languages",
+        "Instruction-following focus",
+        "Open weights"
+      ],
+      "diagram": "/llm-architectures/aya/diagram.svg",
+      "page": "/llm-architectures/aya/"
+    },
+    {
+      "slug": "mixtral-8x7b",
+      "name": "Mixtral 8x7B",
+      "year": 2023,
+      "organization": "Mistral AI",
+      "category": "Mixture-of-Experts",
+      "layers": 32,
+      "parameters": "46.7B total / 12.9B active",
+      "context": "32768 tokens",
+      "paper": "https://arxiv.org/abs/2401.04088",
+      "description": "Sparse MoE with 8 expert FFNs per layer; a router picks 2 experts per token.",
+      "key_points": [
+        "Sparse expert routing per token",
+        "6x faster inference than 70B dense",
+        "Apache 2.0"
+      ],
+      "diagram": "/llm-architectures/mixtral-8x7b/diagram.svg",
+      "page": "/llm-architectures/mixtral-8x7b/"
+    },
+    {
+      "slug": "mixtral-8x22b",
+      "name": "Mixtral 8x22B",
+      "year": 2024,
+      "organization": "Mistral AI",
+      "category": "Mixture-of-Experts",
+      "layers": 56,
+      "parameters": "141B total / 39B active",
+      "context": "65536 tokens",
+      "paper": "https://mistral.ai/news/mixtral-8x22",
+      "description": "Larger sparse MoE with 64K context and improved multilingual and reasoning.",
+      "key_points": [
+        "8 experts, 2 active per token",
+        "64K context",
+        "Frontier open MoE"
+      ],
+      "diagram": "/llm-architectures/mixtral-8x22b/diagram.svg",
+      "page": "/llm-architectures/mixtral-8x22b/"
+    },
+    {
+      "slug": "deepseek-v2",
+      "name": "DeepSeek-V2",
+      "year": 2024,
+      "organization": "DeepSeek",
+      "category": "Mixture-of-Experts",
+      "layers": 60,
+      "parameters": "236B total / 21B active",
+      "context": "128000 tokens",
+      "paper": "https://arxiv.org/abs/2405.04434",
+      "description": "MoE model introducing Multi-head Latent Attention for KV-cache compression plus deep expert specialization.",
+      "key_points": [
+        "MLA: compressed latent KV cache",
+        "Fine-grained experts with shared experts",
+        "128K context"
+      ],
+      "diagram": "/llm-architectures/deepseek-v2/diagram.svg",
+      "page": "/llm-architectures/deepseek-v2/"
+    },
+    {
+      "slug": "deepseek-v3",
+      "name": "DeepSeek-V3",
+      "year": 2024,
+      "organization": "DeepSeek",
+      "category": "Mixture-of-Experts",
+      "layers": 61,
+      "parameters": "671B total / 37B active",
+      "context": "128000 tokens",
+      "paper": "https://arxiv.org/abs/2412.19437",
+      "description": "671B-total MoE trained with auxiliary-loss-free load balancing and multi-token prediction.",
+      "key_points": [
+        "Loss-free MoE load balancing",
+        "Multi-token prediction training",
+        "671B total, 37B active per token"
+      ],
+      "diagram": "/llm-architectures/deepseek-v3/diagram.svg",
+      "page": "/llm-architectures/deepseek-v3/"
+    },
+    {
+      "slug": "deepseek-r1",
+      "name": "DeepSeek-R1",
+      "year": 2025,
+      "organization": "DeepSeek",
+      "category": "Reasoning",
+      "layers": 61,
+      "parameters": "671B total",
+      "context": "128000 tokens",
+      "paper": "https://arxiv.org/abs/2501.12948",
+      "description": "Reasoning model trained with large-scale RL, producing long chain-of-thought traces; distilled versions open-sourced.",
+      "key_points": [
+        "RL-driven reasoning emergence",
+        "Cold-start data before RL",
+        "Distills: 1.5B–70B Qwen/Llama"
+      ],
+      "diagram": "/llm-architectures/deepseek-r1/diagram.svg",
+      "page": "/llm-architectures/deepseek-r1/"
+    },
+    {
+      "slug": "grok-1",
+      "name": "Grok-1",
+      "year": 2024,
+      "organization": "xAI",
+      "category": "Mixture-of-Experts",
+      "layers": 64,
+      "parameters": "314B",
+      "context": "131072 tokens",
+      "paper": "https://github.com/xai-org/grok-1",
+      "description": "Open-weighted 314B MoE from xAI with a 128K context and real-time X data access in the product.",
+      "key_points": [
+        "314B parameters, open weights (Apache 2.0)",
+        "8 experts, 2 active",
+        "128K context"
+      ],
+      "diagram": "/llm-architectures/grok-1/diagram.svg",
+      "page": "/llm-architectures/grok-1/"
+    },
+    {
+      "slug": "dbrx",
+      "name": "DBRX",
+      "year": 2024,
+      "organization": "Databricks/MosaicML",
+      "category": "Mixture-of-Experts",
+      "layers": 80,
+      "parameters": "132B total / 36B active",
+      "context": "32768 tokens",
+      "paper": "https://www.databricks.com/blog/introducing-dbrx-new-state-art-open-llm",
+      "description": "Open MoE trained on 12T tokens with 16 experts (4 active), built on the MosaicML platform.",
+      "key_points": [
+        "16-of-4 fine-grained routing",
+        "12T token DBRX corpus",
+        "Open weights"
+      ],
+      "diagram": "/llm-architectures/dbrx/diagram.svg",
+      "page": "/llm-architectures/dbrx/"
+    },
+    {
+      "slug": "qwen1.5-moe",
+      "name": "Qwen1.5-MoE",
+      "year": 2024,
+      "organization": "Alibaba",
+      "category": "Mixture-of-Experts",
+      "layers": 28,
+      "parameters": "14.3B total / 2.7B active",
+      "context": "32768 tokens",
+      "paper": "https://arxiv.org/abs/2402.07785",
+      "description": "Small MoE achieving dense-7B-level performance with only 2.7B active parameters per token.",
+      "key_points": [
+        "Fine-grained experts",
+        "2.7B active of 14.3B total",
+        "Efficient small MoE"
+      ],
+      "diagram": "/llm-architectures/qwen1.5-moe/diagram.svg",
+      "page": "/llm-architectures/qwen1.5-moe/"
+    },
+    {
+      "slug": "gshard",
+      "name": "GShard",
+      "year": 2020,
+      "organization": "Google",
+      "category": "Mixture-of-Experts",
+      "layers": 64,
+      "parameters": "600B",
+      "context": "2048 tokens",
+      "paper": "https://arxiv.org/abs/2006.16668",
+      "description": "Scales MoE to 600B parameters with conditional computation and a differentiable load-balancing loss.",
+      "key_points": [
+        "MoE layers in Transformer FFNs",
+        "Capacity factor controls sparsity",
+        "Multilingual translation at scale"
+      ],
+      "diagram": "/llm-architectures/gshard/diagram.svg",
+      "page": "/llm-architectures/gshard/"
+    },
+    {
+      "slug": "switch-transformer",
+      "name": "Switch Transformer",
+      "year": 2021,
+      "organization": "Google",
+      "category": "Mixture-of-Experts",
+      "layers": 128,
+      "parameters": "1.6T",
+      "context": "2048 tokens",
+      "paper": "https://arxiv.org/abs/2101.03961",
+      "description": "Simplifies MoE to a single expert per token (switch routing), reaching trillion-parameter scale efficiently.",
+      "key_points": [
+        "One expert per token",
+        "Simplified routing, stable training",
+        "1.6T parameters"
+      ],
+      "diagram": "/llm-architectures/switch-transformer/diagram.svg",
+      "page": "/llm-architectures/switch-transformer/"
+    },
+    {
+      "slug": "deepseek-moe",
+      "name": "DeepSeekMoE",
+      "year": 2024,
+      "organization": "DeepSeek",
+      "category": "Mixture-of-Experts",
+      "layers": 28,
+      "parameters": "16B total / 2.8B active",
+      "context": "4096 tokens",
+      "paper": "https://arxiv.org/abs/2401.06066",
+      "description": "Fine-grained MoE with shared isolated experts to capture common knowledge and reduce redundancy.",
+      "key_points": [
+        "Shared + routed expert split",
+        "2.8B active of 16B total",
+        "Better than 2.8B dense at same compute"
+      ],
+      "diagram": "/llm-architectures/deepseek-moe/diagram.svg",
+      "page": "/llm-architectures/deepseek-moe/"
+    },
+    {
+      "slug": "mamba",
+      "name": "Mamba (S6)",
+      "year": 2023,
+      "organization": "CMU/Princeton",
+      "category": "State-space (SSM)",
+      "layers": 64,
+      "parameters": "2.8B",
+      "context": "1M tokens (theoretical)",
+      "paper": "https://arxiv.org/abs/2312.00752",
+      "description": "Selective state space model with input-dependent SSM parameters, giving linear-time sequence modeling and long context.",
+      "key_points": [
+        "Selective SSM: input-dependent transitions",
+        "Hardware-aware parallel scan",
+        "Linear scaling, 5x faster than Transformers"
+      ],
+      "diagram": "/llm-architectures/mamba/diagram.svg",
+      "page": "/llm-architectures/mamba/"
+    },
+    {
+      "slug": "mamba-2",
+      "name": "Mamba-2 (SSD)",
+      "year": 2024,
+      "organization": "CMU/Princeton",
+      "category": "State-space (SSM)",
+      "layers": 64,
+      "parameters": "2.7B",
+      "context": "1M tokens (theoretical)",
+      "paper": "https://arxiv.org/abs/2405.21060",
+      "description": "Structured State Space Duality: reformulates selective SSMs as matrix multiplications, making them hardware-efficient.",
+      "key_points": [
+        "SSD algorithm: matmul-based SSM",
+        "8x faster training than Mamba",
+        "State-space duality to attention"
+      ],
+      "diagram": "/llm-architectures/mamba-2/diagram.svg",
+      "page": "/llm-architectures/mamba-2/"
+    },
+    {
+      "slug": "s4",
+      "name": "S4",
+      "year": 2021,
+      "organization": "Stanford",
+      "category": "State-space (SSM)",
+      "layers": 48,
+      "parameters": "—",
+      "context": "16K tokens",
+      "paper": "https://arxiv.org/abs/2111.00396",
+      "description": "Structured State Space sequence model: a principled deep SSM with a HiPPO-initialized linear state space.",
+      "key_points": [
+        "Continuous-time SSM discretized for deep learning",
+        "Long-range dependency modeling",
+        "Foundation of modern SSMs"
+      ],
+      "diagram": "/llm-architectures/s4/diagram.svg",
+      "page": "/llm-architectures/s4/"
+    },
+    {
+      "slug": "s5",
+      "name": "S5",
+      "year": 2023,
+      "organization": "Stanford",
+      "category": "State-space (SSM)",
+      "layers": 24,
+      "parameters": "—",
+      "context": "—",
+      "paper": "https://arxiv.org/abs/2208.04933",
+      "description": "Simplified S4 with a single diagonal state matrix and parallel scan, simplifying the SSM parameterization.",
+      "key_points": [
+        "Diagonal-plus-low-rank simplification",
+        "Fully parallel scan",
+        "Simpler, faster SSM"
+      ],
+      "diagram": "/llm-architectures/s5/diagram.svg",
+      "page": "/llm-architectures/s5/"
+    },
+    {
+      "slug": "hyena",
+      "name": "Hyena",
+      "year": 2023,
+      "organization": "Stanford",
+      "category": "State-space (SSM)",
+      "layers": 48,
+      "parameters": "—",
+      "context": "1M tokens",
+      "paper": "https://arxiv.org/abs/2302.10866",
+      "description": "Replaces attention with long convolutions plus gating, subquadratic in sequence length.",
+      "key_points": [
+        "Long convolution as attention replacement",
+        "Data-controlled linear operators",
+        "Subquadratic sequence modeling"
+      ],
+      "diagram": "/llm-architectures/hyena/diagram.svg",
+      "page": "/llm-architectures/hyena/"
+    },
+    {
+      "slug": "rwkv",
+      "name": "RWKV",
+      "year": 2023,
+      "organization": "BlinkDL",
+      "category": "State-space (SSM)",
+      "layers": 32,
+      "parameters": "14B",
+      "context": "—",
+      "paper": "https://arxiv.org/abs/2305.13048",
+      "description": "Receptance Weighted Key Value: a linear-attention RNN with Transformer-level scaling and parallelizable training.",
+      "key_points": [
+        "RNN with linear attention (WKV)",
+        "Time-mixing and channel-mixing blocks",
+        "Train parallel, infer recurrent"
+      ],
+      "diagram": "/llm-architectures/rwkv/diagram.svg",
+      "page": "/llm-architectures/rwkv/"
+    },
+    {
+      "slug": "retnet",
+      "name": "RetNet",
+      "year": 2023,
+      "organization": "Microsoft",
+      "category": "State-space (SSM)",
+      "layers": 32,
+      "parameters": "13B",
+      "context": "—",
+      "paper": "https://arxiv.org/abs/2307.08621",
+      "description": "Retention Network: parallel training with recurrent inference and explicit retention of past context.",
+      "key_points": [
+        "Dual form: parallel + recurrent",
+        "Retention mechanism replaces attention",
+        "O(1) inference cost"
+      ],
+      "diagram": "/llm-architectures/retnet/diagram.svg",
+      "page": "/llm-architectures/retnet/"
+    },
+    {
+      "slug": "jamba",
+      "name": "Jamba",
+      "year": 2024,
+      "organization": "AI21 Labs",
+      "category": "Hybrid",
+      "layers": 52,
+      "parameters": "52B total / 12B active",
+      "context": "256000 tokens",
+      "paper": "https://arxiv.org/abs/2403.19887",
+      "description": "Hybrid Transformer-Mamba MoE: interleaves attention and Mamba layers with MoE FFNs for throughput and quality.",
+      "key_points": [
+        "Transformer + Mamba + MoE in one stack",
+        "256K context",
+        "High throughput at 52B"
+      ],
+      "diagram": "/llm-architectures/jamba/diagram.svg",
+      "page": "/llm-architectures/jamba/"
+    },
+    {
+      "slug": "griffin",
+      "name": "Griffin",
+      "year": 2024,
+      "organization": "Google",
+      "category": "Hybrid",
+      "layers": 32,
+      "parameters": "—",
+      "context": "—",
+      "paper": "https://arxiv.org/abs/2402.19427",
+      "description": "Hybrid architecture combining linear recurrences (RG-LRU) with local attention, outperforming Mamba at same scale.",
+      "key_points": [
+        "RG-LRU recurrent blocks + attention",
+        "Better scaling than pure SSM",
+        "DeepMind's hybrid design"
+      ],
+      "diagram": "/llm-architectures/griffin/diagram.svg",
+      "page": "/llm-architectures/griffin/"
+    },
+    {
+      "slug": "recurrentgemma",
+      "name": "RecurrentGemma",
+      "year": 2024,
+      "organization": "Google",
+      "category": "Hybrid",
+      "layers": 24,
+      "parameters": "9B",
+      "context": "—",
+      "paper": "https://arxiv.org/abs/2402.19427",
+      "description": "Gemma-family model replacing attention with Griffin-style linear recurrence for efficient inference.",
+      "key_points": [
+        "Linear recurrence instead of attention",
+        "2B/9B sizes",
+        "Fast on-device inference"
+      ],
+      "diagram": "/llm-architectures/recurrentgemma/diagram.svg",
+      "page": "/llm-architectures/recurrentgemma/"
+    },
+    {
+      "slug": "zamba",
+      "name": "Zamba",
+      "year": 2024,
+      "organization": "Zyphra",
+      "category": "Hybrid",
+      "layers": 32,
+      "parameters": "7B",
+      "context": "—",
+      "paper": "https://arxiv.org/abs/2405.16712",
+      "description": "Hybrid where a single shared attention layer is placed every few Mamba layers, keeping quality with SSM speed.",
+      "key_points": [
+        "One shared attention layer per stack",
+        "Mamba layers between attention",
+        "7B with 128K context potential"
+      ],
+      "diagram": "/llm-architectures/zamba/diagram.svg",
+      "page": "/llm-architectures/zamba/"
+    },
+    {
+      "slug": "samba",
+      "name": "Samba",
+      "year": 2024,
+      "organization": "Microsoft",
+      "category": "Hybrid",
+      "layers": 64,
+      "parameters": "3.8B",
+      "context": "—",
+      "paper": "https://arxiv.org/abs/2405.07088",
+      "description": "Combines Mamba SSM with sliding-window attention and MLP layers, achieving strong long-context performance.",
+      "key_points": [
+        "Mamba + SWA + MLP blocks",
+        "Linear complexity with attention quality",
+        "3.8B long-context model"
+      ],
+      "diagram": "/llm-architectures/samba/diagram.svg",
+      "page": "/llm-architectures/samba/"
+    },
+    {
+      "slug": "gated-delta-net",
+      "name": "Gated DeltaNet",
+      "year": 2024,
+      "organization": "DeepMind",
+      "category": "State-space (SSM)",
+      "layers": 48,
+      "parameters": "—",
+      "context": "—",
+      "paper": "https://arxiv.org/abs/2412.06464",
+      "description": "Delta-rule linear attention with gating, enabling chunkwise parallel training of a delta-rule recurrent net.",
+      "key_points": [
+        "Delta rule updates for memory",
+        "Chunkwise parallel training",
+        "Gated linear attention"
+      ],
+      "diagram": "/llm-architectures/gated-delta-net/diagram.svg",
+      "page": "/llm-architectures/gated-delta-net/"
+    },
+    {
+      "slug": "titans",
+      "name": "Titans",
+      "year": 2024,
+      "organization": "Google",
+      "category": "State-space (SSM)",
+      "layers": "—",
+      "parameters": "—",
+      "context": "—",
+      "paper": "https://arxiv.org/abs/2501.00663",
+      "description": "Neural long-term memory module that learns to memorize at test time, treated as a meta in-context learner.",
+      "key_points": [
+        "Test-time learning as a layer",
+        "Surprise-driven memory updates",
+        "Memory as a learnable module"
+      ],
+      "diagram": "/llm-architectures/titans/diagram.svg",
+      "page": "/llm-architectures/titans/"
+    },
+    {
+      "slug": "ttt",
+      "name": "Test-Time Training layers",
+      "year": 2024,
+      "organization": "Stanford/UC Berkeley",
+      "category": "State-space (SSM)",
+      "layers": "—",
+      "parameters": "—",
+      "context": "—",
+      "paper": "https://arxiv.org/abs/2407.04620",
+      "description": "Layers that update their hidden state via gradient descent on a self-supervised objective during inference.",
+      "key_points": [
+        "Gradient descent at test time",
+        "Inner-loop learning per token",
+        "Memory updated online"
+      ],
+      "diagram": "/llm-architectures/ttt/diagram.svg",
+      "page": "/llm-architectures/ttt/"
+    },
+    {
+      "slug": "h-net",
+      "name": "H-Net",
+      "year": 2024,
+      "organization": "Zyphra",
+      "category": "State-space (SSM)",
+      "layers": "—",
+      "parameters": "—",
+      "context": "—",
+      "paper": "https://arxiv.org/abs/2410.12773",
+      "description": "Hierarchical network that dynamically chunks input with learned segmentation, removing the tokenizer bottleneck.",
+      "key_points": [
+        "Dynamic chunking replaces tokenizer",
+        "Hierarchical sequence processing",
+        "Byte-level modeling"
+      ],
+      "diagram": "/llm-architectures/h-net/diagram.svg",
+      "page": "/llm-architectures/h-net/"
+    },
+    {
+      "slug": "megabyte",
+      "name": "MegaByte",
+      "year": 2023,
+      "organization": "Meta",
+      "category": "Decoder-only",
+      "layers": "—",
+      "parameters": "—",
+      "context": "—",
+      "paper": "https://arxiv.org/abs/2305.07185",
+      "description": "Byte-level Transformer that patches fixed-size byte groups, removing tokenizer fragility for multilingual text.",
+      "key_points": [
+        "Fixed 8-byte patches as tokens",
+        "Global attention over patches",
+        "Robust multilingual modeling"
+      ],
+      "diagram": "/llm-architectures/megabyte/diagram.svg",
+      "page": "/llm-architectures/megabyte/"
+    },
+    {
+      "slug": "blt",
+      "name": "Byte Latent Transformer",
+      "year": 2024,
+      "organization": "Meta",
+      "category": "Decoder-only",
+      "layers": 28,
+      "parameters": "8B",
+      "context": "—",
+      "paper": "https://arxiv.org/abs/2412.09871",
+      "description": "Tokenizer-free LLM that dynamically patches bytes based on entropy, robust to noise and multilingual text.",
+      "key_points": [
+        "Dynamic byte patching via entropy",
+        "Cross-attention between patches",
+        "8B matches 70B token models"
+      ],
+      "diagram": "/llm-architectures/blt/diagram.svg",
+      "page": "/llm-architectures/blt/"
+    },
+    {
+      "slug": "clip",
+      "name": "CLIP",
+      "year": 2021,
+      "organization": "OpenAI",
+      "category": "Multimodal",
+      "layers": 24,
+      "parameters": "400M",
+      "context": "—",
+      "paper": "https://arxiv.org/abs/2103.00020",
+      "description": "Contrastive Language-Image Pretraining: aligns image and text encoders in a shared embedding space.",
+      "key_points": [
+        "Contrastive image-text alignment",
+        "Zero-shot image classification",
+        "Foundation for vision-language models"
+      ],
+      "diagram": "/llm-architectures/clip/diagram.svg",
+      "page": "/llm-architectures/clip/"
+    },
+    {
+      "slug": "llava",
+      "name": "LLaVA",
+      "year": 2023,
+      "organization": "UW-Madison/Microsoft",
+      "category": "Multimodal",
+      "layers": 32,
+      "parameters": "13B",
+      "context": "4096 tokens",
+      "paper": "https://arxiv.org/abs/2304.08485",
+      "description": "Large Language and Vision Assistant: connects a CLIP vision encoder to a Vicuna LLM via a projection layer.",
+      "key_points": [
+        "Visual instruction tuning",
+        "Simple linear projector from vision to LLM",
+        "Open multimodal chat model"
+      ],
+      "diagram": "/llm-architectures/llava/diagram.svg",
+      "page": "/llm-architectures/llava/"
+    },
+    {
+      "slug": "blip-2",
+      "name": "BLIP-2",
+      "year": 2023,
+      "organization": "Salesforce",
+      "category": "Multimodal",
+      "layers": 48,
+      "parameters": "—",
+      "context": "—",
+      "paper": "https://arxiv.org/abs/2301.12597",
+      "description": "Bootstrapping Language-Image Pretraining with a lightweight Q-Former bridging frozen vision and language models.",
+      "key_points": [
+        "Frozen encoders + trainable Q-Former",
+        "Two-stage pretraining",
+        "Parameter-efficient multimodal alignment"
+      ],
+      "diagram": "/llm-architectures/blip-2/diagram.svg",
+      "page": "/llm-architectures/blip-2/"
+    },
+    {
+      "slug": "flamingo",
+      "name": "Flamingo",
+      "year": 2022,
+      "organization": "DeepMind",
+      "category": "Multimodal",
+      "layers": 80,
+      "parameters": "80B",
+      "context": "—",
+      "paper": "https://arxiv.org/abs/2204.14198",
+      "description": "Few-shot multimodal model that conditions a frozen LM on interleaved image-text via gated cross-attention.",
+      "key_points": [
+        "Gated cross-attention into frozen LM",
+        "Interleaved image/text few-shot",
+        "80B with visual inputs"
+      ],
+      "diagram": "/llm-architectures/flamingo/diagram.svg",
+      "page": "/llm-architectures/flamingo/"
+    },
+    {
+      "slug": "fuyu-8b",
+      "name": "Fuyu-8B",
+      "year": 2023,
+      "organization": "Adept",
+      "category": "Multimodal",
+      "layers": 36,
+      "parameters": "8B",
+      "context": "—",
+      "paper": "https://www.adept.ai/blog/fuyu-8b",
+      "description": "Multimodal transformer that feeds image patches directly into a decoder-only LM without a separate vision encoder.",
+      "key_points": [
+        "Patch embeddings straight into the LLM",
+        "No separate image encoder",
+        "Simple multimodal design"
+      ],
+      "diagram": "/llm-architectures/fuyu-8b/diagram.svg",
+      "page": "/llm-architectures/fuyu-8b/"
+    },
+    {
+      "slug": "pix2struct",
+      "name": "Pix2Struct",
+      "year": 2022,
+      "organization": "Google",
+      "category": "Multimodal",
+      "layers": "—",
+      "parameters": "—",
+      "context": "—",
+      "paper": "https://arxiv.org/abs/2210.03347",
+      "description": "Image-to-text model for visually-situated language: renders screenshots as images and parses structure as text.",
+      "key_points": [
+        "Screenshot understanding as pretraining",
+        "Variable-resolution image inputs",
+        "UI and document parsing"
+      ],
+      "diagram": "/llm-architectures/pix2struct/diagram.svg",
+      "page": "/llm-architectures/pix2struct/"
+    },
+    {
+      "slug": "pali",
+      "name": "PaLI",
+      "year": 2022,
+      "organization": "Google",
+      "category": "Multimodal",
+      "layers": "—",
+      "parameters": "17B",
+      "context": "—",
+      "paper": "https://arxiv.org/abs/2209.12358",
+      "description": "Pathways Language and Image model jointly training on image captioning and VQA at scale.",
+      "key_points": [
+        "Joint vision-language pretraining",
+        "Multilingual captioning",
+        "Scales to 17B"
+      ],
+      "diagram": "/llm-architectures/pali/diagram.svg",
+      "page": "/llm-architectures/pali/"
+    },
+    {
+      "slug": "qwen-vl",
+      "name": "Qwen-VL",
+      "year": 2023,
+      "organization": "Alibaba",
+      "category": "Multimodal",
+      "layers": 32,
+      "parameters": "—",
+      "context": "—",
+      "paper": "https://arxiv.org/abs/2308.12966",
+      "description": "Vision-language Qwen with a vision encoder, cross-attention layers, and multi-image support.",
+      "key_points": [
+        "Visual receiver + cross-attention",
+        "Multi-image understanding",
+        "Open VL chat"
+      ],
+      "diagram": "/llm-architectures/qwen-vl/diagram.svg",
+      "page": "/llm-architectures/qwen-vl/"
+    },
+    {
+      "slug": "kosmos-2",
+      "name": "Kosmos-2",
+      "year": 2023,
+      "organization": "Microsoft",
+      "category": "Multimodal",
+      "layers": "—",
+      "parameters": "—",
+      "context": "—",
+      "paper": "https://arxiv.org/abs/2302.14818",
+      "description": "Multimodal large language model with grounding: connects image regions to text spans.",
+      "key_points": [
+        "Grounding: link text to image regions",
+        "Multimodal pretraining with grounding data",
+        "Referring expressions"
+      ],
+      "diagram": "/llm-architectures/kosmos-2/diagram.svg",
+      "page": "/llm-architectures/kosmos-2/"
+    },
+    {
+      "slug": "internvl",
+      "name": "InternVL",
+      "year": 2024,
+      "organization": "Shanghai AI Lab",
+      "category": "Multimodal",
+      "layers": 80,
+      "parameters": "—",
+      "context": "—",
+      "paper": "https://arxiv.org/abs/2312.14238",
+      "description": "Open multimodal model scaling the vision encoder to 6B with dynamic high-resolution input.",
+      "key_points": [
+        "Large vision encoder (6B)",
+        "Contrastive + generative training",
+        "Strong OCR and multimodal benchmarks"
+      ],
+      "diagram": "/llm-architectures/internvl/diagram.svg",
+      "page": "/llm-architectures/internvl/"
+    },
+    {
+      "slug": "llada",
+      "name": "LLaDA",
+      "year": 2025,
+      "organization": "RUC/GSAI",
+      "category": "Diffusion LLM",
+      "layers": 32,
+      "parameters": "8B",
+      "context": "—",
+      "paper": "https://arxiv.org/abs/2502.09992",
+      "description": "Large Language Diffusion Model: a masked diffusion model over discrete text tokens, trained with a uniform masking strategy.",
+      "key_points": [
+        "Discrete diffusion for text generation",
+        "Uniform-time masking schedule",
+        "Parallel token decoding"
+      ],
+      "diagram": "/llm-architectures/llada/diagram.svg",
+      "page": "/llm-architectures/llada/"
+    },
+    {
+      "slug": "mercury",
+      "name": "Mercury",
+      "year": 2025,
+      "organization": "Inception Labs",
+      "category": "Diffusion LLM",
+      "layers": "—",
+      "parameters": "—",
+      "context": "—",
+      "paper": "https://www.inceptionlabs.ai/blog/mercury",
+      "description": "Commercial diffusion-based LLM using coarse-to-fine parallel decoding for orders-of-magnitude faster generation.",
+      "key_points": [
+        "Parallel token generation via diffusion",
+        "Coarse-to-fine refinement",
+        "Fast speculative-style decoding"
+      ],
+      "diagram": "/llm-architectures/mercury/diagram.svg",
+      "page": "/llm-architectures/mercury/"
+    },
+    {
+      "slug": "flashattention",
+      "name": "FlashAttention",
+      "year": 2022,
+      "organization": "Stanford",
+      "category": "Inference system",
+      "layers": "—",
+      "parameters": "—",
+      "context": "—",
+      "paper": "https://arxiv.org/abs/2205.14135",
+      "description": "IO-aware exact attention algorithm that tiles computation to avoid reading/writing the full attention matrix from HBM.",
+      "key_points": [
+        "Tiling + recomputation for exact attention",
+        "2-4x faster, linear memory",
+        "Standard in modern training"
+      ],
+      "diagram": "/llm-architectures/flashattention/diagram.svg",
+      "page": "/llm-architectures/flashattention/"
+    },
+    {
+      "slug": "pagedattention",
+      "name": "PagedAttention (vLLM)",
+      "year": 2023,
+      "organization": "UC Berkeley",
+      "category": "Inference system",
+      "layers": "—",
+      "parameters": "—",
+      "context": "—",
+      "paper": "https://arxiv.org/abs/2309.06180",
+      "description": "OS-style paged virtual memory for KV cache, enabling near-zero waste and high-throughput LLM serving.",
+      "key_points": [
+        "Paged KV-cache blocks",
+        "Continuous batching",
+        "De facto serving standard"
+      ],
+      "diagram": "/llm-architectures/pagedattention/diagram.svg",
+      "page": "/llm-architectures/pagedattention/"
+    },
+    {
+      "slug": "o1",
+      "name": "OpenAI o1",
+      "year": 2024,
+      "organization": "OpenAI",
+      "category": "Reasoning",
+      "layers": "—",
+      "parameters": "—",
+      "context": "—",
+      "paper": "https://openai.com/o1/",
+      "description": "Proprietary reasoning model that scales test-time compute with long internal chain-of-thought before answering.",
+      "key_points": [
+        "Long hidden reasoning traces",
+        "RL for reasoning strategies",
+        "New test-time compute paradigm"
+      ],
+      "diagram": "/llm-architectures/o1/diagram.svg",
+      "page": "/llm-architectures/o1/"
+    }
+  ]
+}

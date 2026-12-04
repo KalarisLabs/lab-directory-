@@ -1,0 +1,233 @@
+# Fanout Clone — full text (condensed)
+
+## For Agents
+/agents/index.html
+Machine-readable endpoints for agent consumers.
+
+## Course — AI Engineering
+/courses/ai-engineering/index.html
+AI Engineering: 9 modules, 43 lessons.
+
+## Course — AI Research
+/courses/ai-research/index.html
+AI Research: 6 modules, 18 lessons.
+
+## Courses
+/courses/index.html
+Five course tracks: AI Engineering, AI Research, System Design, Inference Engineering, ML Math.
+
+## Course — Inference Engineering
+/courses/inference-engineering/index.html
+Inference Engineering: 6 modules, 18 lessons.
+
+## Course — Machine Learning Mathematics
+/courses/ml-math/index.html
+Machine Learning Mathematics: 6 modules, 18 lessons.
+
+## Course — System Design In Depth
+/courses/system-design/index.html
+System Design In Depth: 6 modules, 18 lessons.
+
+## Glossary
+/glossary/index.html
+41 core AI/LLM terms.
+
+## Fanout Clone — AI Research, System Design & Agents
+/index.html
+Mapped learning and curated resources for AI agents and the humans building them.
+
+## Lab — Agent Control Room
+/labs/agent-control-room/index.html
+Watch an agent loop: plan, act, observe.
+
+## Lab — Attention Visualizer
+/labs/attention-visualizer/index.html
+Watch attention heads focus across tokens.
+
+## Lab — Context Explorer
+/labs/context-explorer/index.html
+How much fits in a context window, and what it costs.
+
+## Lab — Embedding Projector
+/labs/embedding-projector/index.html
+Explore semantic space of embeddings.
+
+## Labs
+/labs/index.html
+16 interactive labs.
+
+## Lab — KV Cache & Inference Memory Lab
+/labs/kv-cache-lab/index.html
+How KV cache grows and how paging changes throughput.
+
+## Lab — Loss Curves Lab
+/labs/loss-curve-lab/index.html
+Read training curves like a practitioner.
+
+## Lab — Math Decoder
+/labs/math-decoder/index.html
+Decode the notation used in research papers.
+
+## Lab — Model Router
+/labs/model-router/index.html
+Route prompts to the cheapest model that passes.
+
+## Lab — Cost/Quality Pareto Explorer
+/labs/pareto-explorer/index.html
+Compare models on price vs quality curves.
+
+## Lab — PDF-to-RAG Readiness Scan
+/labs/pdf-rag-scan/index.html
+Check whether a PDF will retrieve well.
+
+## Lab — Prompt Eval Harness
+/labs/prompt-eval-harness/index.html
+Test prompt variants against a fixed eval set.
+
+## Lab — Quantization Compare
+/labs/quantization-compare/index.html
+Compare 4-bit vs 8-bit vs full precision quality.
+
+## Lab — RAG Chunking & Retrieval Lab
+/labs/rag-chunking-lab/index.html
+Chunk size, overlap, and retrieval quality tradeoffs.
+
+## Lab — Sampling Playground
+/labs/sampling-playground/index.html
+Temperature, top-p, top-k effects on generation.
+
+## Lab — Speculative Decoding Demo
+/labs/speculative-decoding-demo/index.html
+Draft-model speedups, measured.
+
+## Lab — Tokenizer Explorer
+/labs/tokenizer-explorer/index.html
+See exactly how text splits into tokens across models.
+
+## Research landscape
+/landscape/index.html
+Companies and labs shaping AI.
+
+## Library — Articles
+/library/articles/index.html
+34 curated articles resources.
+
+## Library — Blogs
+/library/blogs/index.html
+45 curated blogs resources.
+
+## Library — Books
+/library/books/index.html
+14 curated books resources.
+
+## Library — Communities
+/library/communities/index.html
+29 curated communities resources.
+
+## Library
+/library/index.html
+Curated library: books, people, papers, blogs, articles, newsletters, communities, tools, media.
+
+## Library — Media & video
+/library/media/index.html
+39 curated media & video resources.
+
+## Library — Newsletters
+/library/newsletters/index.html
+42 curated newsletters resources.
+
+## Library — Papers
+/library/papers/index.html
+21 curated papers resources.
+
+## Library — Who to follow
+/library/people/index.html
+28 curated who to follow resources.
+
+## Library — Tools & practice
+/library/tools/index.html
+37 curated tools & practice resources.
+
+## Paper calendar
+/papers/calendar.html
+Daily paper calendar in reading order.
+
+## Papers
+/papers/index.html
+21 foundational papers in reading order.
+
+## Roadmap — Agent Engineering
+/roadmaps/agent-engineering/index.html
+Design, build, eval, and ship agents.
+
+## Roadmap — AI Research Roadmap
+/roadmaps/ai-research/index.html
+From math foundations to landmark papers, in order.
+
+## Roadmaps
+/roadmaps/index.html
+Learning paths in order.
+
+## Roadmap — Inference Engineering
+/roadmaps/inference-engineering/index.html
+Latency, KV cache, batching, quantization.
+
+## Roadmap — Machine Learning Mathematics
+/roadmaps/ml-math/index.html
+The math you need, topic by topic.
+
+## Roadmap — System Design In Depth
+/roadmaps/system-design/index.html
+Distributed systems for ML and agents.
+
+## Agent-consumable sites
+/writing/agent-consumable-sites/index.html
+Agent-consumable sites — llms.txt + JSON endpoints make a site legible to machines..
+
+## Designing an architecture library
+/writing/designing-an-architecture-library/index.html
+Designing an architecture library — One directory per architecture, with diagram + metadata, scales better than one giant page..
+
+## Evals before features
+/writing/evals-before-features/index.html
+Evals before features — If you can't measure it, you can't ship it..
+
+## Fan-out vs single query
+/writing/fanout-vs-single-query/index.html
+Fan-out vs single query — Why one prompt should decompose into many retrievals..
+
+## Writing
+/writing/index.html
+Original writing archive.
+
+## KV cache is the bottleneck
+/writing/kv-cache-is-the-bottleneck/index.html
+KV cache is the bottleneck — Serving cost is dominated by memory movement, not FLOPs..
+
+## MoE vs dense at inference
+/writing/moe-vs-dense/index.html
+MoE vs dense at inference — When sparse experts win and when they don't..
+
+## Multi-agent builds work
+/writing/multi-agent-builds/index.html
+Multi-agent builds work — Specialist passes beat one generalist pass for large generation jobs..
+
+## RAG chunking matters more than the model
+/writing/rag-chunking-matters/index.html
+RAG chunking matters more than the model — Retrieval quality is mostly a data problem..
+
+## Reasoning is test-time compute
+/writing/reasoning-is-test-time-compute/index.html
+Reasoning is test-time compute — o1-style models trade latency for accuracy..
+
+## Small models are a big deal
+/writing/small-models-big-deal/index.html
+Small models are a big deal — Distilled 3B models cover most production tasks..
+
+## SSMs vs attention
+/writing/ssm-vs-attention/index.html
+SSMs vs attention — Linear recurrence trades some quality for linear cost..
+
+## Why agents need llms.txt
+/writing/why-agents-need-llms-txt/index.html
+Why agents need llms.txt — Agents read indexes, not homepages. A short standard beats scraping..

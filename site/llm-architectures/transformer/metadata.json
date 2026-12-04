@@ -1,0 +1,19 @@
+{
+  "slug": "transformer",
+  "name": "Transformer",
+  "year": 2017,
+  "organization": "Google",
+  "category": "Encoder-decoder",
+  "layers": 6,
+  "parameters": "65M",
+  "context": "512 tokens",
+  "paper": "https://arxiv.org/abs/1706.03762",
+  "description": "The original sequence-to-sequence architecture built entirely on self-attention, replacing recurrence with parallelizable attention blocks.",
+  "key_points": [
+    "Encoder-decoder with self- and cross-attention",
+    "Introduced multi-head attention and positional encodings",
+    "Basis for nearly every modern LLM"
+  ],
+  "diagram": "/llm-architectures/transformer/diagram.svg",
+  "page": "/llm-architectures/transformer/"
+}

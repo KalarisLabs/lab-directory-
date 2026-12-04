@@ -1,0 +1,19 @@
+{
+  "slug": "h-net",
+  "name": "H-Net",
+  "year": 2024,
+  "organization": "Zyphra",
+  "category": "State-space (SSM)",
+  "layers": "—",
+  "parameters": "—",
+  "context": "—",
+  "paper": "https://arxiv.org/abs/2410.12773",
+  "description": "Hierarchical network that dynamically chunks input with learned segmentation, removing the tokenizer bottleneck.",
+  "key_points": [
+    "Dynamic chunking replaces tokenizer",
+    "Hierarchical sequence processing",
+    "Byte-level modeling"
+  ],
+  "diagram": "/llm-architectures/h-net/diagram.svg",
+  "page": "/llm-architectures/h-net/"
+}

@@ -1,0 +1,19 @@
+{
+  "slug": "yi",
+  "name": "Yi",
+  "year": 2024,
+  "organization": "01.AI",
+  "category": "Decoder-only",
+  "layers": 60,
+  "parameters": "34B",
+  "context": "200000 tokens",
+  "paper": "https://arxiv.org/abs/2403.04652",
+  "description": "Bilingual (English/Chinese) models from 01.AI with very long context support.",
+  "key_points": [
+    "Up to 200K context",
+    "Bilingual training data",
+    "Open weights"
+  ],
+  "diagram": "/llm-architectures/yi/diagram.svg",
+  "page": "/llm-architectures/yi/"
+}

@@ -1,0 +1,19 @@
+{
+  "slug": "bart",
+  "name": "BART",
+  "year": 2019,
+  "organization": "Meta",
+  "category": "Encoder-decoder",
+  "layers": 12,
+  "parameters": "400M",
+  "context": "1024 tokens",
+  "paper": "https://arxiv.org/abs/1910.13461",
+  "description": "Denoising autoencoder for sequence-to-sequence pretraining, combining BERT-style and GPT-style objectives.",
+  "key_points": [
+    "Flexible noising schemes (masking, deletion, permutation)",
+    "Strong on summarization and translation",
+    "Bidirectional encoder + autoregressive decoder"
+  ],
+  "diagram": "/llm-architectures/bart/diagram.svg",
+  "page": "/llm-architectures/bart/"
+}

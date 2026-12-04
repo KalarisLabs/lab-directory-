@@ -1,0 +1,19 @@
+{
+  "slug": "llama",
+  "name": "LLaMA",
+  "year": 2023,
+  "organization": "Meta",
+  "category": "Decoder-only",
+  "layers": 32,
+  "parameters": "65B",
+  "context": "2048 tokens",
+  "paper": "https://arxiv.org/abs/2302.13971",
+  "description": "Open foundation models from 7B to 65B trained on trillions of public tokens; smaller models competitive at their scale.",
+  "key_points": [
+    "Open weights, research license",
+    "RMSNorm, SwiGLU, rotary embeddings",
+    "Catalyzed the open-model ecosystem"
+  ],
+  "diagram": "/llm-architectures/llama/diagram.svg",
+  "page": "/llm-architectures/llama/"
+}

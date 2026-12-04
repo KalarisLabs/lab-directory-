@@ -1,0 +1,19 @@
+{
+  "slug": "deepseek-moe",
+  "name": "DeepSeekMoE",
+  "year": 2024,
+  "organization": "DeepSeek",
+  "category": "Mixture-of-Experts",
+  "layers": 28,
+  "parameters": "16B total / 2.8B active",
+  "context": "4096 tokens",
+  "paper": "https://arxiv.org/abs/2401.06066",
+  "description": "Fine-grained MoE with shared isolated experts to capture common knowledge and reduce redundancy.",
+  "key_points": [
+    "Shared + routed expert split",
+    "2.8B active of 16B total",
+    "Better than 2.8B dense at same compute"
+  ],
+  "diagram": "/llm-architectures/deepseek-moe/diagram.svg",
+  "page": "/llm-architectures/deepseek-moe/"
+}

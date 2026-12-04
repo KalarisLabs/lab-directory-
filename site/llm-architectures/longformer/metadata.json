@@ -1,0 +1,19 @@
+{
+  "slug": "longformer",
+  "name": "Longformer",
+  "year": 2020,
+  "organization": "Stanford/AllenAI",
+  "category": "Encoder-only",
+  "layers": 12,
+  "parameters": "149M",
+  "context": "4096 tokens",
+  "paper": "https://arxiv.org/abs/2004.05150",
+  "description": "Replaces full self-attention with a sliding-window plus global attention pattern to scale linearly in sequence length.",
+  "key_points": [
+    "Local windowed attention + task-specific global tokens",
+    "Linear complexity in sequence length",
+    "Handles long documents"
+  ],
+  "diagram": "/llm-architectures/longformer/diagram.svg",
+  "page": "/llm-architectures/longformer/"
+}

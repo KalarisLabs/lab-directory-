@@ -1,0 +1,19 @@
+{
+  "slug": "mamba-2",
+  "name": "Mamba-2 (SSD)",
+  "year": 2024,
+  "organization": "CMU/Princeton",
+  "category": "State-space (SSM)",
+  "layers": 64,
+  "parameters": "2.7B",
+  "context": "1M tokens (theoretical)",
+  "paper": "https://arxiv.org/abs/2405.21060",
+  "description": "Structured State Space Duality: reformulates selective SSMs as matrix multiplications, making them hardware-efficient.",
+  "key_points": [
+    "SSD algorithm: matmul-based SSM",
+    "8x faster training than Mamba",
+    "State-space duality to attention"
+  ],
+  "diagram": "/llm-architectures/mamba-2/diagram.svg",
+  "page": "/llm-architectures/mamba-2/"
+}

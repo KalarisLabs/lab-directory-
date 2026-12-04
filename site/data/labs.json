@@ -1,0 +1,82 @@
+[
+  {
+    "slug": "tokenizer-explorer",
+    "name": "Tokenizer Explorer",
+    "note": "See exactly how text splits into tokens across models."
+  },
+  {
+    "slug": "context-explorer",
+    "name": "Context Explorer",
+    "note": "How much fits in a context window, and what it costs."
+  },
+  {
+    "slug": "sampling-playground",
+    "name": "Sampling Playground",
+    "note": "Temperature, top-p, top-k effects on generation."
+  },
+  {
+    "slug": "kv-cache-lab",
+    "name": "KV Cache & Inference Memory Lab",
+    "note": "How KV cache grows and how paging changes throughput."
+  },
+  {
+    "slug": "rag-chunking-lab",
+    "name": "RAG Chunking & Retrieval Lab",
+    "note": "Chunk size, overlap, and retrieval quality tradeoffs."
+  },
+  {
+    "slug": "pdf-rag-scan",
+    "name": "PDF-to-RAG Readiness Scan",
+    "note": "Check whether a PDF will retrieve well."
+  },
+  {
+    "slug": "model-router",
+    "name": "Model Router",
+    "note": "Route prompts to the cheapest model that passes."
+  },
+  {
+    "slug": "pareto-explorer",
+    "name": "Cost/Quality Pareto Explorer",
+    "note": "Compare models on price vs quality curves."
+  },
+  {
+    "slug": "agent-control-room",
+    "name": "Agent Control Room",
+    "note": "Watch an agent loop: plan, act, observe."
+  },
+  {
+    "slug": "math-decoder",
+    "name": "Math Decoder",
+    "note": "Decode the notation used in research papers."
+  },
+  {
+    "slug": "attention-visualizer",
+    "name": "Attention Visualizer",
+    "note": "Watch attention heads focus across tokens."
+  },
+  {
+    "slug": "embedding-projector",
+    "name": "Embedding Projector",
+    "note": "Explore semantic space of embeddings."
+  },
+  {
+    "slug": "loss-curve-lab",
+    "name": "Loss Curves Lab",
+    "note": "Read training curves like a practitioner."
+  },
+  {
+    "slug": "quantization-compare",
+    "name": "Quantization Compare",
+    "note": "Compare 4-bit vs 8-bit vs full precision quality."
+  },
+  {
+    "slug": "prompt-eval-harness",
+    "name": "Prompt Eval Harness",
+    "note": "Test prompt variants against a fixed eval set."
+  },
+  {
+    "slug": "speculative-decoding-demo",
+    "name": "Speculative Decoding Demo",
+    "note": "Draft-model speedups, measured."
+  }
+]

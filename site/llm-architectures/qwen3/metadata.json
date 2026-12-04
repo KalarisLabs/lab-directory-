@@ -1,0 +1,19 @@
+{
+  "slug": "qwen3",
+  "name": "Qwen3",
+  "year": 2025,
+  "organization": "Alibaba",
+  "category": "Decoder-only",
+  "layers": 128,
+  "parameters": "235B",
+  "context": "131072 tokens",
+  "paper": "https://qwenlm.github.io/blog/qwen3/",
+  "description": "Hybrid thinking/non-thinking modes in one model, with dense and MoE variants up to 235B total parameters.",
+  "key_points": [
+    "Thinking mode switchable per request",
+    "Dense and MoE variants",
+    "32K native, 128K extended context"
+  ],
+  "diagram": "/llm-architectures/qwen3/diagram.svg",
+  "page": "/llm-architectures/qwen3/"
+}
